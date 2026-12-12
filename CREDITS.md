@@ -19,11 +19,14 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | beetle | Photographer: Dominik Stodulski Graphic Processing: User:MathKnight | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg) |
 | beluga | Javier Yaya Tur / CIUDAD DE LAS ARTES Y LAS CIENCIAS from Valencia, España | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg) |
 | bison | Jack Dykinga | Public domain | [file page](https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg) |
+| boar | Valentin Panzirsch | CC BY-SA 3.0 at | [file page](https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg) |
 | bristleworm | Nhobgood ( talk ) Nick Hobgood | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Hermodice_carunculata_(Bearded_Fireworm).jpg) |
 | brittlestar | Lamiot | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:OphiureOphiuraOye-Plage2.jpg) |
+| buffalo | Alexander Vasenin | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Water_buffalo_at_Rinca.jpg) |
 | butterfly | Charles J. Sharp | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Peacock_butterfly_(Aglais_io)_2.jpg) |
 | caecilian | Brian Gratwicke from DC, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Oscaecilia_ochrocephala_(16983972190).jpg) |
 | camel | Florian Prischl | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg) |
+| canary | NEWSchr | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:GelbA.JPG) |
 | cat | Karin Langner-Bahmann , upload von Martin Bahmann | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg) |
 | caterpillar | Didier Descouens | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Chenille_de_Grand_porte_queue_(macaon).jpg) |
 | catfish | Dieter Florian (To contact the author, ask the uploader or take a look at tauchs | CC BY-SA 3.0 de | [file page](https://commons.wikimedia.org/wiki/File:Silurus_glanis_02.jpg) |
@@ -31,12 +34,15 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | chameleon | Kupos | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Yemen_Chameleon.jpg) |
 | cheetah | AfricanConservation | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg) |
 | chicken | Andrei Niemimäki from Turku, Finland | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg) |
+| chimpanzee | Giles Laurent | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg) |
+| chipmunk | Rhododendrites | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Chipmunk_with_stuffed_cheeks_in_Prospect_Park_(05980).jpg) |
 | clam | Ken Hammond | Public domain | [file page](https://commons.wikimedia.org/wiki/File:LittleNeck_clams_USDA96c1862.jpg) |
 | clownfish | Ritiks | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg) |
 | cobra | Pavan Kumar N | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Indian_Cobra,_crop.jpg) |
 | cockroach | Gary Alpert | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:American-cockroach.jpg) |
 | coral | Toby Hudson | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg) |
 | cow | Kim Hansen | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg) |
+| coyote | Yathin S Krishnappa | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:2009-Coyote-Yosemite.jpg) |
 | crab | Hans Hillewaert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg) |
 | cricket | Roberto Zanon | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gryllus_campestris_3.jpg) |
 | crocodile | Dewet | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg) |
@@ -54,20 +60,26 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | eel | Steven G. Johnson | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Electric-eel.jpg) |
 | elephant | Giles Laurent | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg) |
 | emu | JJ Harrison ( https://www.jjharrison.com.au/ ) | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg) |
+| falcon | Mykola Swarnyk | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg) |
+| ferret | Alfredo Gutiérrez | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ferret_2008.png) |
 | firefly | Bruce Marlin | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Photuris_lucicrescens.jpg) |
 | flamingo | JeffreyGammon | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:American_Flamingo_JG.jpg) |
 | flatworm | Jens Petersen | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Pseudobiceros_hancockanus.jpg) |
+| flea | CDC/Janice Haney Carr | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Flea_Scanning_Electron_Micrograph_False_Color.jpg) |
 | flounder | Hans Hillewaert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Platichthys_flesus_1.jpg) |
 | fly | USDAgov | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Common_house_fly,_Musca_domestica.jpg) |
 | flyingfish | Dieno | Public domain | [file page](https://commons.wikimedia.org/wiki/File:C.pinnatibarbatus.jpg) |
 | fox | ClaudiaTen | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg) |
 | frog | Richard Bartz , Munich aka Makro Freak Image:MFB.jpg | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg) |
+| gazelle | Diego Delso | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Gacela_de_Thomson_(Eudorcas_thomsonii),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_11.jpg) |
 | gecko | Gerard Chartier | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Gekko_gecko_192144834.jpg) |
 | giraffe | Relative of Brandt Luke Zorn, most likely his father. | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Two_Giraffes.PNG) |
 | goat | Kuebi = Armin Kübelbeck | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg) |
 | goldfish | לינה אבוגוש | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg) |
+| goose | Diliff | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park,_London_-_Nov_2006.jpg) |
 | gorilla | Brocken Inaglory | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Male_gorilla_in_SF_zoo.jpg) |
 | grasshopper | http://www.birdphotos.com | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:American_Bird_Grasshopper.jpg) |
+| guineapig | Unknown | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg) |
 | hammerhead | Kris-Mikael Krister | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_(Sphyrna_lewini)_Costa_Rica_(cropped).jpg) |
 | hamster | Adamjennison111 at English Wikipedia | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg) |
 | hedgehog | Jörg Hempel | CC BY-SA 2.0 de | [file page](https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg) |
@@ -79,17 +91,20 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | hydra | Peter Schuchert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Hydra_viridissima2.jpg) |
 | hyena | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta).jpg) |
 | iguana | Hans Hillewaert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Iguana_iguana_(male_resting).jpg) |
+| jaguar | USFWS | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg) |
 | jellyfish | Luc Viatour | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg) |
 | kangaroo | JJ Harrison ( https://www.jjharrison.com.au/ ) | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Macropus_giganteus_-_Brunkerville.jpg) |
 | kingfisher | Tony Wood | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg) |
 | kiwi | Maungatautari Ecological Island Trust | Public domain | [file page](https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg) |
 | koala | Diliff | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg) |
 | komodo | James Jolokia ( james1203 ) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg) |
+| ladybug | Photographer: Dominik Stodulski Graphic Processing: User:MathKnight | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg) |
 | leech | (c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:European_Medicinal_Leech_imported_from_iNaturalist_photo_378486881_on_26_November_2024.jpg) |
 | lemur | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_(Lemur_catta).jpg) |
 | leopard | Sumeet Moghe | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg) |
 | lion | Giles Laurent | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg) |
 | lionfish | Photo by Jens Petersen , Edited by User:Olegiwit (cloned in part of fins) and Fi | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg) |
+| lizard | George Chernilevsky | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_2014_G1.jpg) |
 | llama | Andrija12345678 | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Llamas,_Vernagt-Stausee,_Italy.jpg) |
 | lobster | Bart Braun | Public domain | [file page](https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg) |
 | lungfish | Mitch Ames | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Neoceratodus_forsteri,_2014-09-19.JPG) |
@@ -124,25 +139,30 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | pelican | Manjith Kainickara | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:American_White_Pelican.jpg) |
 | penguin | Ian Duffy from UK | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg) |
 | pig | kallerna | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg) |
+| pigeon | william_stephens | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg) |
 | piranha | H. Zell | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Pygocentrus_nattereri_-_Karlsruhe_Zoo_01.jpg) |
 | platypus | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg) |
 | polarbear | Alan Wilson | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg) |
 | porcupine | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:North_American_porcupine_(Erethizon_dorsatum_nigrescens)_Yoho.jpg) |
 | pufferfish | National Oceanic and Atmospheric Administration | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tetraodon-hispidus.jpg) |
 | puffin | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg) |
+| puma | National Park Service | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg) |
 | python | Tigerpython | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Brooding_female_Python_molurus_bivittatus.jpg) |
 | rabbit | euqirneto | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_-_euqirneto_-_419737670_(cropped).jpeg) |
 | raccoon | Rhododendrites | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg) |
+| rat | Dunpharlain | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg) |
 | ray | Wrtiii3644 at English Wikipedia | Public domain | [file page](https://commons.wikimedia.org/wiki/File:SStringray.jpg) |
 | redpanda | Mathias Appel | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg) |
 | reindeer | Are G Nilsen | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg) |
 | rhino | Giles Laurent | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg) |
+| robin | Francis C. Franklin | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg) |
 | salamander | Didier Descouens | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_MHNT_1.jpg) |
 | salmon | User:Wolfgang Striewski | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Wst_atlantischer_lachs_stoer_001.jpg) |
 | scorpion | Shantanu Kuveskar | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Scorpion_Photograph_By_Shantanu_Kuveskar.jpg) |
 | seagull | Rhododendrites | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:European_herring_gull_vocalizing_(00170).jpg) |
 | seahorse | Hans Hillewaert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg) |
 | seal | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Common_seal_(Phoca_vitulina)_2.jpg) |
+| sealion | (c) Jonathan Eisen, some rights reserved (CC BY) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:California_Sea_Lion,_Monterey,_California,_United_States_imported_from_iNaturalist_photo_203598492.jpg) |
 | seaslug | Steve Childs from Lancaster, UK | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Chromodoris_annae.jpg) |
 | shark | Pterantula (Terry Goss) at en.wikipedia | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:White_shark.jpg) |
 | sheep | Keith Weller | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg) |
@@ -153,6 +173,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | snail | Unknown | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Snail1web.jpg) |
 | snake | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Grass_snake_(Natrix_natrix)_Pieniny.jpg) |
 | snowleopard | Irbis1983 | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Irbis4.JPG) |
+| sparrow | Rhododendrites | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg) |
 | spider | Didier Descouens | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Araneus_diadematus_MHNT_Femelle_Fronton.jpg) |
 | sponge | Twilight Zone Expedition Team 2007, NOAA-OE | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Sponges_in_Caribbean_Sea,_Cayman_Islands.jpg) |
 | squid | Nhobgood Nick Hobgood | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sepioteuthis_sepioidea_(Caribbean_Reef_Squid).jpg) |
@@ -160,6 +181,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | starfish | Hans Hillewaert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg) |
 | stickinsect | Anagoria | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:2013-03-09_Indische_Stabschrecke_carausius_morosus_anagoria.JPG) |
 | stork | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg) |
+| swallow | Andreas Trepte | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg) |
 | swan | Sanchezn | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:CygneVaires.jpg) |
 | swordfish | Naturalis Biodiversity Center | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Xiphias_gladius_Linnaeus,_1758_2599925021.jpg) |
 | tapir | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:South_American_tapir_(Tapirus_terrestris).JPG) |
@@ -184,4 +206,5 @@ All photos are from Wikimedia Commons and keep their own licences. Some were res
 | wombat | JJ Harrison ( jjharrison89@facebook.com ) | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg) |
 | woodlouse | Xeroporcellio | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Armadillidium_vulgare_male.jpg) |
 | woodpecker | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_(Dendrocopos_major)_male_Drenthe.jpg) |
+| yak | Alexandr frolov | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sarlyk_Yak2.jpg) |
 | zebra | Yathin S Krishnappa | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg) |

@@ -1084,5 +1084,143 @@ const CREDITS = {
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Brachypelma_smithi_2009_G09.jpg",
   "file": "Brachypelma_smithi_2009_G09.jpg"
+ },
+ "chimpanzee": {
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+  "file": "015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "jaguar": {
+  "author": "USFWS",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg",
+  "file": "Standing_jaguar.jpg"
+ },
+ "puma": {
+  "author": "National Park Service",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg",
+  "file": "Mountain_Lion_in_Glacier_National_Park.jpg"
+ },
+ "coyote": {
+  "author": "Yathin S Krishnappa",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2009-Coyote-Yosemite.jpg",
+  "file": "2009-Coyote-Yosemite.jpg"
+ },
+ "buffalo": {
+  "author": "Alexander Vasenin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Water_buffalo_at_Rinca.jpg",
+  "file": "Water_buffalo_at_Rinca.jpg"
+ },
+ "yak": {
+  "author": "Alexandr frolov",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sarlyk_Yak2.jpg",
+  "file": "Sarlyk_Yak2.jpg"
+ },
+ "boar": {
+  "author": "Valentin Panzirsch",
+  "license": "CC BY-SA 3.0 at",
+  "source": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg",
+  "file": "Wildschwein,_Nähe_Pulverstampftor_(cropped).jpg"
+ },
+ "gazelle": {
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gacela_de_Thomson_(Eudorcas_thomsonii),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_11.jpg",
+  "file": "Gacela_de_Thomson_(Eudorcas_thomsonii),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_11.jpg"
+ },
+ "sealion": {
+  "author": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:California_Sea_Lion,_Monterey,_California,_United_States_imported_from_iNaturalist_photo_203598492.jpg",
+  "file": "California_Sea_Lion,_Monterey,_California,_United_States_imported_from_iNaturalist_photo_203598492.jpg"
+ },
+ "rat": {
+  "author": "Dunpharlain",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg",
+  "file": "Brown_Rat_(Rattus_norvegicus).jpg"
+ },
+ "guineapig": {
+  "author": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg",
+  "file": "George_the_amazing_guinea_pig.jpg"
+ },
+ "chipmunk": {
+  "author": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chipmunk_with_stuffed_cheeks_in_Prospect_Park_(05980).jpg",
+  "file": "Chipmunk_with_stuffed_cheeks_in_Prospect_Park_(05980).jpg"
+ },
+ "ferret": {
+  "author": "Alfredo Gutiérrez",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ferret_2008.png",
+  "file": "Ferret_2008.png"
+ },
+ "lizard": {
+  "author": "George Chernilevsky",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_2014_G1.jpg",
+  "file": "Lacerta_agilis_male_2014_G1.jpg"
+ },
+ "pigeon": {
+  "author": "william_stephens",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg",
+  "file": "Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg"
+ },
+ "goose": {
+  "author": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park,_London_-_Nov_2006.jpg",
+  "file": "Greylag_Goose_-_St_James's_Park,_London_-_Nov_2006.jpg"
+ },
+ "robin": {
+  "author": "Francis C. Franklin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg",
+  "file": "Erithacus_rubecula_with_cocked_head.jpg"
+ },
+ "sparrow": {
+  "author": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
+  "file": "House_sparrow_male_in_Prospect_Park_(53532).jpg"
+ },
+ "swallow": {
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
+  "file": "Rauchschwalbe_Hirundo_rustica.jpg"
+ },
+ "falcon": {
+  "author": "Mykola Swarnyk",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+  "file": "Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+ },
+ "canary": {
+  "author": "NEWSchr",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:GelbA.JPG",
+  "file": "GelbA.JPG"
+ },
+ "ladybug": {
+  "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
+  "file": "7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
+ },
+ "flea": {
+  "author": "CDC/Janice Haney Carr",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Flea_Scanning_Electron_Micrograph_False_Color.jpg",
+  "file": "Flea_Scanning_Electron_Micrograph_False_Color.jpg"
  }
 };
