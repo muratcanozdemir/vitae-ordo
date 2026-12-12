@@ -312,10 +312,10 @@ const CREDITS = {
   "file": "Peacock_butterfly_(Aglais_io)_2.jpg"
  },
  "beetle": {
-  "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
+  "author": "Chrumps",
   "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg",
-  "file": "7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Cetonia-aurata.jpg",
+  "file": "Cetonia-aurata.jpg"
  },
  "dragonfly": {
   "author": "Charles J. Sharp",
@@ -1222,5 +1222,365 @@ const CREDITS = {
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Flea_Scanning_Electron_Micrograph_False_Color.jpg",
   "file": "Flea_Scanning_Electron_Micrograph_False_Color.jpg"
+ },
+ "orangutan": {
+  "author": "Eleifert",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Orang_Utan,_Semenggok_Forest_Reserve,_Sarawak,_Borneo,_Malaysia.JPG",
+  "file": "Orang_Utan,_Semenggok_Forest_Reserve,_Sarawak,_Borneo,_Malaysia.JPG"
+ },
+ "baboon": {
+  "author": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Olive_baboon_Ngorongoro.jpg",
+  "file": "Olive_baboon_Ngorongoro.jpg"
+ },
+ "capybara": {
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg",
+  "file": "Capybaracropped.jpg"
+ },
+ "alpaca": {
+  "author": "KKPCW",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alpaca_in_Higashiyama_Zoo_-_1.jpg",
+  "file": "Alpaca_in_Higashiyama_Zoo_-_1.jpg"
+ },
+ "hare": {
+  "author": "Nagusb",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:European_hare_(_Lepus_europaeus).jpg",
+  "file": "European_hare_(_Lepus_europaeus).jpg"
+ },
+ "opossum": {
+  "author": "Cody Pope",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Opossum_2.jpg",
+  "file": "Opossum_2.jpg"
+ },
+ "groundhog": {
+  "author": "Cephas",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Marmota_monax_UL_04.jpg",
+  "file": "Marmota_monax_UL_04.jpg"
+ },
+ "prairiedog": {
+  "author": "Joe Ravi",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Black-Tailed_Prairie_Dog.jpg",
+  "file": "Black-Tailed_Prairie_Dog.jpg"
+ },
+ "weasel": {
+  "author": "Keven Law",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mustela_nivalis_-British_Wildlife_Centre-4.jpg",
+  "file": "Mustela_nivalis_-British_Wildlife_Centre-4.jpg"
+ },
+ "mongoose": {
+  "author": "J.M.Garg",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Herpestes_edwardsii_at_Hyderaba.jpg",
+  "file": "Herpestes_edwardsii_at_Hyderaba.jpg"
+ },
+ "tasmaniandevil": {
+  "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg",
+  "file": "Sarcophilus_harrisii_taranna.jpg"
+ },
+ "echidna": {
+  "author": "User:Fir0002",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Wild_shortbeak_echidna.jpg",
+  "file": "Wild_shortbeak_echidna.jpg"
+ },
+ "quokka": {
+  "author": "Christophe95",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+  "file": "Setonix_brachyurus_on_Rottnest_Island_1.jpg"
+ },
+ "arcticfox": {
+  "author": "Jonatan Pie ( unsplash.com/@r3dmax )",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_(cropped_3).jpg",
+  "file": "Vulpes_lagopus_in_Iceland_(cropped_3).jpg"
+ },
+ "fennec": {
+  "author": "Drew Avery",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+  "file": "Fennec_Fox_Vulpes_zerda.jpg"
+ },
+ "warthog": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_warthog_(Phacochoerus_africanus_sundevallii)_male.jpg",
+  "file": "Southern_warthog_(Phacochoerus_africanus_sundevallii)_male.jpg"
+ },
+ "okapi": {
+  "author": "Daniel Jolivet",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+  "file": "Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+ },
+ "ibex": {
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg",
+  "file": "003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg"
+ },
+ "wildebeest": {
+  "author": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Wildebeest,_Ngorongoro.jpg",
+  "file": "Blue_Wildebeest,_Ngorongoro.jpg"
+ },
+ "muskox": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Muskox_(Ovibos_moschatus)_male_Dovrefjell_4.jpg",
+  "file": "Muskox_(Ovibos_moschatus)_male_Dovrefjell_4.jpg"
+ },
+ "bluewhale": {
+  "author": "NOAA Photo Library",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+  "file": "Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+ },
+ "spermwhale": {
+  "author": "Gabriel Barathieu",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+  "file": "Mother_and_baby_sperm_whale.jpg"
+ },
+ "porpoise": {
+  "author": "Ecomare/Salko de Wolf",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ecomare_-_bruinvis_Michael_in_2015_(bruinvis-michael2015-9313-sw).jpg",
+  "file": "Ecomare_-_bruinvis_Michael_in_2015_(bruinvis-michael2015-9313-sw).jpg"
+ },
+ "flyingsquirrel": {
+  "author": "Henrique Pacheco",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Glaucomys_sabrinus_248041903_(cropped).jpg",
+  "file": "Glaucomys_sabrinus_248041903_(cropped).jpg"
+ },
+ "chinchilla": {
+  "author": "Guérin Nicolas ( messages )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chinchilla_lanigera_(Wroclaw_zoo)-2.JPG",
+  "file": "Chinchilla_lanigera_(Wroclaw_zoo)-2.JPG"
+ },
+ "gerbil": {
+  "author": "Alastair Rae from London, United Kingdom",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Meriones_unguiculatus_(wild).jpg",
+  "file": "Meriones_unguiculatus_(wild).jpg"
+ },
+ "hawk": {
+  "author": "Norbert Kenntner, Berlin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Northern_Goshawk_ad_M2.jpg",
+  "file": "Northern_Goshawk_ad_M2.jpg"
+ },
+ "cockatoo": {
+  "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_Tas_2.jpg",
+  "file": "Cacatua_galerita_Tas_2.jpg"
+ },
+ "budgie": {
+  "author": "Benjamint444",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Budgerigar-male-strzelecki-qld.jpg",
+  "file": "Budgerigar-male-strzelecki-qld.jpg"
+ },
+ "magpie": {
+  "author": "Alexis Lours",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+  "file": "Eurasian_magpie_2024_03_03_02.jpg"
+ },
+ "cuckoo": {
+  "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cuckoo_(51169010335).jpg",
+  "file": "Cuckoo_(51169010335).jpg"
+ },
+ "hornbill": {
+  "author": "Shantanu Kuveskar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg",
+  "file": "Great_hornbill_Photograph_by_Shantanu_Kuveskar.jpg"
+ },
+ "cassowary": {
+  "author": "Summerdrought",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+  "file": "Southern_Cassowary_7071.jpg"
+ },
+ "albatross": {
+  "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg",
+  "file": "Diomedea_exulans_-_SE_Tasmania.jpg"
+ },
+ "crane": {
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg",
+  "file": "Common_crane_grus_grus.jpg"
+ },
+ "kookaburra": {
+  "author": "Photo by: Paulweberphoto - paulweberphoto.com",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg",
+  "file": "Laughing_Kookaburra_1.jpg"
+ },
+ "pheasant": {
+  "author": "Estormiz",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_Oulu_20200524_02.jpg",
+  "file": "Phasianus_colchicus_Oulu_20200524_02.jpg"
+ },
+ "condor": {
+  "author": "Greg Hume",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AndeanCondorMale.jpg",
+  "file": "AndeanCondorMale.jpg"
+ },
+ "alligator": {
+  "author": "User:Postdlf",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:American_Alligator.jpg",
+  "file": "American_Alligator.jpg"
+ },
+ "rattlesnake": {
+  "author": "Turner Brockman",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Crotalus_atrox_-_Turner_Brockman_-_703977785.jpeg",
+  "file": "Crotalus_atrox_-_Turner_Brockman_-_703977785.jpeg"
+ },
+ "anaconda": {
+  "author": "MKAMPIS",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg",
+  "file": "Sucuri_verde.jpg"
+ },
+ "treefrog": {
+  "author": "Stijn99",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:European_tree_frog_(Hyla_arborea)_on_hemp-agrimony_(Eupatorium_cannabinum).jpg",
+  "file": "European_tree_frog_(Hyla_arborea)_on_hemp-agrimony_(Eupatorium_cannabinum).jpg"
+ },
+ "dartfrog": {
+  "author": "H. Zell",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dendrobates_tinctorius_-_Karlsruhe_Zoo_05.jpg",
+  "file": "Dendrobates_tinctorius_-_Karlsruhe_Zoo_05.jpg"
+ },
+ "carp": {
+  "author": "George Chernilevsky",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_2008_G1_(cropped).jpg",
+  "file": "Cyprinus_carpio_2008_G1_(cropped).jpg"
+ },
+ "trout": {
+  "author": "USFWS Mountain Prairie",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Brown_Trout_(Salmo_trutta)_(53678765394).jpg",
+  "file": "Brown_Trout_(Salmo_trutta)_(53678765394).jpg"
+ },
+ "pike": {
+  "author": "Jik jik",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Esox_lucius_ZOO_1.jpg",
+  "file": "Esox_lucius_ZOO_1.jpg"
+ },
+ "cod": {
+  "author": "Wilhelm Thomas Fiege",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg",
+  "file": "Atlantic_Cod,_Atlantischer_Kabeljau_(Gadus_morhua).jpg"
+ },
+ "barracuda": {
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gran_barracuda_(Sphyraena_barracuda),_Yeda,_Arabia_Saudita,_2025-05-20,_DD_118.jpg",
+  "file": "Gran_barracuda_(Sphyraena_barracuda),_Yeda,_Arabia_Saudita,_2025-05-20,_DD_118.jpg"
+ },
+ "whaleshark": {
+  "author": "Abe Khao Lak",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+  "file": "Similan_Dive_Center_-_great_whale_shark.jpg"
+ },
+ "sardine": {
+  "author": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_2011.jpg",
+  "file": "Sardina_pilchardus_2011.jpg"
+ },
+ "angelfish": {
+  "author": "Donar Reiskoffer",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20110527_Sea_Life_Blankenberge_(6).jpg",
+  "file": "20110527_Sea_Life_Blankenberge_(6).jpg"
+ },
+ "bumblebee": {
+  "author": "Marco Almbauer",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris.jpg",
+  "file": "Bombus_terrestris.jpg"
+ },
+ "hornet": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Asian_hornet_(Vespa_velutina).jpg",
+  "file": "Asian_hornet_(Vespa_velutina).jpg"
+ },
+ "hermitcrab": {
+  "author": "Hans Hillewaert",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pagurus_bernhardus.jpg",
+  "file": "Pagurus_bernhardus.jpg"
+ },
+ "crayfish": {
+  "author": "Dragon187",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Astacus_astacus_male.jpg",
+  "file": "Astacus_astacus_male.jpg"
+ },
+ "mussel": {
+  "author": "Sharon Mollerus",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:California_Mussels_002.jpg",
+  "file": "California_Mussels_002.jpg"
+ },
+ "scallop": {
+  "author": "Rachael Norris and Marina Freudzon / Mayscallop at en.wikipedia",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Argopecten_irradians.jpg",
+  "file": "Argopecten_irradians.jpg"
+ },
+ "krill": {
+  "author": "Krill666.jpg : Uwe Kils I am willing to give the image in 1700 resolution to Wik",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Antarctic_krill_(Euphausia_superba).jpg",
+  "file": "Antarctic_krill_(Euphausia_superba).jpg"
+ },
+ "locust": {
+  "author": "Christiaan Kooyman",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:SGR_laying.jpg",
+  "file": "SGR_laying.jpg"
+ },
+ "stagbeetle": {
+  "author": "J.F. Gaffard",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus.jpg",
+  "file": "Lucanus_cervus.jpg"
  }
 };
