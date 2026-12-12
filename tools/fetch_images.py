@@ -38,7 +38,9 @@ PHOTO_FROM = {"anglerfish": "Lophius piscatorius", "cucumber": "Giant California
               "clam": "Hard clam", "caterpillar": "Caterpillar",
               "centipede": "Scolopendra cingulata", "flyingfish": "Cheilopogon", "butterfly": "Aglais io",
               "gecko": "Tokay gecko", "giraffe": "Reticulated giraffe", "kangaroo": "Eastern grey kangaroo",
-              "mosquito": "Culex pipiens"}
+              "mosquito": "Culex pipiens",
+              "millipede": "Archispirostreptus gigas", "tarantula": "Brachypelma hamorii",
+              "brittlestar": "Ophiura ophiura", "wasp": "Common wasp"}
 
 for ident, _, title, _ in animals:
     title = PHOTO_FROM.get(ident, title)
