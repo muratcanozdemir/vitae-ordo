@@ -1,0 +1,9 @@
+# Creature maker
+
+A children's game: pick clues, and a photo appears when exactly one animal fits.
+
+- Play: open `index.html`. No build step.
+- Animals and clues: `data.js`. After editing, run `node tools/check.js`.
+- Photos: `python3 -I tools/fetch_images.py` (delete an image to fetch it again). Credits are in `credits.js` and shown under each photo.
+- Release: the repository must be public (on a free plan), then Settings, Pages, deploy from branch `main`, folder `/`.
+- Photo credits and licences: [CREDITS.md](CREDITS.md).

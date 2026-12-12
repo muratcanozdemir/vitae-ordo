@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creature maker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%277%27 fill=%27gold%27/%3E%3C/svg%3E">
+<meta name="description" content="Pick clues and discover which animal you made.">
+<link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="container bar">
+  <h1>Creature maker</h1>
+  <button class="btn btn--primary" id="reset" type="button" disabled>Start over</button>
+</header>
+<main class="container game">
+  <div class="clues" id="clues"><noscript><p>This game needs JavaScript turned on.</p></noscript></div>
+  <aside class="stage">
+    <div class="card" id="card">
+      <h2 id="title" aria-live="polite">Pick some clues</h2>
+      <div class="photo" id="photo"><p class="mystery">?</p></div>
+      <p id="hint">Who will you make?</p>
+      <p class="credit" id="credit"></p>
+    </div>
+  </aside>
+</main>
+<script src="data.js"></script>
+<script src="match.js"></script>
+<script src="credits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
