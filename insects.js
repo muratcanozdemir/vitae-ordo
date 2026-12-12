@@ -1,0 +1,100 @@
+/* Insect vocabulary and insects, in the same shape as data.js.
+   Edit here; run `node tools/check.js insects` afterwards.
+   An id also used in data.js is the same creature: it shares the photo. */
+const INSECT_GROUPS = [
+  ["form", "What shape is it?", {dome:"Round dome", beetle:"Hard oval", butterfly:"Big flat wings", waist:"Tiny waist", fly:"Big-eyed flyer", hopper:"Jumping legs", long:"Long and thin", shield:"Flat shield", grub:"Soft and wormy"}],
+  ["colour", "What colour is it?", {black:"Black", brown:"Brown", red:"Red", orange:"Orange", yellow:"Yellow", green:"Green", blue:"Blue", white:"White"}],
+  ["mark", "What pattern does it have?", {stripes:"Stripes", spots:"Spots", shiny:"Shiny", fuzzy:"Fuzzy"}],
+  ["wings", "What are its wings like?", {clear:"See-through", colour:"Colourful", cover:"Hard covers", none:"No wings"}],
+  ["size", "How big?", {speck:"Like a crumb", small:"Like a fingernail", medium:"Like a thumb", big:"Like your hand"}],
+  ["home", "Where do you find it?", {house:"In the house", garden:"Garden", farm:"Farm field", forest:"Forest", meadow:"Meadow", water:"Near water", desert:"Desert", animals:"On people and animals"}],
+  ["food", "What does it eat?", {nectar:"Nectar", leaves:"Leaves", sap:"Plant juice", wood:"Wood", seeds:"Seeds and nuts", bugs:"Bugs", blood:"Blood", scraps:"Leftovers", cloth:"Cloth and paper", dung:"Dung"}],
+  ["move", "How does it move?", {fly:"Flies", hop:"Jumps", run:"Runs fast", walk:"Crawls", swim:"Swims or skates", dig:"Digs"}],
+  ["power", "Any superpowers?", {toxic:"Do not touch", glow:"Glows", sound:"Sings", team:"Lives in a team", change:"Changes body as it grows", hide:"Camouflage", night:"Out at night", stink:"Stinks", strong:"Super strong", silk:"Makes silk"}],
+  ["extra", "Anything special?", {feelers:"Very long feelers", jaws:"Big jaws or pincers", horn:"Horn", snout:"Long nose or beak", tongue:"Curly tongue", tail:"Tail"}]
+];
+
+/* [id, name, Wikipedia title, "tags"] — tags are group.tag */
+const INSECTS = [
+["bee","Honey bee","Western honey bee","form.waist colour.yellow colour.brown mark.stripes mark.fuzzy wings.clear size.small home.garden home.meadow food.nectar move.fly power.toxic power.team power.change extra.tongue"],
+["bumblebee","Bumblebee","Bombus terrestris","form.waist colour.black colour.yellow mark.stripes mark.fuzzy wings.clear size.small size.medium home.garden home.meadow food.nectar move.fly power.toxic power.team power.change"],
+["carpenterbee","Carpenter bee","Xylocopa violacea","form.waist colour.black colour.blue mark.shiny mark.fuzzy wings.clear wings.colour size.medium home.garden home.forest food.nectar move.fly power.toxic"],
+["wasp","Wasp","Vespula germanica","form.waist colour.yellow colour.black mark.stripes wings.clear size.small home.garden home.meadow food.bugs food.nectar move.fly power.toxic power.team power.change"],
+["paperwasp","Paper wasp","Polistes dominula","form.waist form.long colour.yellow colour.black mark.stripes wings.clear size.small home.house home.garden food.bugs food.nectar move.fly power.toxic power.team"],
+["hornet","Hornet","European hornet","form.waist colour.brown colour.yellow colour.black mark.stripes wings.clear size.medium home.forest food.bugs move.fly power.toxic power.team power.strong"],
+["orientalhornet","Oriental hornet","Vespa orientalis","form.waist colour.brown colour.orange colour.yellow mark.stripes wings.clear size.medium home.desert home.garden food.bugs food.scraps move.fly move.dig power.toxic power.team"],
+["ant","Ant","Ant","form.waist colour.black colour.brown wings.none size.speck size.small home.garden home.forest home.house food.scraps food.seeds move.walk move.dig power.team power.strong power.change extra.jaws"],
+["fireant","Fire ant","Solenopsis invicta","form.waist colour.red colour.brown wings.none size.speck home.meadow home.garden food.scraps food.bugs move.walk move.dig power.toxic power.team extra.jaws"],
+["carpenterant","Carpenter ant","Camponotus","form.waist colour.black wings.none size.small home.forest home.house food.wood food.bugs move.walk move.dig power.team power.strong extra.jaws"],
+
+["butterfly","Peacock butterfly","Aglais io","form.butterfly colour.red colour.brown mark.spots wings.colour size.medium home.garden home.meadow home.forest food.nectar move.fly power.change power.hide extra.tongue"],
+["monarch","Monarch butterfly","Monarch butterfly","form.butterfly colour.orange colour.black mark.stripes mark.spots wings.colour size.big home.meadow home.garden food.nectar move.fly power.change power.toxic extra.tongue"],
+["swallowtail","Swallowtail","Papilio machaon","form.butterfly colour.yellow colour.black mark.stripes wings.colour size.big home.meadow home.garden food.nectar move.fly power.change extra.tongue extra.tail"],
+["tigerswallowtail","Tiger swallowtail","Papilio glaucus","form.butterfly colour.yellow colour.black mark.stripes wings.colour size.big home.forest home.garden food.nectar move.fly power.change extra.tongue extra.tail"],
+["admiral","Red admiral","Vanessa atalanta","form.butterfly colour.black colour.red mark.stripes wings.colour size.medium home.garden home.forest food.nectar food.sap move.fly power.change extra.tongue"],
+["paintedlady","Painted lady","Vanessa cardui","form.butterfly colour.orange colour.brown mark.spots wings.colour size.medium home.meadow home.desert food.nectar move.fly power.change extra.tongue"],
+["cabbagewhite","Cabbage white","Pieris brassicae","form.butterfly colour.white mark.spots wings.colour size.medium home.farm home.garden food.nectar move.fly power.change extra.tongue"],
+["brimstone","Brimstone butterfly","Gonepteryx rhamni","form.butterfly colour.yellow colour.green wings.colour size.medium home.forest home.meadow food.nectar move.fly power.change power.hide extra.tongue"],
+["commonblue","Common blue","Polyommatus icarus","form.butterfly colour.blue wings.colour size.small home.meadow food.nectar move.fly power.change extra.tongue"],
+["moth","Luna moth","Luna moth","form.butterfly colour.green colour.white wings.colour size.big home.forest move.fly power.night power.change power.hide extra.tail"],
+["deathshead","Death's-head hawk moth","Acherontia atropos","form.butterfly colour.brown colour.yellow mark.stripes mark.fuzzy wings.colour size.big home.farm home.desert food.nectar move.fly power.night power.sound power.change"],
+["hawkmoth","Hummingbird hawk moth","Macroglossum stellatarum","form.butterfly colour.brown colour.orange mark.fuzzy wings.colour wings.clear size.medium home.garden food.nectar move.fly power.change extra.tongue extra.tail"],
+["clothesmoth","Clothes moth","Tineola bisselliella","form.butterfly colour.brown colour.yellow wings.colour size.speck home.house food.cloth move.fly move.walk power.night power.change power.silk"],
+["silkworm","Silkworm","Bombyx mori","form.grub colour.white size.medium home.farm food.leaves move.walk power.change power.silk extra.horn"],
+["caterpillar","Caterpillar","Caterpillar","form.grub form.long colour.green mark.stripes wings.none size.medium home.garden home.forest food.leaves move.walk power.change power.hide"],
+
+["ladybug","Ladybug","Coccinellidae","form.dome colour.red colour.black mark.spots mark.shiny wings.cover size.small home.garden home.meadow food.bugs move.fly move.walk power.change"],
+["coloradobeetle","Colorado potato beetle","Colorado potato beetle","form.dome colour.yellow colour.black mark.stripes wings.cover size.small home.farm food.leaves move.walk power.change"],
+["japanesebeetle","Japanese beetle","Japanese beetle","form.dome form.beetle colour.green colour.brown mark.shiny wings.cover size.small home.garden home.farm food.leaves move.fly move.walk power.team power.change"],
+["beetle","Rose chafer","Cetonia aurata","form.beetle colour.green mark.shiny wings.cover size.small size.medium home.garden home.meadow food.nectar move.fly move.walk power.change"],
+["junebug","Green June beetle","Cotinis nitida","form.beetle colour.green colour.brown mark.shiny wings.cover size.medium home.farm home.garden food.sap food.leaves move.fly move.dig power.change"],
+["cockchafer","Cockchafer","Cockchafer","form.beetle colour.brown mark.fuzzy wings.cover size.medium home.forest home.farm food.leaves move.fly move.dig power.night power.change"],
+["scarab","Sacred scarab","Scarabaeus sacer","form.beetle colour.black wings.cover size.medium home.desert food.dung move.walk move.dig power.strong power.change"],
+["stagbeetle","Stag beetle","Lucanus cervus","form.beetle colour.brown colour.black wings.cover size.big home.forest food.sap move.fly move.walk power.strong power.change extra.jaws"],
+["rhinobeetle","Rhinoceros beetle","Oryctes nasicornis","form.beetle colour.brown mark.shiny wings.cover size.medium size.big home.forest home.garden move.walk move.dig power.strong power.night power.change extra.horn"],
+["groundbeetle","Ground beetle","Carabus auratus","form.beetle colour.green colour.orange mark.shiny wings.cover size.medium home.garden home.farm food.bugs move.run power.night power.stink extra.jaws"],
+["tigerbeetle","Tiger beetle","Cicindela campestris","form.beetle colour.green mark.spots mark.shiny wings.cover size.small home.meadow home.desert food.bugs move.run move.fly extra.jaws"],
+["divingbeetle","Diving beetle","Dytiscus marginalis","form.beetle colour.black colour.green mark.shiny wings.cover size.medium home.water food.bugs move.swim move.fly power.change extra.jaws"],
+["longhorn","Longhorn beetle","Cerambyx cerdo","form.beetle form.long colour.black colour.brown wings.cover size.big home.forest food.wood food.sap move.walk move.fly power.sound power.change extra.feelers"],
+["palmweevil","Red palm weevil","Rhynchophorus ferrugineus","form.beetle colour.red colour.orange mark.spots wings.cover size.medium home.farm home.desert food.wood move.fly move.walk power.change extra.snout"],
+["weevil","Nut weevil","Curculio nucum","form.beetle colour.brown mark.fuzzy wings.cover size.speck size.small home.forest home.garden food.seeds move.walk power.change extra.snout"],
+["firefly","Firefly","Firefly","form.beetle form.long colour.brown colour.black wings.cover size.small home.meadow home.forest home.water move.fly power.glow power.night power.change"],
+
+["glowworm","Glow-worm","Lampyris noctiluca","form.long form.grub colour.brown wings.none size.small home.meadow home.garden food.bugs move.walk power.glow power.night power.change"],
+
+["grasshopper","Grasshopper","Grasshopper","form.hopper colour.green colour.brown wings.clear size.medium home.meadow food.leaves move.hop move.fly power.sound power.hide"],
+["locust","Locust","Desert locust","form.hopper colour.yellow colour.brown mark.spots wings.clear size.medium size.big home.desert home.farm food.leaves move.hop move.fly power.team power.change"],
+["katydid","Great green bush cricket","Tettigonia viridissima","form.hopper colour.green wings.cover size.big home.meadow home.garden food.bugs food.leaves move.hop power.sound power.hide power.night extra.feelers"],
+["cricket","Field cricket","Gryllus campestris","form.hopper colour.black colour.brown mark.shiny wings.cover size.medium home.meadow home.farm food.leaves food.scraps move.hop move.dig power.sound power.night extra.feelers extra.tail"],
+["molecricket","Mole cricket","Gryllotalpa gryllotalpa","form.hopper form.long colour.brown mark.fuzzy wings.cover size.big home.farm home.garden home.water food.leaves food.bugs move.dig move.swim power.sound power.night extra.jaws extra.tail"],
+
+["fly","Housefly","Housefly","form.fly colour.black colour.brown wings.clear size.small home.house home.farm food.scraps food.dung move.fly power.change"],
+["fruitfly","Fruit fly","Drosophila melanogaster","form.fly colour.orange colour.brown colour.yellow wings.clear size.speck home.house food.scraps food.sap move.fly power.change power.team"],
+["horsefly","Horse fly","Horse-fly","form.fly colour.brown colour.black mark.stripes wings.clear size.medium home.farm home.water home.animals food.blood food.nectar move.fly power.toxic"],
+["hoverfly","Hoverfly","Episyrphus balteatus","form.fly colour.yellow colour.orange colour.black mark.stripes wings.clear size.small home.garden home.meadow food.nectar move.fly power.hide power.change"],
+["mosquito","Mosquito","Culex pipiens","form.fly form.long colour.brown mark.stripes wings.clear size.small home.water home.house food.blood food.nectar move.fly power.sound power.night power.toxic extra.snout"],
+["cranefly","Crane fly","Crane fly","form.fly form.long colour.brown wings.clear size.medium home.meadow home.water food.nectar move.fly power.night power.change"],
+
+["dragonfly","Dragonfly","Dragonfly","form.long colour.blue colour.green colour.red mark.shiny wings.clear size.big home.water food.bugs move.fly power.change power.strong extra.jaws"],
+["damselfly","Damselfly","Coenagrion puella","form.long colour.blue mark.stripes wings.clear size.medium home.water food.bugs move.fly power.change"],
+["mayfly","Mayfly","Mayfly","form.long colour.yellow colour.brown wings.clear size.small home.water move.fly power.team power.change extra.tail"],
+["lacewing","Green lacewing","Chrysoperla carnea","form.long colour.green wings.clear size.small home.garden food.bugs food.nectar move.fly power.night power.change extra.feelers"],
+["antlion","Antlion","Myrmeleon formicarius","form.grub colour.brown mark.fuzzy wings.none size.small home.desert home.forest food.bugs move.dig power.hide power.change extra.jaws"],
+["mantis","Praying mantis","European mantis","form.long colour.green colour.brown wings.cover size.big home.meadow home.garden food.bugs move.walk power.hide power.strong extra.jaws"],
+["stickinsect","Stick insect","Carausius morosus","form.long colour.brown colour.green wings.none size.big home.forest food.leaves move.walk power.hide power.night extra.feelers"],
+["earwig","Earwig","Forficula auricularia","form.long colour.brown mark.shiny wings.cover size.small home.garden home.house food.leaves food.scraps move.run power.night extra.jaws extra.tail"],
+["silverfish","Silverfish","Silverfish","form.long colour.white mark.shiny wings.none size.small home.house food.cloth food.scraps move.run power.night extra.feelers extra.tail"],
+["cockroach","Cockroach","American cockroach","form.shield colour.brown mark.shiny wings.cover size.big home.house food.scraps move.run power.night power.strong extra.feelers"],
+["termite","Termite","Termite","form.grub colour.white colour.yellow wings.none size.speck size.small home.forest home.house home.desert food.wood move.walk move.dig power.team power.change extra.jaws"],
+
+["cicada","Cicada","Cicada","form.fly colour.black colour.green wings.clear size.big home.forest food.sap move.fly power.sound power.change"],
+["aphid","Aphid","Aphid","form.dome colour.green wings.none size.speck home.garden home.farm food.sap move.walk power.team extra.feelers extra.snout"],
+["stinkbug","Stink bug","Brown marmorated stink bug","form.shield colour.brown mark.spots wings.cover size.small home.house home.farm food.sap move.walk move.fly power.stink extra.snout"],
+["shieldbug","Green shield bug","Palomena prasina","form.shield colour.green wings.cover size.small home.garden home.forest food.sap move.walk move.fly power.stink power.hide extra.snout"],
+["firebug","Firebug","Pyrrhocoris apterus","form.shield colour.red colour.black mark.spots size.small home.garden home.forest food.seeds food.sap move.walk power.team extra.snout"],
+["waterstrider","Water strider","Gerridae","form.long colour.brown colour.black wings.none size.small home.water food.bugs move.swim extra.snout"],
+["bedbug","Bed bug","Cimex lectularius","form.shield colour.brown colour.red wings.none size.speck home.house home.animals food.blood move.walk power.night power.stink power.toxic"],
+["flea","Flea","Flea","form.hopper colour.brown mark.shiny wings.none size.speck home.animals home.house food.blood move.hop power.strong power.toxic"],
+["louse","Head louse","Head louse","form.grub colour.brown colour.white wings.none size.speck home.animals food.blood move.walk power.team extra.jaws"]
+];
+if (typeof module !== "undefined") module.exports = { INSECT_GROUPS, INSECTS };

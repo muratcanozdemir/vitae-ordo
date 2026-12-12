@@ -2,11 +2,11 @@ const $ = id => document.getElementById(id);
 const picks = new Set();
 let buttons = {}, legends = {};
 let lang = "en";
-const SETS = { animals: { groups: GROUPS, list: ANIMALS }, plants: { groups: PLANT_GROUPS, list: PLANTS } };
+const SETS = { animals: { groups: GROUPS, list: ANIMALS }, plants: { groups: PLANT_GROUPS, list: PLANTS, words: "plant" }, insects: { groups: INSECT_GROUPS, list: INSECTS, words: "insect" } };
 let set = "animals";
 const groups = () => SETS[set].groups;
-/* Words in the chosen language. Plants replace some of the animal ones. */
-const words = () => set === "plants" ? { ...LANGS[lang], ...LANGS[lang].plant } : LANGS[lang];
+/* Words in the chosen language. */
+const words = () => wordsFor(LANGS[lang], SETS[set].words);
 
 /* One word or sentence in the chosen language, with {gaps} filled. */
 const t = (key, gaps = {}) => words()[key].replace(/\{(\w+)\}/g, (_, g) => gaps[g]);
@@ -22,7 +22,7 @@ function chip(tag) {
   const b = Object.assign(document.createElement("button"), { type: "button", className: "btn" });
   b.dataset.tag = tag;
   b.setAttribute("aria-pressed", "false");
-  const colour = set === "plants" && SWATCHES[tag], icon = set === "plants" && ICONS[tag];
+  const colour = set !== "animals" && SWATCHES[tag], icon = set !== "animals" && ICONS[tag];
   if (colour) {
     b.classList.add("swatch");
     b.classList.toggle("swatch--none", colour === "none");

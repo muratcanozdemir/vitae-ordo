@@ -1218,10 +1218,10 @@ const CREDITS = {
   "file": "7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg"
  },
  "flea": {
-  "author": "CDC/Janice Haney Carr",
-  "license": "Public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Flea_Scanning_Electron_Micrograph_False_Color.jpg",
-  "file": "Flea_Scanning_Electron_Micrograph_False_Color.jpg"
+  "author": "Luis Fernández García",
+  "license": "CC BY-SA 2.5 es",
+  "source": "https://commons.wikimedia.org/wiki/File:Ctenocephalides-canis.jpg",
+  "file": "Ctenocephalides-canis.jpg"
  },
  "orangutan": {
   "author": "Eleifert",
@@ -2488,5 +2488,305 @@ const CREDITS = {
   "license": "CC0",
   "source": "https://commons.wikimedia.org/wiki/File:Asparagus_harvest_(20279184531).jpg",
   "file": "Asparagus harvest (20279184531).jpg"
+ },
+ "carpenterbee": {
+  "author": "Gideon Pisanty ( Gidip ) גדעון פיזנטי",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Xylocopa_violacea_female_1.jpg",
+  "file": "Xylocopa_violacea_female_1.jpg"
+ },
+ "paperwasp": {
+  "author": "Judy Gallagher",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:European_Paper_Wasp_-_Polistes_dominula,_Saanichton,_British_Columbia,_August_5,_2016_(53552917108).jpg",
+  "file": "European_Paper_Wasp_-_Polistes_dominula,_Saanichton,_British_Columbia,_August_5,_2016_(53552917108).jpg"
+ },
+ "orientalhornet": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oriental_hornet_(Vespa_orientalis).jpg",
+  "file": "Oriental_hornet_(Vespa_orientalis).jpg"
+ },
+ "fireant": {
+  "author": "Stephen Ausmus",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_ants_01.jpg",
+  "file": "Fire_ants_01.jpg"
+ },
+ "carpenterant": {
+  "author": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Carpenter_ant_Tanzania_crop.jpg",
+  "file": "Carpenter_ant_Tanzania_crop.jpg"
+ },
+ "monarch": {
+  "author": "Photo by and (c)2007 Derek Ramsey ( Ram-Man )",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg",
+  "file": "Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg"
+ },
+ "swallowtail": {
+  "author": "Entomolo",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:PapilioMachaon2016_001.JPG",
+  "file": "PapilioMachaon2016_001.JPG"
+ },
+ "tigerswallowtail": {
+  "author": "HaarFager at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pristine_Eastern_Tiger_Swallowtail.jpg",
+  "file": "Pristine_Eastern_Tiger_Swallowtail.jpg"
+ },
+ "admiral": {
+  "author": "Christian Fischer",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:VanessaAtalanta_Closeup.jpg",
+  "file": "VanessaAtalanta_Closeup.jpg"
+ },
+ "paintedlady": {
+  "author": "Jean-Pol GRANDMONT",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:0_Belle-dame_(Vanessa_cardui)_-_Echinacea_purpurea_-_Havr%C3%A9_(3).jpg",
+  "file": "0_Belle-dame_(Vanessa_cardui)_-_Echinacea_purpurea_-_Havré_(3).jpg"
+ },
+ "cabbagewhite": {
+  "author": "gailhampshire from Cradley, Malvern, U.K",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Large_White._Pieris_brassicae_-_Flickr_-_gailhampshire_(1).jpg",
+  "file": "Large_White._Pieris_brassicae_-_Flickr_-_gailhampshire_(1).jpg"
+ },
+ "brimstone": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Common_brimstone_butterfly_(Gonepteryx_rhamni)_male_in_flight.jpg",
+  "file": "Common_brimstone_butterfly_(Gonepteryx_rhamni)_male_in_flight.jpg"
+ },
+ "commonblue": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Common_blue_(Polyommatus_icarus)_male_Turna.jpg",
+  "file": "Common_blue_(Polyommatus_icarus)_male_Turna.jpg"
+ },
+ "deathshead": {
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Acherontia_atropos_MHNT_dos.jpg",
+  "file": "Acherontia_atropos_MHNT_dos.jpg"
+ },
+ "hawkmoth": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hummingbird_hawk_moth_(Macroglossum_stellatarum)_in_flight.jpg",
+  "file": "Hummingbird_hawk_moth_(Macroglossum_stellatarum)_in_flight.jpg"
+ },
+ "clothesmoth": {
+  "author": "Olaf Leillinger",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Tineola.bisselliella.7218.jpg",
+  "file": "Tineola.bisselliella.7218.jpg"
+ },
+ "silkworm": {
+  "author": "Gerd A.T. Müller",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bombyx_mori_Caterpillar_30days_02.jpg",
+  "file": "Bombyx mori Caterpillar 30days 02.jpg"
+ },
+ "coloradobeetle": {
+  "author": "Scott Bauer, USDA ARS",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Colorado_potato_beetle.jpg",
+  "file": "Colorado_potato_beetle.jpg"
+ },
+ "japanesebeetle": {
+  "author": "Bruce Marlin",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Popillia_japonica.jpg",
+  "file": "Popillia_japonica.jpg"
+ },
+ "junebug": {
+  "author": "Coveredinsevindust at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_june_beetle2.jpg",
+  "file": "Green_june_beetle2.jpg"
+ },
+ "cockchafer": {
+  "author": "Frank Vassen from Brussels, Belgium",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanneton_commun_(Melolontha_melolontha)_%E2%99%80,_Parc_de_Woluw%C3%A9,_Bruxelles_(51222810874).jpg",
+  "file": "Hanneton_commun_(Melolontha_melolontha)_♀,_Parc_de_Woluwé,_Bruxelles_(51222810874).jpg"
+ },
+ "scarab": {
+  "author": "Sarefo",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scarabaeus.sacer.jpg",
+  "file": "Scarabaeus.sacer.jpg"
+ },
+ "rhinobeetle": {
+  "author": "Hectonichus",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oryctes_nasicornis-002.jpg",
+  "file": "Oryctes_nasicornis-002.jpg"
+ },
+ "groundbeetle": {
+  "author": "Soebe",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Carabus_auratus_with_prey.jpg",
+  "file": "Carabus_auratus_with_prey.jpg"
+ },
+ "tigerbeetle": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_tiger_beetle_(Cicindela_campestris)_Sweden.jpg",
+  "file": "Green_tiger_beetle_(Cicindela_campestris)_Sweden.jpg"
+ },
+ "divingbeetle": {
+  "author": "Dytiscus_marginalis_01_by-dpc.jpg : David Perez derivative work: B kimmel ( talk",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dytiscus_marginalis_01_by-dpckk.jpg",
+  "file": "Dytiscus marginalis 01 by-dpckk.jpg"
+ },
+ "longhorn": {
+  "author": "Beko",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cerambyx_cerdo_Linnaeus,_1758_-_Great_Capricorn_Beetle_01.jpg",
+  "file": "Cerambyx_cerdo_Linnaeus,_1758_-_Great_Capricorn_Beetle_01.jpg"
+ },
+ "palmweevil": {
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhynchophorus_ferrugineus_MHNT.jpg",
+  "file": "Rhynchophorus_ferrugineus_MHNT.jpg"
+ },
+ "weevil": {
+  "author": "Lukas Jonaitis from Vilnius, Lithuania",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Lukjonis_-_Bug_-_Curculio_nucum.jpg",
+  "file": "Flickr_-_Lukjonis_-_Bug_-_Curculio_nucum.jpg"
+ },
+ "glowworm": {
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Lampyris_noctiluca_(female).jpg",
+  "file": "(MHNT) Lampyris noctiluca (female).jpg"
+ },
+ "katydid": {
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Tettigonia_viridissima_on_Avena_fatua.jpg",
+  "file": "(MHNT)_Tettigonia_viridissima_on_Avena_fatua.jpg"
+ },
+ "molecricket": {
+  "author": "Eszter Kovács",
+  "license": "CC BY-SA 2.0 de",
+  "source": "https://commons.wikimedia.org/wiki/File:Gryllotalpa_gryllotalpa_vorne-oben.jpg",
+  "file": "Gryllotalpa_gryllotalpa_vorne-oben.jpg"
+ },
+ "fruitfly": {
+  "author": "Sanjay Acharya",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_Proboscis.jpg",
+  "file": "Drosophila_melanogaster_Proboscis.jpg"
+ },
+ "horsefly": {
+  "author": "Bruce Marlin",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Horse_fly_Tabanus_2.jpg",
+  "file": "Horse_fly_Tabanus_2.jpg"
+ },
+ "hoverfly": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Marmalade_hoverfly_(Episyrphus_balteatus)_male_Wengen_2.jpg",
+  "file": "Marmalade_hoverfly_(Episyrphus_balteatus)_male_Wengen_2.jpg"
+ },
+ "cranefly": {
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tipulidae_April_2008-2.jpg",
+  "file": "Tipulidae_April_2008-2.jpg"
+ },
+ "damselfly": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Azure_damselfly_(Coenagrion_puella)_male_Montiaghs_Moss.jpg",
+  "file": "Azure_damselfly_(Coenagrion_puella)_male_Montiaghs_Moss.jpg"
+ },
+ "mayfly": {
+  "author": "Richard Bartz , Munich aka Makro Freak Image:MFB.jpg",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg",
+  "file": "Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg"
+ },
+ "lacewing": {
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Chrysoperla_carnea_-_dorsal_view.jpg",
+  "file": "(MHNT)_Chrysoperla_carnea_-_dorsal_view.jpg"
+ },
+ "antlion": {
+  "author": "Anders Endrestøl, Norsk institutt for naturforskning",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Myrmeleon_bore_larva.jpg",
+  "file": "Myrmeleon bore larva.jpg"
+ },
+ "earwig": {
+  "author": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:European_earwig_(81241).jpg",
+  "file": "European_earwig_(81241).jpg"
+ },
+ "silverfish": {
+  "author": "Christian Fischer",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:LepismaSaccharina.jpg",
+  "file": "LepismaSaccharina.jpg"
+ },
+ "cicada": {
+  "author": "Judy Gallagher",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cicada_-_Neotibicen_linnei,_Woodbridge,_Virginia.jpg",
+  "file": "Cicada_-_Neotibicen_linnei,_Woodbridge,_Virginia.jpg"
+ },
+ "aphid": {
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aphids_September_2008-1.jpg",
+  "file": "Aphids_September_2008-1.jpg"
+ },
+ "stinkbug": {
+  "author": "Hectonichus",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pentatomidae_-_Halyomorpha_halys-001.JPG",
+  "file": "Pentatomidae_-_Halyomorpha_halys-001.JPG"
+ },
+ "shieldbug": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_shield_bug_(Palomena_prasina)_3.jpg",
+  "file": "Green_shield_bug_(Palomena_prasina)_3.jpg"
+ },
+ "firebug": {
+  "author": "Divotomezove",
+  "license": "Attribution",
+  "source": "https://commons.wikimedia.org/wiki/File:Firebug.jpg",
+  "file": "Firebug.jpg"
+ },
+ "waterstrider": {
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Water_strider_(Gerridae_sp.)_Makiling.jpg",
+  "file": "Water_strider_(Gerridae_sp.)_Makiling.jpg"
+ },
+ "bedbug": {
+  "author": "AJC1 from UK",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bed_bug,_Cimex_lectularius_(9627010587).jpg",
+  "file": "Bed_bug,_Cimex_lectularius_(9627010587).jpg"
+ },
+ "louse": {
+  "author": "Gilles San Martin",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Male_human_head_louse.jpg",
+  "file": "Male_human_head_louse.jpg"
  }
 };
