@@ -5,6 +5,8 @@
 @import url("./tokens.css");
 @import url("./base.css");
 
+@font-face { font-family: "Fredoka"; src: url("./fonts/fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); padding-block: var(--space-md); }
 .game { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; padding-bottom: var(--space-2xl); }
 .clues { display: grid; gap: var(--space-lg); }
