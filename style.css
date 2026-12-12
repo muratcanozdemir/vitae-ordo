@@ -5,9 +5,10 @@
 @import url("./tokens.css");
 @import url("./base.css");
 
-@font-face { font-family: "Fredoka"; src: url("./fonts/fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("./fonts/nunito.ttf") format("truetype"); font-weight: 200 1000; font-display: swap; }
 
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); padding-block: var(--space-md); }
+.langs { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-inline-start: auto; }
 .game { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; padding-bottom: var(--space-2xl); }
 .clues { display: grid; gap: var(--space-lg); }
 fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
@@ -42,6 +43,7 @@ legend { font-size: var(--text-lg); font-weight: 600; padding: 0 0 var(--space-x
 
 @media (max-width: 60rem) {
   .game { grid-template-columns: minmax(0, 1fr); }
+  .langs { order: 1; width: 100%; margin-inline-start: 0; }
   .stage { order: -1; z-index: var(--z-sticky); top: var(--space-xs); }
   .card { padding: var(--space-sm) var(--space-md) var(--space-lg); gap: var(--space-2xs); }
   .card h2 { font-size: var(--text-xl); }

@@ -1,16 +1,26 @@
 const $ = id => document.getElementById(id);
 const picks = new Set();
-const label = {};
+const buttons = {}, legends = {};
+let lang = "en";
+
+/* One word or sentence in the chosen language, with {gaps} filled. */
+const t = (key, gaps = {}) => LANGS[lang][key].replace(/\{(\w+)\}/g, (_, g) => gaps[g]);
+const question = group => LANGS[lang].groups?.[group] ?? GROUPS.find(g => g[0] === group)[1];
+const clueName = tag => {
+  const [group, key] = tag.split(".");
+  return LANGS[lang].clues?.[group][key] ?? GROUPS.find(g => g[0] === group)[2][key];
+};
+const animalName = a => LANGS[lang].names?.[a.id] ?? a.name;
 const photoCredits = typeof CREDITS === "undefined" ? {} : CREDITS;
 
-for (const [group, question, tags] of GROUPS) {
+for (const [group, , tags] of GROUPS) {
   const set = document.createElement("fieldset");
-  set.append(Object.assign(document.createElement("legend"), { textContent: question }));
+  legends[group] = document.createElement("legend");
+  set.append(legends[group]);
   const row = Object.assign(document.createElement("div"), { className: "chips" });
-  for (const [key, text] of Object.entries(tags)) {
+  for (const key of Object.keys(tags)) {
     const tag = `${group}.${key}`;
-    label[tag] = text;
-    const b = Object.assign(document.createElement("button"), { type: "button", className: "btn", textContent: text });
+    const b = buttons[tag] = Object.assign(document.createElement("button"), { type: "button", className: "btn" });
     b.dataset.tag = tag;
     b.setAttribute("aria-pressed", "false");
     b.addEventListener("click", () => {
@@ -26,22 +36,22 @@ for (const [group, question, tags] of GROUPS) {
 
 $("reset").addEventListener("click", () => {
   picks.clear();
-  document.querySelectorAll("[aria-pressed]").forEach(b => b.setAttribute("aria-pressed", "false"));
+  document.querySelectorAll("[data-tag]").forEach(b => b.setAttribute("aria-pressed", "false"));
   render();
 });
 
 /* The question whose answers best split the animals still in play. */
 function nextQuestion(list) {
   let best = null;
-  for (const [group, question, tags] of GROUPS) {
+  for (const [group, , tags] of GROUPS) {
     for (const key of Object.keys(tags)) {
       const tag = `${group}.${key}`;
       const n = list.filter(a => a.tags.includes(tag)).length;
       const score = Math.min(n, list.length - n);
-      if (!picks.has(tag) && score > 0 && (!best || score > best.score)) best = { score, question };
+      if (!picks.has(tag) && score > 0 && (!best || score > best.score)) best = { score, group };
     }
   }
-  return best ? best.question : "";
+  return best ? question(best.group) : "";
 }
 
 /* The photo starts whole inside a fixed frame. Zoom with the buttons, a pinch,
@@ -146,7 +156,7 @@ function holds(photo) {
   if (photo) {
     frame.tabIndex = 0;
     frame.setAttribute("role", "group");
-    frame.setAttribute("aria-label", "Photo. Plus and minus zoom, arrow keys move.");
+    frame.setAttribute("aria-label", t("viewer"));
   } else {
     frame.classList.remove("pannable");
     for (const name of ["tabindex", "role", "aria-label"]) frame.removeAttribute(name);
@@ -160,16 +170,16 @@ function mystery(text) {
 
 function showPhoto(animal) {
   const credit = photoCredits[animal.id];
-  if (!credit) return mystery("Photo coming soon");
-  const img = Object.assign(new Image(), { src: `images/${animal.id}.jpg`, alt: animal.name });
+  if (!credit) return mystery(t("noPhoto"));
+  const img = Object.assign(new Image(), { src: `images/${animal.id}.jpg`, alt: animalName(animal) });
   img.draggable = false;
   img.onload = place;
-  img.onerror = () => mystery("Photo coming soon");
+  img.onerror = () => mystery(t("noPhoto"));
   Object.assign(view, { zoom: 1, x: 0.5, y: 0.5 });
   $("photo").replaceChildren(img);
   holds(true);
   const link = Object.assign(document.createElement("a"), { href: credit.source, textContent: "Wikimedia Commons" });
-  $("credit").append(`Photo: ${credit.author}, ${credit.license}, `, link);
+  $("credit").append(`${t("photo")}: ${credit.author}, ${credit.license}, `, link);
 }
 
 /* Fade clues that no animal has together with the picks. They stay tappable. */
@@ -178,7 +188,7 @@ function fade() {
   document.querySelectorAll("[data-tag]").forEach(b => {
     const far = !picks.has(b.dataset.tag) && !fits.some(a => a.tags.includes(b.dataset.tag));
     b.classList.toggle("far", far);
-    far ? b.setAttribute("aria-description", "Makes a brand new creature") : b.removeAttribute("aria-description");
+    far ? b.setAttribute("aria-description", t("farAway")) : b.removeAttribute("aria-description");
   });
 }
 
@@ -189,22 +199,50 @@ function render() {
   $("credit").replaceChildren();
   fade();
   if (state === "found") {
-    $("title").textContent = `It's a match: ${list[0].name}!`;
-    $("hint").textContent = "Zoom in, then drag to look around.";
+    $("title").textContent = t("found", { name: animalName(list[0]) });
+    $("hint").textContent = t("lookAround");
     return showPhoto(list[0]);
   }
   if (state === "empty") {
-    $("title").textContent = "Pick some clues";
-    $("hint").textContent = "Who will you make?";
+    $("title").textContent = t("pick");
+    $("hint").textContent = t("who");
     return mystery("?");
   }
   if (state === "several") {
-    $("title").textContent = list.length === 1 ? "Someone is hiding" : `${list.length} animals could be this`;
-    $("hint").textContent = list.length === 1 ? "Add one more clue." : `Try answering: ${nextQuestion(list)}`;
+    $("title").textContent = list.length === 1 ? t("hiding") : t("several", { n: list.length });
+    $("hint").textContent = list.length === 1 ? t("oneMore") : t("answer", { question: nextQuestion(list) });
     return mystery("?".repeat(Math.min(list.length, 5)));
   }
   const near = list[0];
-  $("title").textContent = "You made a brand new creature!";
-  $("hint").textContent = `Closest real one: ${near.name}, without "${near.missed.map(t => label[t]).join('" and "')}".`;
-  mystery("New!");
+  const [open, close] = LANGS[lang].quote;
+  $("title").textContent = t("brandNew");
+  $("hint").textContent = t("closest", { name: animalName(near), clues: near.missed.map(tag => open + clueName(tag) + close).join(t("and")) });
+  mystery(t("newMark"));
 }
+
+/* Language: the address (?lang=de), then last time's choice, then the browser's. */
+function setLang(code) {
+  lang = code;
+  document.documentElement.lang = code;
+  document.title = $("name").textContent = t("title");
+  document.querySelector('meta[name="description"]').content = t("description");
+  $("reset").textContent = t("reset");
+  $("zoom-in").setAttribute("aria-label", t("zoomIn"));
+  $("zoom-out").setAttribute("aria-label", t("zoomOut"));
+  $("langs").setAttribute("aria-label", t("language"));
+  for (const b of $("langs").children) b.setAttribute("aria-pressed", b.lang === code);
+  for (const [group, el] of Object.entries(legends)) el.textContent = question(group);
+  for (const [tag, b] of Object.entries(buttons)) b.textContent = clueName(tag);
+  render();
+}
+
+/* Storage can be switched off; the game must still run. */
+const remember = code => { try { localStorage.setItem("lang", code); } catch {} };
+const remembered = () => { try { return localStorage.getItem("lang"); } catch { return null; } };
+
+for (const [code, words] of Object.entries(LANGS)) {
+  const b = Object.assign(document.createElement("button"), { type: "button", className: "btn", textContent: words.self, lang: code });
+  b.addEventListener("click", () => { remember(code); setLang(code); });
+  $("langs").append(b);
+}
+setLang([new URLSearchParams(location.search).get("lang"), remembered(), navigator.language.slice(0, 2)].find(code => code in LANGS) ?? "en");

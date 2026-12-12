@@ -10,11 +10,12 @@
 </head>
 <body>
 <header class="container bar">
-  <h1>Creature maker</h1>
+  <h1 id="name">Creature maker</h1>
+  <div class="langs" id="langs" role="group" aria-label="Language"></div>
   <button class="btn btn--primary" id="reset" type="button" disabled>Start over</button>
 </header>
 <main class="container game">
-  <div class="clues" id="clues"><noscript><p>This game needs JavaScript turned on.</p></noscript></div>
+  <div class="clues" id="clues"><noscript><p>This game needs JavaScript turned on.</p><p lang="de">Für dieses Spiel muss JavaScript eingeschaltet sein.</p><p lang="tr">Bu oyun için JavaScript açık olmalı.</p></noscript></div>
   <aside class="stage">
     <div class="card" id="card">
       <h2 id="title" aria-live="polite">Pick some clues</h2>
@@ -30,6 +31,7 @@
     </div>
   </aside>
 </main>
+<script src="i18n.js"></script>
 <script src="data.js"></script>
 <script src="match.js"></script>
 <script src="credits.js"></script>

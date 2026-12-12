@@ -19,6 +19,18 @@ for (const a of ANIMALS) {
   if (res.state === "found") lengths.push(picks.length);
   else unreachable.push(`${a[0]} (also fits: ${res.list.filter(x => x.id !== a[0]).map(x => x.id)})`);
 }
+const { LANGS } = require("../i18n.js");
+const gaps = [];
+for (const [code, words] of Object.entries(LANGS)) {
+  for (const key of Object.keys(LANGS.en)) if (!words[key]) gaps.push(`${code}: ${key}`);
+  if (code === "en") continue;
+  for (const [g, , tags] of GROUPS) {
+    if (!words.groups[g]) gaps.push(`${code}: question ${g}`);
+    for (const k of Object.keys(tags)) if (!words.clues[g]?.[k]) gaps.push(`${code}: clue ${g}.${k}`);
+  }
+  for (const a of ANIMALS) if (!words.names[a[0]]) gaps.push(`${code}: animal ${a[0]}`);
+}
+console.log("languages", Object.keys(LANGS).join(" "), "missing words:", gaps.length ? gaps : "none");
 console.log("animals", ANIMALS.length, "clues", known.size);
 console.log("unknown tags:", bad.length ? bad : "none");
 console.log("unreachable:", unreachable.length ? unreachable : "none");

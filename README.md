@@ -4,10 +4,11 @@ A children's game: pick clues, and a photo appears when exactly one animal fits.
 
 - Play: open `index.html`. No build step.
 - Animals and clues: `data.js`. After editing, run `node tools/check.js` (every animal reachable) and `node tools/combos.js` (what free picking gives).
+- Languages: English, German and Turkish in `i18n.js`; `?lang=de` or `?lang=tr` in the address picks one.
 - Photos: `python3 -I tools/fetch_images.py` (delete an image to fetch it again). Credits are in `credits.js` and shown under each photo.
 - Release: the repository must be public (on a free plan), then Settings, Pages, deploy from branch `main`, folder `/`.
 - Photo credits and licences: [CREDITS.md](CREDITS.md).
 
 ## Licences
 
-The code is MIT ([LICENSE](LICENSE)). The photos in `images/` are not: each keeps its own licence, listed in [CREDITS.md](CREDITS.md). The Fredoka font is under the SIL Open Font License ([fonts/OFL.txt](fonts/OFL.txt)).
+The code is MIT ([LICENSE](LICENSE)). The photos in `images/` are not: each keeps its own licence, listed in [CREDITS.md](CREDITS.md). The Nunito font is under the SIL Open Font License ([fonts/OFL.txt](fonts/OFL.txt)).
