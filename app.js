@@ -1,37 +1,59 @@
 const $ = id => document.getElementById(id);
 const picks = new Set();
-const buttons = {}, legends = {};
+let buttons = {}, legends = {};
 let lang = "en";
+const SETS = { animals: { groups: GROUPS, list: ANIMALS }, plants: { groups: PLANT_GROUPS, list: PLANTS } };
+let set = "animals";
+const groups = () => SETS[set].groups;
+/* Words in the chosen language. Plants replace some of the animal ones. */
+const words = () => set === "plants" ? { ...LANGS[lang], ...LANGS[lang].plant } : LANGS[lang];
 
 /* One word or sentence in the chosen language, with {gaps} filled. */
-const t = (key, gaps = {}) => LANGS[lang][key].replace(/\{(\w+)\}/g, (_, g) => gaps[g]);
-const question = group => LANGS[lang].groups?.[group] ?? GROUPS.find(g => g[0] === group)[1];
+const t = (key, gaps = {}) => words()[key].replace(/\{(\w+)\}/g, (_, g) => gaps[g]);
+const question = group => words().groups?.[group] ?? groups().find(g => g[0] === group)[1];
 const clueName = tag => {
   const [group, key] = tag.split(".");
-  return LANGS[lang].clues?.[group][key] ?? GROUPS.find(g => g[0] === group)[2][key];
+  return words().clues?.[group][key] ?? groups().find(g => g[0] === group)[2][key];
 };
-const animalName = a => LANGS[lang].names?.[a.id] ?? a.name;
+const animalName = a => words().names?.[a.id] ?? a.name;
 const photoCredits = typeof CREDITS === "undefined" ? {} : CREDITS;
 
-for (const [group, , tags] of GROUPS) {
-  const set = document.createElement("fieldset");
-  legends[group] = document.createElement("legend");
-  set.append(legends[group]);
-  const row = Object.assign(document.createElement("div"), { className: "chips" });
-  for (const key of Object.keys(tags)) {
-    const tag = `${group}.${key}`;
-    const b = buttons[tag] = Object.assign(document.createElement("button"), { type: "button", className: "btn" });
-    b.dataset.tag = tag;
-    b.setAttribute("aria-pressed", "false");
-    b.addEventListener("click", () => {
-      picks.has(tag) ? picks.delete(tag) : picks.add(tag);
-      b.setAttribute("aria-pressed", picks.has(tag));
-      render();
-    });
-    row.append(b);
+function chip(tag) {
+  const b = Object.assign(document.createElement("button"), { type: "button", className: "btn" });
+  b.dataset.tag = tag;
+  b.setAttribute("aria-pressed", "false");
+  const colour = set === "plants" && SWATCHES[tag], icon = set === "plants" && ICONS[tag];
+  if (colour) {
+    b.classList.add("swatch");
+    b.classList.toggle("swatch--none", colour === "none");
+    if (colour !== "none") b.style.setProperty("--swatch", colour);
+  } else if (icon) {
+    b.classList.add("pic");
+    b.innerHTML = icon;
   }
-  set.append(row);
-  $("clues").append(set);
+  b.append(document.createElement("span"));
+  b.addEventListener("click", () => {
+    picks.has(tag) ? picks.delete(tag) : picks.add(tag);
+    b.setAttribute("aria-pressed", picks.has(tag));
+    render();
+  });
+  return b;
+}
+
+function buildClues() {
+  buttons = {};
+  legends = {};
+  picks.clear();
+  $("clues").replaceChildren();
+  for (const [group, , tags] of groups()) {
+    const field = document.createElement("fieldset");
+    legends[group] = document.createElement("legend");
+    field.append(legends[group]);
+    const row = Object.assign(document.createElement("div"), { className: "chips" });
+    for (const key of Object.keys(tags)) row.append(buttons[`${group}.${key}`] = chip(`${group}.${key}`));
+    field.append(row);
+    $("clues").append(field);
+  }
 }
 
 $("reset").addEventListener("click", () => {
@@ -43,7 +65,7 @@ $("reset").addEventListener("click", () => {
 /* The question whose answers best split the animals still in play. */
 function nextQuestion(list) {
   let best = null;
-  for (const [group, , tags] of GROUPS) {
+  for (const [group, , tags] of groups()) {
     for (const key of Object.keys(tags)) {
       const tag = `${group}.${key}`;
       const n = list.filter(a => a.tags.includes(tag)).length;
@@ -184,7 +206,7 @@ function showPhoto(animal) {
 
 /* Fade clues that no animal has together with the picks. They stay tappable. */
 function fade() {
-  const fits = matchAnimals(ANIMALS, [...picks]).list.filter(a => !a.missed?.length);
+  const fits = matchAnimals(SETS[set].list, [...picks]).list.filter(a => !a.missed?.length);
   document.querySelectorAll("[data-tag]").forEach(b => {
     const far = !picks.has(b.dataset.tag) && !fits.some(a => a.tags.includes(b.dataset.tag));
     b.classList.toggle("far", far);
@@ -192,16 +214,43 @@ function fade() {
   });
 }
 
+/* One button per look-alike, to switch the photo between them. */
+function showTwins(list) {
+  const choose = animal => {
+    $("credit").replaceChildren();
+    for (const b of $("twins").children) b.setAttribute("aria-pressed", b.value === animal.id);
+    warn(animal);
+    showPhoto(animal);
+  };
+  $("twins").append(...list.map(animal => {
+    const b = Object.assign(document.createElement("button"), { type: "button", className: "btn", value: animal.id, textContent: animalName(animal) });
+    b.addEventListener("click", () => choose(animal));
+    return b;
+  }));
+  choose(list[0]);
+}
+
+const warn = animal => { $("careful").hidden = !animal.tags.includes("power.toxic"); };
+
 function render() {
-  const { state, list } = matchAnimals(ANIMALS, [...picks]);
+  const { state, list } = matchAnimals(SETS[set].list, [...picks]);
+  $("twins").replaceChildren();
+  $("careful").hidden = true;
   $("reset").disabled = !picks.size;
-  $("card").classList.toggle("found", state === "found");
+  $("card").classList.toggle("found", state === "found" || state === "alike");
   $("credit").replaceChildren();
   fade();
   if (state === "found") {
     $("title").textContent = t("found", { name: animalName(list[0]) });
     $("hint").textContent = t("lookAround");
+    warn(list[0]);
     return showPhoto(list[0]);
+  }
+  if (state === "alike") {
+    const next = nextQuestion(list);
+    $("title").textContent = t("lookalikes", { names: list.map(animalName).join(" / ") });
+    $("hint").textContent = next ? t("answer", { question: next }) : t("lookAround");
+    return showTwins(list);
   }
   if (state === "empty") {
     $("title").textContent = t("pick");
@@ -214,7 +263,7 @@ function render() {
     return mystery("?".repeat(Math.min(list.length, 5)));
   }
   const near = list[0];
-  const [open, close] = LANGS[lang].quote;
+  const [open, close] = words().quote;
   $("title").textContent = t("brandNew");
   $("hint").textContent = t("closest", { name: animalName(near), clues: near.missed.map(tag => open + clueName(tag) + close).join(t("and")) });
   mystery(t("newMark"));
@@ -230,19 +279,39 @@ function setLang(code) {
   $("zoom-in").setAttribute("aria-label", t("zoomIn"));
   $("zoom-out").setAttribute("aria-label", t("zoomOut"));
   $("langs").setAttribute("aria-label", t("language"));
+  $("careful").textContent = t("careful");
+  $("sets").setAttribute("aria-label", t("sets"));
+  for (const b of $("sets").children) {
+    b.textContent = t(b.value);
+    b.setAttribute("aria-pressed", b.value === set);
+  }
   for (const b of $("langs").children) b.setAttribute("aria-pressed", b.lang === code);
   for (const [group, el] of Object.entries(legends)) el.textContent = question(group);
-  for (const [tag, b] of Object.entries(buttons)) b.textContent = clueName(tag);
+  for (const [tag, b] of Object.entries(buttons)) b.lastChild.textContent = b.title = clueName(tag);
   render();
 }
 
 /* Storage can be switched off; the game must still run. */
-const remember = code => { try { localStorage.setItem("lang", code); } catch {} };
-const remembered = () => { try { return localStorage.getItem("lang"); } catch { return null; } };
+const remember = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
+const remembered = key => { try { return localStorage.getItem(key); } catch { return null; } };
+
+for (const name of Object.keys(SETS)) {
+  const b = Object.assign(document.createElement("button"), { type: "button", className: "btn", value: name });
+  b.addEventListener("click", () => {
+    if (name === set) return;
+    remember("set", set = name);
+    buildClues();
+    setLang(lang);
+  });
+  $("sets").append(b);
+}
 
 for (const [code, words] of Object.entries(LANGS)) {
   const b = Object.assign(document.createElement("button"), { type: "button", className: "btn", textContent: words.self, lang: code });
-  b.addEventListener("click", () => { remember(code); setLang(code); });
+  b.addEventListener("click", () => { remember("lang", code); setLang(code); });
   $("langs").append(b);
 }
-setLang([new URLSearchParams(location.search).get("lang"), remembered(), navigator.language.slice(0, 2)].find(code => code in LANGS) ?? "en");
+const asked = key => new URLSearchParams(location.search).get(key);
+set = [asked("set"), remembered("set")].find(name => Object.hasOwn(SETS, name ?? "")) ?? "animals";
+buildClues();
+setLang([asked("lang"), remembered("lang"), navigator.language.slice(0, 2)].find(code => code in LANGS) ?? "en");
