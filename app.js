@@ -58,11 +58,22 @@ function showPhoto(animal) {
   $("credit").append(`Photo: ${credit.author}, ${credit.license}, `, link);
 }
 
+/* Fade clues that no animal has together with the picks. They stay tappable. */
+function fade() {
+  const fits = matchAnimals(ANIMALS, [...picks]).list.filter(a => !a.missed?.length);
+  document.querySelectorAll("[data-tag]").forEach(b => {
+    const far = !picks.has(b.dataset.tag) && !fits.some(a => a.tags.includes(b.dataset.tag));
+    b.classList.toggle("far", far);
+    far ? b.setAttribute("aria-description", "Makes a brand new creature") : b.removeAttribute("aria-description");
+  });
+}
+
 function render() {
   const { state, list } = matchAnimals(ANIMALS, [...picks]);
   $("reset").disabled = !picks.size;
   $("card").classList.toggle("found", state === "found");
   $("credit").replaceChildren();
+  fade();
   if (state === "found") {
     $("title").textContent = `It's a match: ${list[0].name}!`;
     $("hint").textContent = "Press start over to make another.";

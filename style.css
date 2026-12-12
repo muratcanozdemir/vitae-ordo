@@ -19,6 +19,7 @@ legend { font-size: var(--text-lg); font-weight: 600; padding: 0 0 var(--space-x
 .btn:active { translate: 0 3px; box-shadow: 0 1px 0 var(--color-edge); }
 .btn[aria-pressed="true"] { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-paper); }
 .btn:disabled { background: var(--color-paper-2); color: var(--color-muted); box-shadow: none; cursor: not-allowed; translate: none; }
+.btn.far { background: transparent; border-style: dashed; color: var(--color-muted); box-shadow: none; }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent-deep); box-shadow: 0 4px 0 var(--color-accent-deep); }
 
 .stage { position: sticky; top: var(--space-md); filter: var(--shadow-paper); }
