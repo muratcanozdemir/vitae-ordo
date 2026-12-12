@@ -53,16 +53,39 @@ PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
               "dandelion": "Schönwald im Schwarzwald, Naturschutzgebiet Blindensee, Löwenzahn -- 2025 -- 7647.jpg",
               "maize": "Maiskolben-20170916-RM-170343.jpg",
               "sugarcane": "Sugarcane Field Srirangapatna Karnataka Jul22 R16 06192.jpg",
-              "fern": "Fern on hiking trail of Enkaizan hills.jpg"}
+              "fern": "Fern on hiking trail of Enkaizan hills.jpg",
+              "buttercup": "Scherpe boterbloem (Ranunculus acris) 01.JPG",
+              "mulberry": "Schildau Maulbeerbaum Fruechte rot 3.jpg",
+              "peach": "Peach tree branch with fruits (2).jpg",
+              "horsechestnut": "Horse chestnut tree in full bloom somewhere in the East Riding of Yorkshire, UK 01.jpg",
+              "dill": "Anethum graveolens20090812 475.jpg",
+              "chickpea": "CSIRO ScienceImage 3600 Chickpeas in glasshouse.jpg",
+              "lentil": "Lentil plants.jpg",
+              "apricot": "Prunus armeniaca Nubra Valley.jpg",
+              "fig": "Ripe fig fruit on tree (Ficus Carica) in Southern France.JPG",
+              "pistachio": "Pistacia vera Kerman.jpg",
+              "plum": "Šljiva Čačanska najbolja.JPG",
+              "almond": "Almonds growing on a tree near Corning-4329.jpg",
+              "garlic": "Knoblauch. Ernte 2023 2H1A9376WI.jpg",
+              "peanut": "Starr-130221-1608-Arachis hypogaea-leaves and flower-Waihee-Maui (24838171459).jpg",
+              "melon": "Cucumis melo Blewah.JPG",
+              "bellpepper": "Red, Yellow, and Green bell peppers.jpg",
+              "daffodil": "Narcissus pseudonarcissus Aberystwyth 26 Portrait.jpg",
+              "poplar": "Burgos (provincia) 1977 02.jpg",
+              "geranium": "Red Garden Geranium (Pelargonium Zonale) in Athens on April 30, 2023.jpg",
+              "thistle": "Cirsium vulgare flowerhead1 (12401282274).jpg",
+              "hazel": "Nüsse der Gemeinen Hasel.JPG",
+              "asparagus": "Asparagus harvest (20279184531).jpg"}
 
 # Trim empty or distracting background: (left, top, right, bottom) as fractions of the photo.
 CROP = {"fir": (.15, .08, .85, .92), "larch": (.18, .02, .82, .95), "yew": (.05, .12, .80, .85),
-        "walnut": (.08, .05, .92, .90), "daffodil": (0, .30, 1, .92), "daisy": (.20, .25, .93, .96),
+        "walnut": (.08, .05, .92, .90), "daisy": (.20, .25, .93, .96),
         "dandelion": (.42, .18, .90, .82), "cornflower": (.18, .10, .84, .86), "foxglove": (.12, .02, .80, 1),
         "orchid": (.30, 0, .98, 1), "lily": (.05, 0, .75, .75), "edelweiss": (.15, .05, .95, 1),
         "carrot": (.03, .03, 1, .93), "onion": (.03, .10, .96, .86), "tomato": (.09, .13, .90, .91),
         "strawberry": (.07, .09, .88, .87), "sugarcane": (0, .12, 1, .95), "pricklypear": (0, 0, 1, .76),
-        "moss": (0, .35, 1, 1)}
+        "moss": (0, .35, 1, 1),
+        "aloe": (0.25, 0, 1, 1), "horsechestnut": (0.1, 0.04, 0.96, 0.87), "watermelon": (0.08, 0.28, 0.95, 0.8), "broccoli": (0.0, 0.08, 1, 0.9), "cauliflower": (0.14, 0.1, 0.9, 0.95)}
 
 def crop(data, box):
     from PIL import Image  # only needed for cropped photos

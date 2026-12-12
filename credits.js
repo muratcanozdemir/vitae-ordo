@@ -1758,10 +1758,10 @@ const CREDITS = {
   "file": "צבעונים.JPG"
  },
  "daffodil": {
-  "author": "Unknown",
-  "license": "CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Narcissus_poeticus_subsp._radiiflorus.1658.jpg",
-  "file": "Narcissus_poeticus_subsp._radiiflorus.1658.jpg"
+  "author": "Kieran Roy Powell",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_Aberystwyth_26_Portrait.jpg",
+  "file": "Narcissus pseudonarcissus Aberystwyth 26 Portrait.jpg"
  },
  "snowdrop": {
   "author": "Unknown",
@@ -2008,5 +2008,485 @@ const CREDITS = {
   "license": "CC BY 2.5",
   "source": "https://commons.wikimedia.org/wiki/File:Tionesta-ac-moss2.jpg",
   "file": "Tionesta-ac-moss2.jpg"
+ },
+ "beech": {
+  "author": "GooseCanada",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fagus-sylvatica-cansiglio-forest-italy.jpg",
+  "file": "Fagus-sylvatica-cansiglio-forest-italy.jpg"
+ },
+ "spruce": {
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 3.0 ee",
+  "source": "https://commons.wikimedia.org/wiki/File:Kuusk_Keila-Paldiski_rdt_%C3%A4%C3%A4res.jpg",
+  "file": "Kuusk_Keila-Paldiski_rdt_ääres.jpg"
+ },
+ "linden": {
+  "author": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tilia-cordata2.JPG",
+  "file": "Tilia-cordata2.JPG"
+ },
+ "horsechestnut": {
+  "author": "Ridiculopathy",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Horse_chestnut_tree_in_full_bloom_somewhere_in_the_East_Riding_of_Yorkshire,_UK_01.jpg",
+  "file": "Horse chestnut tree in full bloom somewhere in the East Riding of Yorkshire, UK 01.jpg"
+ },
+ "poplar": {
+  "author": "LBM1948",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Burgos_(provincia)_1977_02.jpg",
+  "file": "Burgos (provincia) 1977 02.jpg"
+ },
+ "cypress": {
+  "author": "Andloukakis",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C%CF%82_%CE%94%CF%81%CF%85%CE%BC%CF%8C%CF%82_%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC%CF%82.jpg",
+  "file": "Εθνικός_Δρυμός_Σαμαριάς.jpg"
+ },
+ "cedar": {
+  "author": "Olivier BEZES",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg",
+  "file": "Cèdre_du_Liban_Barouk_2005.jpg"
+ },
+ "juniper": {
+  "author": "Rasbak at Dutch Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeneverbes.jpg",
+  "file": "Jeneverbes.jpg"
+ },
+ "datepalm": {
+  "author": "Nepenthes",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dates005.jpg",
+  "file": "Dates005.jpg"
+ },
+ "fig": {
+  "author": "Stefan Thiesen",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ripe_fig_fruit_on_tree_(Ficus_Carica)_in_Southern_France.JPG",
+  "file": "Ripe fig fruit on tree (Ficus Carica) in Southern France.JPG"
+ },
+ "pomegranate": {
+  "author": "Augustus Binu : flickr",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
+  "file": "Pomegranate_Juice_(2019).jpg"
+ },
+ "pear": {
+  "author": "Keith Weller",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+  "file": "Pears.jpg"
+ },
+ "peach": {
+  "author": "Harry Van den Bulck",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peach_tree_branch_with_fruits_(2).jpg",
+  "file": "Peach tree branch with fruits (2).jpg"
+ },
+ "apricot": {
+  "author": "Karunakar Rayker from India",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Prunus_armeniaca_Nubra_Valley.jpg",
+  "file": "Prunus armeniaca Nubra Valley.jpg"
+ },
+ "plum": {
+  "author": "Silverije",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%C5%A0ljiva_%C4%8Ca%C4%8Danska_najbolja.JPG",
+  "file": "Šljiva Čačanska najbolja.JPG"
+ },
+ "lemon": {
+  "author": "Elena Chochkova",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+  "file": "P1030323.JPG"
+ },
+ "almond": {
+  "author": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Almonds_growing_on_a_tree_near_Corning-4329.jpg",
+  "file": "Almonds growing on a tree near Corning-4329.jpg"
+ },
+ "pistachio": {
+  "author": "Stan Shebs",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pistacia_vera_Kerman.jpg",
+  "file": "Pistacia vera Kerman.jpg"
+ },
+ "mulberry": {
+  "author": "Radler59",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Schildau_Maulbeerbaum_Fruechte_rot_3.jpg",
+  "file": "Schildau Maulbeerbaum Fruechte rot 3.jpg"
+ },
+ "magnolia": {
+  "author": "Josep Renalias Lohen11",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Magn%C3%B2lia_a_Verbania.JPG",
+  "file": "Magnòlia_a_Verbania.JPG"
+ },
+ "hazel": {
+  "author": "4028mdk09",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:N%C3%BCsse_der_Gemeinen_Hasel.JPG",
+  "file": "Nüsse der Gemeinen Hasel.JPG"
+ },
+ "rowan": {
+  "author": "Eeno11",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rowan_tree_20081002b.jpg",
+  "file": "Rowan_tree_20081002b.jpg"
+ },
+ "hawthorn": {
+  "author": "Elstro",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hawthorn_fruit.JPG",
+  "file": "Hawthorn_fruit.JPG"
+ },
+ "elder": {
+  "author": "Willow",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg",
+  "file": "Sambucus_nigra_004.jpg"
+ },
+ "mistletoe": {
+  "author": "George Chernilevsky",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Viscum_album_2026_G1.jpg",
+  "file": "Viscum_album_2026_G1.jpg"
+ },
+ "lilac": {
+  "author": "Jjron",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lilac_Flower%26Leaves,_SC,_Vic,_13.10.2007.jpg",
+  "file": "Lilac_Flower&Leaves,_SC,_Vic,_13.10.2007.jpg"
+ },
+ "hydrangea": {
+  "author": "belvedere04",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:(Natural)_Hydrangea_macrophylla,_Iwafune,_Isumi,_Chiba,_Japan_2.jpg",
+  "file": "(Natural)_Hydrangea_macrophylla,_Iwafune,_Isumi,_Chiba,_Japan_2.jpg"
+ },
+ "oleander": {
+  "author": "Alvesgaspar",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flowers_leaves.jpg",
+  "file": "Nerium_oleander_flowers_leaves.jpg"
+ },
+ "rosemary": {
+  "author": "Margalob",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rosemary_in_bloom.JPG",
+  "file": "Rosemary_in_bloom.JPG"
+ },
+ "sage": {
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Salvia_officinalis_flowers.jpg",
+  "file": "(MHNT)_Salvia_officinalis_flowers.jpg"
+ },
+ "thyme": {
+  "author": "Henry Brisse (upload by user:Abalg )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Thymus_vulgaris1.JPG",
+  "file": "Thymus_vulgaris1.JPG"
+ },
+ "raspberry": {
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg",
+  "file": "Raspberries_(Rubus_idaeus).jpg"
+ },
+ "redcurrant": {
+  "author": "Unknown",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ribes_rubrum_1.jpg",
+  "file": "Ribes_rubrum_1.jpg"
+ },
+ "cranberry": {
+  "author": "Photo by Keith Weller",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Cranberry_bog.jpg",
+  "file": "Cranberry_bog.jpg"
+ },
+ "poisonivy": {
+  "author": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing,_New_Jersey.JPG",
+  "file": "2014-10-29_13_43_39_Poison_Ivy_foliage_during_autumn_leaf_coloration_in_Ewing,_New_Jersey.JPG"
+ },
+ "garlic": {
+  "author": "Kora27",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Knoblauch._Ernte_2023_2H1A9376WI.jpg",
+  "file": "Knoblauch. Ernte 2023 2H1A9376WI.jpg"
+ },
+ "leek": {
+  "author": "Amada44",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg",
+  "file": "Leek_on_white_background_-_0947.jpg"
+ },
+ "cabbage": {
+  "author": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Cabbage_and_cross_section_on_white.jpg",
+  "file": "Cabbage_and_cross_section_on_white.jpg"
+ },
+ "broccoli": {
+  "author": "Fir0002",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg",
+  "file": "Broccoli_and_cross_section_edit.jpg"
+ },
+ "cauliflower": {
+  "author": "Coyau",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+  "file": "Chou-fleur_02.jpg"
+ },
+ "spinach": {
+  "author": "Rasbak",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Spinazie_bloeiend.jpg",
+  "file": "Spinacia_oleracea_Spinazie_bloeiend.jpg"
+ },
+ "celery": {
+  "author": "Lombroso",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Celery_1.jpg",
+  "file": "Celery_1.jpg"
+ },
+ "parsley": {
+  "author": "Jonathunder",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Petroselinum.jpg",
+  "file": "Petroselinum.jpg"
+ },
+ "dill": {
+  "author": "Bff",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anethum_graveolens20090812_475.jpg",
+  "file": "Anethum graveolens20090812 475.jpg"
+ },
+ "basil": {
+  "author": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ocimum_basilicum_8zz.jpg",
+  "file": "Ocimum_basilicum_8zz.jpg"
+ },
+ "radish": {
+  "author": "Self, en:User:Jengod",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg",
+  "file": "Radish_3371103037_4ab07db0bf_o.jpg"
+ },
+ "beetroot": {
+  "author": "BriannaWalther",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Detroitdarkredbeets.png",
+  "file": "Detroitdarkredbeets.png"
+ },
+ "cucumberplant": {
+  "author": "Stephen Ausmus, USDA ARS",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+  "file": "ARS_cucumber.jpg"
+ },
+ "watermelon": {
+  "author": "Fred Hsu ( Wikipedia:User:Fred Hsu on en.wikipedia )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+  "file": "Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg"
+ },
+ "bellpepper": {
+  "author": "Jiafei Slay Queen",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Red,_Yellow,_and_Green_bell_peppers.jpg",
+  "file": "Red, Yellow, and Green bell peppers.jpg"
+ },
+ "eggplant": {
+  "author": "Joydeep",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+  "file": "Solanum_melongena_24_08_2012_(1).JPG"
+ },
+ "bean": {
+  "author": "Rasbak",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg",
+  "file": "Snijboon_peulen_Phaseolus_vulgaris.jpg"
+ },
+ "chickpea": {
+  "author": "Carl Davies, CSIRO",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3600_Chickpeas_in_glasshouse.jpg",
+  "file": "CSIRO ScienceImage 3600 Chickpeas in glasshouse.jpg"
+ },
+ "lentil": {
+  "author": "ChriKo",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lentil_plants.jpg",
+  "file": "Lentil plants.jpg"
+ },
+ "peanut": {
+  "author": "Forest and Kim Starr",
+  "license": "CC BY 3.0 us",
+  "source": "https://commons.wikimedia.org/wiki/File:Starr-130221-1608-Arachis_hypogaea-leaves_and_flower-Waihee-Maui_(24838171459).jpg",
+  "file": "Starr-130221-1608-Arachis hypogaea-leaves and flower-Waihee-Maui (24838171459).jpg"
+ },
+ "soybean": {
+  "author": "Unknown",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg",
+  "file": "Soybean.USDA.jpg"
+ },
+ "artichoke": {
+  "author": "Jamain",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Artichoke_J1.jpg",
+  "file": "Artichoke_J1.jpg"
+ },
+ "barley": {
+  "author": "Cliff from Arlington, Virginia, USA",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Barley_(Hordeum_vulgare)_-_United_States_National_Arboretum_-_24_May_2009.jpg",
+  "file": "Barley_(Hordeum_vulgare)_-_United_States_National_Arboretum_-_24_May_2009.jpg"
+ },
+ "oat": {
+  "author": "Christian Fischer",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AvenaSativa3.jpg",
+  "file": "AvenaSativa3.jpg"
+ },
+ "rye": {
+  "author": "LSDSL",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ear_of_rye.jpg",
+  "file": "Ear_of_rye.jpg"
+ },
+ "reed": {
+  "author": "W.carter",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Reed_panicle_at_Brodalen_1.jpg",
+  "file": "Reed_panicle_at_Brodalen_1.jpg"
+ },
+ "cattail": {
+  "author": "Peter O'Connor aka anemoneprojectors from Stevenage, United Kingdom",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bulrush_(Typha_latifolia)_(8139113636).jpg",
+  "file": "Bulrush_(Typha_latifolia)_(8139113636).jpg"
+ },
+ "crocus": {
+  "author": "Generalrelative",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Crocus_vernus_with_bee.jpg",
+  "file": "Crocus_vernus_with_bee.jpg"
+ },
+ "saffron": {
+  "author": "KENPEI",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Crocus_sativus2.jpg",
+  "file": "Crocus_sativus2.jpg"
+ },
+ "hyacinth": {
+  "author": "Plantman",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyacinth_flower.jpg",
+  "file": "Hyacinth_flower.jpg"
+ },
+ "iris": {
+  "author": "User:GinoMM",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Iris_Germanica_2012-2.jpg",
+  "file": "Iris_Germanica_2012-2.jpg"
+ },
+ "violet": {
+  "author": "Fritz Geller-Grimm",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Viola_odorata_fg01.JPG",
+  "file": "Viola_odorata_fg01.JPG"
+ },
+ "primrose": {
+  "author": "No machine-readable author provided. Pokrajac assumed (based on copyright claims",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Prole%C4%87no_cve%C4%87e_3.JPG",
+  "file": "Prolećno_cveće_3.JPG"
+ },
+ "cyclamen": {
+  "author": "Stefan.lefnaer",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cyclamen_purpurascens_sl3.jpg",
+  "file": "Cyclamen_purpurascens_sl3.jpg"
+ },
+ "buttercup": {
+  "author": "Dominicus Johannes Bergsma",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scherpe_boterbloem_(Ranunculus_acris)_01.JPG",
+  "file": "Scherpe boterbloem (Ranunculus acris) 01.JPG"
+ },
+ "lilyvalley": {
+  "author": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg",
+  "file": "Convallaria_majalis_inflorescence_-_Keila.jpg"
+ },
+ "chamomile": {
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg",
+  "file": "Matricaria_February_2008-1.jpg"
+ },
+ "marigold": {
+  "author": "Betty Cai",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Calendula_officinalis,_pot_marigold.JPG",
+  "file": "Calendula_officinalis,_pot_marigold.JPG"
+ },
+ "peony": {
+  "author": "Meneerke bloem",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paeonia_officinalis_01.JPG",
+  "file": "Paeonia_officinalis_01.JPG"
+ },
+ "geranium": {
+  "author": "George E. Koronaios",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Garden_Geranium_(Pelargonium_Zonale)_in_Athens_on_April_30,_2023.jpg",
+  "file": "Red Garden Geranium (Pelargonium Zonale) in Athens on April 30, 2023.jpg"
+ },
+ "thistle": {
+  "author": "Harry Rose from South West Rocks, Australia",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cirsium_vulgare_flowerhead1_(12401282274).jpg",
+  "file": "Cirsium vulgare flowerhead1 (12401282274).jpg"
+ },
+ "milkweed": {
+  "author": "Amos Oliver Doyle",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Asclepias_syriacus.tif",
+  "file": "Asclepias_syriacus.tif"
+ },
+ "nightshade": {
+  "author": "Joan Simon from Barcelona, España",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Atropa_belladonna_(16627871072).jpg",
+  "file": "Atropa_belladonna_(16627871072).jpg"
+ },
+ "melon": {
+  "author": "Sakurai Midori",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cucumis_melo_Blewah.JPG",
+  "file": "Cucumis melo Blewah.JPG"
+ },
+ "asparagus": {
+  "author": "terri_bateman",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Asparagus_harvest_(20279184531).jpg",
+  "file": "Asparagus harvest (20279184531).jpg"
  }
 };
