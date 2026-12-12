@@ -2,7 +2,9 @@
    A clue with no entry here is shown as a word. */
 const SWATCHES = {
   "bloom.white": "#ffffff", "bloom.yellow": "#ffd21f", "bloom.red": "#e0332b", "bloom.pink": "#ff8fc0",
-  "bloom.purple": "#8e4ec6", "bloom.blue": "#2f74e0", "bloom.green": "#6fbf3b", "bloom.none": "none"
+  "bloom.purple": "#8e4ec6", "bloom.blue": "#2f74e0", "bloom.green": "#6fbf3b", "bloom.none": "none",
+  "colour.black": "#222222", "colour.brown": "#8a5a33", "colour.red": "#e0332b", "colour.orange": "#f5871f",
+  "colour.yellow": "#ffd21f", "colour.green": "#6fbf3b", "colour.blue": "#2f74e0", "colour.white": "#ffffff"
 };
 
 const ICONS = (() => {
@@ -35,7 +37,26 @@ const ICONS = (() => {
     "makes.nut": fill("M11 20C11 36 19 41 24 46C29 41 37 36 37 20Z", L) + fill("M7 21C7 9 17 8 24 8S41 9 41 21Z", B) + line("M24 8Q24 3 29 2", B),
     "makes.bulb": line("M24 17Q22 8 16 3M24 17Q27 9 33 4", G) + fill("M24 14C27 22 40 24 40 33S31 42 24 42S8 42 8 33S21 22 24 14Z", "#d9a066") + line("M24 18C16 28 16 34 20 41M24 18C32 28 32 34 28 41", B, 2) + line("M18 42l-2 5M24 42v5M30 42l2 5", B, 2),
     "makes.juicy": dot(17, 29, 14, R) + dot(31, 29, 14, R) + line("M24 18Q23 9 28 4", B) + oval(33, 9, 7, 4, G, -20) + oval(13, 24, 3, 5, "#fff", 35),
-    "makes.fluff": line("M24 24Q22 36 18 46", D) + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<g transform="rotate(${a} 24 20)">${line("M24 20V7M24 7l-3-4M24 7l3-4M24 7V2", "#7d8a96", 1.6)}</g>`).join("") + dot(24, 20, 4, B)
+    "makes.fluff": line("M24 24Q22 36 18 46", D) + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<g transform="rotate(${a} 24 20)">${line("M24 20V7M24 7l-3-4M24 7l3-4M24 7V2", "#7d8a96", 1.6)}</g>`).join("") + dot(24, 20, 4, B),
+    "form.dome": fill("M6 36C6 6 42 6 42 36Z", R) + dot(24, 38, 5, "#222") + line("M24 14V36", "#222", 2) + dot(16, 27, 3, "#222") + dot(32, 27, 3, "#222"),
+    "form.beetle": oval(24, 29, 12, 16, D) + dot(24, 11, 6, "#222") + line("M24 16V44", "#222", 2) + line("M13 22L5 17M12 30H4M14 38L7 44M35 22L43 17M36 30H44M34 38L41 44", "#222"),
+    "form.butterfly": oval(14, 17, 12, 11, "#f5871f", 25) + oval(34, 17, 12, 11, "#f5871f", -25) + oval(15, 33, 9, 8, Y) + oval(33, 33, 9, 8, Y) + line("M24 12V40", "#222", 4) + line("M24 12L18 4M24 12L30 4", "#222", 2),
+    "form.waist": oval(24, 35, 9, 11, Y) + line("M16 32h16M16 38h16", "#222") + line("M24 24V21", "#222", 2) + dot(24, 17, 6, "#222") + dot(24, 8, 4, "#222") + oval(12, 17, 9, 4, "#9cc9ee", 20) + oval(36, 17, 9, 4, "#9cc9ee", -20),
+    "form.fly": oval(11, 30, 7, 14, "#9cc9ee", 35) + oval(37, 30, 7, 14, "#9cc9ee", -35) + oval(24, 30, 7, 13, "#555") + dot(17, 13, 8, R) + dot(31, 13, 8, R),
+    "form.hopper": ground + oval(21, 29, 15, 6, G, -8) + dot(36, 24, 6, G) + line("M22 30L10 12L5 42", D) + line("M29 33L32 42M37 29L42 42", D, 2.5) + line("M38 19L45 8", D, 2),
+    "form.long": line("M24 10V46", B, 5) + dot(24, 9, 5, B) + line("M24 18L10 10M24 18L38 10M24 27L8 30M24 27L40 30M24 35L12 45M24 35L36 45", B, 2),
+    "form.shield": fill("M10 14H38L42 24L24 45L6 24Z", G) + fill("M16 6h16v8H16z", D) + line("M24 14V44M10 16L24 28L38 16", D, 2),
+    "form.grub": ground + [9, 17, 25, 33].map((x, i) => dot(x, i % 2 ? 31 : 35, 7, "#8fce5c")).join("") + dot(39, 29, 7, G) + dot(41, 27, 1.8, "#222"),
+    "wings.clear": oval(14, 22, 13, 7, "#d6ecfb", 20) + oval(34, 22, 13, 7, "#d6ecfb", -20) + line("M5 19L23 26M43 19L25 26", "#5b8db8", 1.5) + line("M24 16V40", "#222", 4),
+    "wings.colour": oval(13, 18, 11, 12, P) + oval(35, 18, 11, 12, P) + oval(16, 35, 8, 8, "#f5871f") + oval(32, 35, 8, 8, "#f5871f") + dot(12, 17, 4, Y) + dot(36, 17, 4, Y) + line("M24 12V42", "#222", 4),
+    "wings.cover": fill("M22 10C4 14 4 38 18 45Z", R) + fill("M26 10C44 14 44 38 30 45Z", R) + oval(24, 29, 5, 16, "#c9d6e0") + dot(24, 9, 5, "#222"),
+    "wings.none": oval(24, 34, 8, 10, B) + dot(24, 21, 6, B) + dot(24, 11, 5, B) + line("M18 21L9 16M18 28H8M19 36L10 43M30 21L39 16M30 28H40M29 36L38 43", B, 2),
+    "extra.feelers": dot(24, 36, 9, B) + line("M20 29C16 14 8 6 3 12M28 29C32 14 40 6 45 12", "#222", 2.5),
+    "extra.jaws": dot(24, 33, 11, "#555") + line("M17 25C8 18 10 6 20 6M31 25C40 18 38 6 28 6", B, 4),
+    "extra.horn": oval(24, 34, 14, 10, B) + fill("M20 26C18 14 24 5 34 3C27 10 29 18 29 26Z", "#222"),
+    "extra.snout": oval(30, 31, 13, 11, B) + dot(19, 24, 7, B) + line("M15 25Q6 28 5 42", "#222", 3.5) + dot(19, 22, 2, "#fff"),
+    "extra.tongue": dot(30, 16, 10, "#555") + dot(34, 13, 3, "#fff") + line("M23 23C10 30 8 44 19 43C27 42 25 33 19 35", R),
+    "extra.tail": oval(24, 17, 9, 13, B) + line("M20 29L12 45M24 30V46M28 29L36 45", "#222", 2.5)
   };
   return Object.fromEntries(Object.entries(icons).map(([tag, body]) => [tag, svg(body)]));
 })();

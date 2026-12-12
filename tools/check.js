@@ -1,9 +1,8 @@
-// Run once for animals, once with "plants" as the argument.
+// Run once for animals, then with "plants" and "insects" as the argument.
 // Can every animal be reached? Which clues belong to only one animal?
-const SET = process.argv[2] === "plants" ? "plants" : "animals";
-const data = require("../data.js"), plants = require("../plants.js");
-const GROUPS = SET === "plants" ? plants.PLANT_GROUPS : data.GROUPS;
-const ANIMALS = SET === "plants" ? plants.PLANTS : data.ANIMALS;
+const SET = ["plants", "insects"].includes(process.argv[2]) ? process.argv[2] : "animals";
+const data = require("../data.js"), plants = require("../plants.js"), insects = require("../insects.js");
+const [GROUPS, ANIMALS] = { animals: [data.GROUPS, data.ANIMALS], plants: [plants.PLANT_GROUPS, plants.PLANTS], insects: [insects.INSECT_GROUPS, insects.INSECTS] }[SET];
 const { matchAnimals } = require("../match.js");
 const known = new Set(GROUPS.flatMap(([g, , t]) => Object.keys(t).map(k => `${g}.${k}`)));
 const bad = [], unreachable = [], lengths = [], uses = {};
@@ -23,10 +22,10 @@ for (const a of ANIMALS) {
   if (res && ["found", "alike"].includes(res.state)) lengths.push(picks.length);
   else unreachable.push(`${a[0]} (also fits: ${res.list.filter(x => x.id !== a[0]).map(x => x.id)})`);
 }
-const { LANGS } = require("../i18n.js");
+const { LANGS, wordsFor } = require("../i18n.js");
 const gaps = [];
 for (const [code, all] of Object.entries(LANGS)) {
-  const words = SET === "plants" ? { ...all, ...all.plant } : all;
+  const words = wordsFor(all, { plants: "plant", insects: "insect" }[SET]);
   for (const key of Object.keys(LANGS.en)) if (!words[key]) gaps.push(`${code}: ${key}`);
   if (code === "en") continue;
   for (const [g, , tags] of GROUPS) {
@@ -36,8 +35,9 @@ for (const [code, all] of Object.entries(LANGS)) {
   for (const a of ANIMALS) if (!words.names[a[0]]) gaps.push(`${code}: animal ${a[0]}`);
 }
 console.log("languages", Object.keys(LANGS).join(" "), "missing words:", gaps.length ? gaps : "none");
-const ids = [...data.ANIMALS, ...plants.PLANTS].map(a => a[0]);
-console.log("ids used twice (they share images/):", ids.filter((id, i) => ids.indexOf(id) !== i));
+// Animals and insects share creatures on purpose; a plant may not share an id with either.
+const repeated = list => list.map(a => a[0]).filter((id, i, ids) => ids.indexOf(id) !== i);
+console.log("ids used twice (they share images/):", [data.ANIMALS, insects.INSECTS].flatMap(list => repeated([...list, ...plants.PLANTS])).concat(repeated(insects.INSECTS)));
 console.log(SET, ANIMALS.length, "clues", known.size);
 console.log("unknown tags:", bad.length ? bad : "none");
 console.log("unreachable:", unreachable.length ? unreachable : "none");

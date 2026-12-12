@@ -1,4 +1,4 @@
-"""Download one freely licensed photo per animal and plant from Wikimedia and record its credit.
+"""Download one freely licensed photo per animal, plant and insect from Wikimedia and record its credit.
 Run from the project root: python3 -I tools/fetch_images.py
 Writes images/<id>.jpg and credits.js. Existing images are kept."""
 import html, io, json, pathlib, re, subprocess, time, urllib.parse, urllib.request
@@ -25,7 +25,9 @@ def clean(s):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
 
 animals = json.loads(subprocess.check_output(
-    ["node", "-e", "console.log(JSON.stringify([...require('./data.js').ANIMALS, ...require('./plants.js').PLANTS]))"], cwd=ROOT))
+    ["node", "-e", "console.log(JSON.stringify([...require('./data.js').ANIMALS, ...require('./plants.js').PLANTS, ...require('./insects.js').INSECTS]))"], cwd=ROOT))
+# An insect that is also an animal shares its photo: keep the first entry of each id.
+animals = list({a[0]: a for a in reversed(animals)}.values())[::-1]
 credits_path = ROOT / "credits.js"
 credits = json.loads(credits_path.read_text().split("=", 1)[1].rstrip().rstrip(";")) if credits_path.exists() else {}
 (ROOT / "images").mkdir(exist_ok=True)
@@ -75,7 +77,15 @@ PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
               "geranium": "Red Garden Geranium (Pelargonium Zonale) in Athens on April 30, 2023.jpg",
               "thistle": "Cirsium vulgare flowerhead1 (12401282274).jpg",
               "hazel": "Nüsse der Gemeinen Hasel.JPG",
-              "asparagus": "Asparagus harvest (20279184531).jpg"}
+              "asparagus": "Asparagus harvest (20279184531).jpg",
+              "silkworm": "Bombyx mori Caterpillar 30days 02.jpg",
+              "antlion": "Myrmeleon bore larva.jpg",
+              "glowworm": "(MHNT) Lampyris noctiluca (female).jpg",
+              "flea": "Ctenocephalides-canis.jpg",
+              "divingbeetle": "Dytiscus marginalis 01 by-dpckk.jpg"}
+
+# File pages that name the photographer only in their text, not in the metadata.
+AUTHOR = {"flea": "Luis Fernández García", "silkworm": "Gerd A.T. Müller"}
 
 # Trim empty or distracting background: (left, top, right, bottom) as fractions of the photo.
 CROP = {"fir": (.15, .08, .85, .92), "larch": (.18, .02, .82, .95), "yew": (.05, .12, .80, .85),
@@ -112,7 +122,7 @@ for ident, _, title, _ in animals:
         if not data.startswith((b"\xff\xd8", b"\x89PNG", b"GIF8")):
             raise ValueError("not an image")
         out.write_bytes(crop(data, CROP[ident]) if ident in CROP else data)
-        credits[ident] = {"author": meta.get("Artist", "Unknown")[:80],
+        credits[ident] = {"author": AUTHOR.get(ident) or meta.get("Artist", "Unknown")[:80],
                           "license": meta.get("LicenseShortName", ""),
                           "source": info["descriptionurl"], "file": name}
         print("ok", ident, name, "|", credits[ident]["license"])

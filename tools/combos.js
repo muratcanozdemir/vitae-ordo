@@ -1,7 +1,6 @@
 // What does a child get from picking clues freely, not from our animal descriptions?
-const plants = process.argv[2] === "plants";
-const data = require(plants ? "../plants.js" : "../data.js");
-const GROUPS = data.GROUPS ?? data.PLANT_GROUPS, ANIMALS = data.ANIMALS ?? data.PLANTS;
+const data = require({ plants: "../plants.js", insects: "../insects.js" }[process.argv[2]] ?? "../data.js");
+const GROUPS = data.GROUPS ?? data.PLANT_GROUPS ?? data.INSECT_GROUPS, ANIMALS = data.ANIMALS ?? data.PLANTS ?? data.INSECTS;
 const { matchAnimals } = require("../match.js");
 const clues = GROUPS.flatMap(([g, , t]) => Object.keys(t).map(k => `${g}.${k}`));
 const label = c => { const [g, k] = c.split("."); return GROUPS.find(x => x[0] === g)[2][k]; };
