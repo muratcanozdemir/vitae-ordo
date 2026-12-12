@@ -18,7 +18,13 @@
   <aside class="stage">
     <div class="card" id="card">
       <h2 id="title" aria-live="polite">Pick some clues</h2>
-      <div class="photo" id="photo"><p class="mystery">?</p></div>
+      <div class="viewer">
+        <div class="photo" id="photo"><p class="mystery">?</p></div>
+        <div class="zoom" id="zoom" hidden>
+          <button class="btn" id="zoom-out" type="button" aria-label="Zoom out">&minus;</button>
+          <button class="btn" id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        </div>
+      </div>
       <p id="hint">Who will you make?</p>
       <p class="credit" id="credit"></p>
     </div>

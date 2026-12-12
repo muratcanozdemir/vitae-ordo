@@ -26,8 +26,15 @@ legend { font-size: var(--text-lg); font-weight: 600; padding: 0 0 var(--space-x
 .card { display: grid; gap: var(--space-sm); background: var(--color-card); padding: var(--space-lg) var(--space-lg) var(--space-xl); border-radius: var(--radius-card) var(--radius-card) 0 0;
   clip-path: polygon(0 0, 100% 0, 100% 98%, 92% 99.3%, 83% 98.2%, 71% 99.6%, 62% 98.4%, 50% 100%, 41% 98.6%, 29% 99.5%, 20% 98.1%, 9% 99.4%, 0 98.3%); }
 .card h2 { font-size: var(--text-display); }
-.photo { display: grid; place-items: center; aspect-ratio: 4 / 3; border-radius: var(--radius-stock); background: var(--color-sugar); overflow: hidden; }
-.photo img { width: 100%; height: 100%; object-fit: contain; }
+.photo { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; aspect-ratio: 4 / 3; border-radius: var(--radius-stock); background: var(--color-sugar); overflow: hidden; }
+.photo { position: relative; }
+.photo img { position: absolute; top: 0; left: 0; max-width: none; user-select: none; }
+.photo.movable { touch-action: none; }
+.photo.pannable { cursor: grab; }
+.photo.pannable:active { cursor: grabbing; }
+.viewer { position: relative; }
+.zoom { position: absolute; right: var(--space-xs); bottom: var(--space-sm); display: flex; gap: var(--space-xs); }
+.zoom .btn { width: 48px; padding: 0; font-size: var(--text-xl); }
 .mystery { font-size: var(--text-3xl); font-weight: 600; text-align: center; padding: var(--space-md); }
 .found .photo { animation: pop var(--dur-long) var(--ease-spring); }
 @keyframes pop { from { opacity: 0; transform: scale(0.85); } }
