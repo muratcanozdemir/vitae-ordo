@@ -11,6 +11,7 @@
 <body>
 <header class="container bar">
   <h1 id="name">Creature maker</h1>
+  <div class="sets" id="sets" role="group"></div>
   <div class="langs" id="langs" role="group" aria-label="Language"></div>
   <button class="btn btn--primary" id="reset" type="button" disabled>Start over</button>
 </header>
@@ -26,13 +27,17 @@
           <button class="btn" id="zoom-in" type="button" aria-label="Zoom in">+</button>
         </div>
       </div>
+      <div class="twins" id="twins" role="group"></div>
       <p id="hint">Who will you make?</p>
+      <p class="careful" id="careful" hidden></p>
       <p class="credit" id="credit"></p>
     </div>
   </aside>
 </main>
 <script src="i18n.js"></script>
 <script src="data.js"></script>
+<script src="plants.js"></script>
+<script src="icons.js"></script>
 <script src="match.js"></script>
 <script src="credits.js"></script>
 <script src="app.js"></script>

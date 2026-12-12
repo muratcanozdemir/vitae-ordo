@@ -1,9 +1,9 @@
 # Creature maker
 
-A children's game: pick clues, and a photo appears when exactly one animal fits.
+A children's game: pick clues, and a photo appears when exactly one animal or plant fits. Look-alikes that no clue can separate are shown together.
 
 - Play: open `index.html`. No build step.
-- Animals and clues: `data.js`. After editing, run `node tools/check.js` (every animal reachable) and `node tools/combos.js` (what free picking gives).
+- Animals and clues: `data.js`. Plants and their clues: `plants.js`; picture clues: `icons.js`. After editing, run `node tools/check.js` (every animal reachable) and `node tools/combos.js` (what free picking gives), then both again with `plants`. `?set=plants` in the address opens the plants.
 - Languages: English, German and Turkish in `i18n.js`; `?lang=de` or `?lang=tr` in the address picks one.
 - Photos: `python3 -I tools/fetch_images.py` (delete an image to fetch it again). Credits are in `credits.js` and shown under each photo.
 - Release: the repository must be public (on a free plan), then Settings, Pages, deploy from branch `main`, folder `/`.

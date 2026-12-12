@@ -1,7 +1,7 @@
-"""Download one freely licensed photo per animal from Wikimedia and record its credit.
+"""Download one freely licensed photo per animal and plant from Wikimedia and record its credit.
 Run from the project root: python3 -I tools/fetch_images.py
 Writes images/<id>.jpg and credits.js. Existing images are kept."""
-import html, json, pathlib, re, subprocess, time, urllib.parse, urllib.request
+import html, io, json, pathlib, re, subprocess, time, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "creature-generator-prototype/0.1"}
@@ -25,7 +25,7 @@ def clean(s):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
 
 animals = json.loads(subprocess.check_output(
-    ["node", "-e", "console.log(JSON.stringify(require('./data.js').ANIMALS))"], cwd=ROOT))
+    ["node", "-e", "console.log(JSON.stringify([...require('./data.js').ANIMALS, ...require('./plants.js').PLANTS]))"], cwd=ROOT))
 credits_path = ROOT / "credits.js"
 credits = json.loads(credits_path.read_text().split("=", 1)[1].rstrip().rstrip(";")) if credits_path.exists() else {}
 (ROOT / "images").mkdir(exist_ok=True)
@@ -43,22 +43,52 @@ PHOTO_FROM = {"anglerfish": "Lophius piscatorius", "cucumber": "Giant California
               "brittlestar": "Ophiura ophiura", "wasp": "Common wasp",
               "yak": "Domestic yak", "gazelle": "Thomson's gazelle", "sealion": "California sea lion", "rat": "Brown rat", "chipmunk": "Eastern chipmunk", "lizard": "Sand lizard", "pigeon": "Rock dove", "goose": "Greylag goose", "falcon": "Peregrine falcon", "ladybug": "Coccinella septempunctata", "hornet": "Asian hornet", "mussel": "Mytilus californianus", "scallop": "Argopecten irradians"}
 
+# Plants whose article leads with a drawing, or shows only the harvest: a chosen Commons photo.
+PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
+              "apple": "Schenna (IT), Apfelplantage -- 2026 -- 4066.jpg",
+              "orange": "„Orange Frucht fruit Cyprus PICT8063.JPG",
+              "banana": "Fresh Banana Bunch.jpg",
+              "coconut": "Koh Mak (island), Thailand, Palms on the beach.jpg",
+              "lavender": "Lavender Field Sutton.jpg",
+              "dandelion": "Schönwald im Schwarzwald, Naturschutzgebiet Blindensee, Löwenzahn -- 2025 -- 7647.jpg",
+              "maize": "Maiskolben-20170916-RM-170343.jpg",
+              "sugarcane": "Sugarcane Field Srirangapatna Karnataka Jul22 R16 06192.jpg",
+              "fern": "Fern on hiking trail of Enkaizan hills.jpg"}
+
+# Trim empty or distracting background: (left, top, right, bottom) as fractions of the photo.
+CROP = {"fir": (.15, .08, .85, .92), "larch": (.18, .02, .82, .95), "yew": (.05, .12, .80, .85),
+        "walnut": (.08, .05, .92, .90), "daffodil": (0, .30, 1, .92), "daisy": (.20, .25, .93, .96),
+        "dandelion": (.42, .18, .90, .82), "cornflower": (.18, .10, .84, .86), "foxglove": (.12, .02, .80, 1),
+        "orchid": (.30, 0, .98, 1), "lily": (.05, 0, .75, .75), "edelweiss": (.15, .05, .95, 1),
+        "carrot": (.03, .03, 1, .93), "onion": (.03, .10, .96, .86), "tomato": (.09, .13, .90, .91),
+        "strawberry": (.07, .09, .88, .87), "sugarcane": (0, .12, 1, .95), "pricklypear": (0, 0, 1, .76),
+        "moss": (0, .35, 1, 1)}
+
+def crop(data, box):
+    from PIL import Image  # only needed for cropped photos
+    img = Image.open(io.BytesIO(data)).convert("RGB")
+    img = img.crop([round(f * side) for f, side in zip(box, img.size * 2)])
+    img.thumbnail((960, 1440))
+    out = io.BytesIO()
+    img.save(out, "JPEG", quality=85)
+    return out.getvalue()
+
 for ident, _, title, _ in animals:
     title = PHOTO_FROM.get(ident, title)
     out = ROOT / "images" / f"{ident}.jpg"
     if out.exists() and ident in credits:
         continue
     try:
-        page = api("en.wikipedia.org", titles=title, redirects=1, prop="pageimages",
-                   piprop="name", pilicense="free")["pages"][0]
-        name = page["pageimage"]
+        name = PHOTO_FILE.get(ident) or api(
+            "en.wikipedia.org", titles=title, redirects=1, prop="pageimages",
+            piprop="name", pilicense="free")["pages"][0]["pageimage"]
         info = api("commons.wikimedia.org", titles="File:" + name, prop="imageinfo",
-                   iiprop="url|extmetadata|mime", iiurlwidth=960)["pages"][0]["imageinfo"][0]
+                   iiprop="url|extmetadata|mime", iiurlwidth=1920 if ident in CROP else 960)["pages"][0]["imageinfo"][0]
         meta = {k: clean(str(v.get("value"))) for k, v in info["extmetadata"].items()}
         data = get(info["thumburl"])
         if not data.startswith((b"\xff\xd8", b"\x89PNG", b"GIF8")):
             raise ValueError("not an image")
-        out.write_bytes(data)
+        out.write_bytes(crop(data, CROP[ident]) if ident in CROP else data)
         credits[ident] = {"author": meta.get("Artist", "Unknown")[:80],
                           "license": meta.get("LicenseShortName", ""),
                           "source": info["descriptionurl"], "file": name}
@@ -71,7 +101,7 @@ print(len(credits), "of", len(animals))
 
 # Keep the credits page in step with credits.js.
 rows = ["# Photo credits", "",
-        "All photos are from Wikimedia Commons and keep their own licences. Some were resized or recompressed.", "",
+        "All photos are from Wikimedia Commons and keep their own licences. Some were cropped, resized or recompressed.", "",
         "| Image | Author | Licence | Source |", "|---|---|---|---|"]
 rows += [f"| {k} | {v['author'].replace('|', '/')} | {v['license']} | [file page]({v['source']}) |"
          for k, v in sorted(credits.items())]
