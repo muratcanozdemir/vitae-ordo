@@ -57,6 +57,9 @@ legend { font-size: var(--text-lg); font-weight: 600; padding: 0 0 var(--space-x
 .mystery { font-size: var(--text-3xl); font-weight: 600; text-align: center; padding: var(--space-md); }
 .found .photo { animation: pop var(--dur-long) var(--ease-spring); }
 @keyframes pop { from { opacity: 0; transform: scale(0.85); } }
+/* One match: the card grows out over the clues so the photo gets more room. */
+.stage:has(.reveal) { margin-inline-start: calc(-1 * clamp(3rem, 8vw, 7rem)); z-index: var(--z-sticky); }
+.reveal .photo { aspect-ratio: auto; height: min(58vh, 32rem); }
 .credit { font-size: var(--text-xs); color: var(--color-muted); overflow-wrap: anywhere; }
 
 @media (max-width: 60rem) {
@@ -68,5 +71,7 @@ legend { font-size: var(--text-lg); font-weight: 600; padding: 0 0 var(--space-x
   .card { padding: var(--space-sm) var(--space-md) var(--space-lg); gap: var(--space-2xs); }
   .card h2 { font-size: var(--text-xl); }
   .photo { aspect-ratio: auto; height: 24vh; }
+  .stage:has(.reveal) { margin-inline-start: 0; }
+  .reveal .photo { height: 38vh; }
 }
 @media (prefers-reduced-motion: reduce) { .found .photo { animation: none; } }

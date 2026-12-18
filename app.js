@@ -22,7 +22,7 @@ function chip(tag) {
   const b = Object.assign(document.createElement("button"), { type: "button", className: "btn" });
   b.dataset.tag = tag;
   b.setAttribute("aria-pressed", "false");
-  const colour = set !== "animals" && SWATCHES[tag], icon = set !== "animals" && ICONS[tag];
+  const colour = SWATCHES[tag], icon = (set === "animals" ? ANIMAL_ICONS : ICONS)[tag];
   if (colour) {
     b.classList.add("swatch");
     b.classList.toggle("swatch--none", colour === "none");
@@ -238,6 +238,7 @@ function render() {
   $("careful").hidden = true;
   $("reset").disabled = !picks.size;
   $("card").classList.toggle("found", state === "found" || state === "alike");
+  $("card").classList.toggle("reveal", state === "found");
   $("credit").replaceChildren();
   fade();
   if (state === "found") {

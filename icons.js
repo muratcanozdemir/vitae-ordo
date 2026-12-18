@@ -7,7 +7,7 @@ const SWATCHES = {
   "colour.yellow": "#ffd21f", "colour.green": "#6fbf3b", "colour.blue": "#2f74e0", "colour.white": "#ffffff"
 };
 
-const ICONS = (() => {
+const [ICONS, ANIMAL_ICONS] = (() => {
   const G = "#4f9d4a", D = "#2f6b33", B = "#96643a", L = "#c99a62", R = "#d63b34", P = "#5a4bb5", Y = "#f2b632";
   const svg = body => `<svg viewBox="0 0 48 48" aria-hidden="true">${body}</svg>`;
   const dot = (x, y, r, fill) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`;
@@ -58,5 +58,91 @@ const ICONS = (() => {
     "extra.tongue": dot(30, 16, 10, "#555") + dot(34, 13, 3, "#fff") + line("M23 23C10 30 8 44 19 43C27 42 25 33 19 35", R),
     "extra.tail": oval(24, 17, 9, 13, B) + line("M20 29L12 45M24 30V46M28 29L36 45", "#222", 2.5)
   };
-  return Object.fromEntries(Object.entries(icons).map(([tag, body]) => [tag, svg(body)]));
+
+  /* Animals share some tags with insects (size, home, food), so they keep their own set. */
+  const K = "#222", W = "#fff", S = "#9cc9ee", E = "#8a95a3", O = "#f5871f", N = "#ff8fc0";
+  const eye = (x, y, r = 2) => dot(x, y, r, K);
+  const paw = (x, y, c) => oval(x, y + 5, 7, 6, c) + dot(x - 8, y - 2, 3, c) + dot(x - 3, y - 7, 3, c) + dot(x + 4, y - 7, 3, c) + dot(x + 9, y - 2, 3, c);
+  const fish = (x, y, c, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">${fill("M-12 0Q-2-12 12 0Q-2 12-12 0ZM-10 0L-20-9V9Z", c)}${dot(6, -2, 2, K)}</g>`;
+  const bug = (x, y) => oval(x, y, 8, 11, R) + dot(x, y - 12, 5, K) + line(`M${x} ${y - 9}v19`, K, 2) + dot(x - 4, y - 2, 2, K) + dot(x + 4, y + 3, 2, K);
+  const water = fill("M2 30Q8 25 14 30T26 30T38 30T46 29V46H2Z", S);
+  const cat = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">${fill("M-9-4V-18L-2-11H2L9-18V-4Z", O)}${dot(0, -5, 9, O)}${oval(0, 10, 10, 11, O)}${line("M9 18Q19 16 16 5", O, 4)}${eye(-3, -6, 1.5)}${eye(3, -6, 1.5)}</g>`;
+  const person = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">${dot(0, -14, 6, L)}${line("M0-7V8M0 8L-6 20M0 8L6 20M-9 3L0-4L9 3", P, 4)}</g>`;
+  const rays = c => line("M24 3v7M24 38v7M3 24h7M38 24h7M9 9l5 5M34 34l5 5M39 9l-5 5M14 34l-5 5", c);
+  const animals = {
+    "body.four": oval(22, 24, 15, 10, L) + dot(37, 16, 8, L) + eye(39, 15) + line("M12 30v13M19 32v11M27 32v11M33 29v14", B, 4) + line("M8 22Q2 18 4 12", B),
+    "body.two": oval(23, 23, 11, 14, Y) + dot(31, 11, 8, Y) + eye(33, 9) + fill("M38 10l8 3-8 4Z", O) + line("M19 36v8h-4M28 36v8h4", O),
+    "body.many": line("M16 22L6 14L2 22M15 28L5 28L2 38M19 32L10 38L10 45M32 22L42 14L46 22M33 28L43 28L46 38M29 32L38 38L38 45", K, 2.5) + oval(24, 27, 11, 10, B) + eye(20, 23) + eye(28, 23),
+    "body.arms": line("M14 26Q3 28 7 40M20 30Q12 36 18 45M28 30Q36 36 30 45M34 26Q45 28 41 40", N, 5) + oval(24, 17, 14, 15, N) + eye(19, 18) + eye(29, 18),
+    "body.fish": fish(29, 24, O, 1.35),
+    "body.long": line("M6 40Q14 28 22 36T36 32Q42 24 35 16", G, 7) + dot(34, 14, 7, G) + eye(36, 12) + line("M38 9l5-5", R, 2),
+    "body.round": dot(24, 24, 18, "#e8b04a") + eye(18, 20, 2.5) + eye(30, 20, 2.5) + line("M18 30q6 5 12 0", K, 2.5),
+    "body.flat": fill("M24 6Q32 18 46 22Q34 32 24 34Q14 32 2 22Q16 18 24 6Z", E) + line("M24 33Q24 42 34 46", E) + eye(20, 16) + eye(28, 16),
+    "body.tree": line("M24 45V24M24 34L11 22V9M11 22L4 17M24 28L37 18V6M37 18L44 13M24 24V8M24 16L18 9", "#e8615a", 4),
+    "body.star": fill("M24 3L30 17L45 19L34 29L37 44L24 36L11 44L14 29L3 19L18 17Z", O) + eye(20, 23) + eye(28, 23),
+    "size.tiny": fill("M22 44C6 30 10 12 34 6C46 26 38 40 22 44Z", "#bfe3a8") + bug(25, 28).replace(/^/, '<g transform="translate(12.5 14) scale(.5)">') + "</g>",
+    "size.small": cat(24, 24, 1.05) + ground,
+    "size.medium": person(24, 24, 1.05) + ground,
+    "size.big": oval(30, 22, 15, 13, E) + dot(17, 18, 9, E) + line("M12 20Q6 26 10 36", E, 4) + line("M24 30v13M38 29v14", E, 6) + eye(15, 16, 1.5) + person(7, 34, 0.48) + ground,
+    "skin.fur": fill("M6 30L4 20L12 22L11 10L20 17L24 4L29 17L38 10L36 22L45 20L41 31L45 38L35 37L32 45L24 39L16 45L13 37L3 39Z", "#c98a4a") + line("M16 24l3 8M24 20v10M32 24l-3 8", B, 2.5),
+    "skin.feathers": fill("M40 4C18 8 8 24 12 36L22 38C36 32 44 18 40 4Z", "#4aa3d6") + line("M36 8L8 45M20 30l-7-4M26 23l-7-5M24 33l10-2M30 24l9-3", "#1f5f86", 2.5),
+    "skin.scales": [[14, 8], [34, 8], [4, 19], [24, 19], [44, 19], [14, 30], [34, 30], [24, 41]].map(([x, y]) => `<path d="M${x - 10} ${y - 5}a10 12 0 0 0 20 0Z" fill="${G}" stroke="${D}" stroke-width="2"/>`).join(""),
+    "skin.shell": fill("M4 36C4 2 44 2 44 36Z", "#7a9a3a") + line("M17 16h14l6 10-6 10H17l-6-10ZM17 16l-5-4M31 16l5-4M11 26H5M37 26h6", D, 2) + fill("M4 36h40v5H4Z", L),
+    "skin.smooth": fill("M24 4C34 18 40 24 40 31A16 14 0 0 1 8 31C8 24 14 18 24 4Z", "#63b7a8") + oval(17, 28, 3, 7, W, 25),
+    "skin.spikes": line("M24 24L24 2M24 24L40 7M24 24L46 22M24 24L43 39M24 24L8 7M24 24L2 22M24 24L5 39M24 24L14 4M24 24L34 4", B) + oval(24, 30, 15, 12, L) + eye(19, 28) + eye(29, 28) + dot(24, 34, 2.5, K),
+    "home.sea": water + line("M6 39q5-4 10 0t10 0", W, 2) + dot(35, 12, 8, Y),
+    "home.fresh": oval(24, 34, 22, 11, S) + oval(17, 34, 8, 4, G) + line("M37 32V10M42 34V18", D, 2) + oval(37, 13, 3, 7, B) + oval(42, 21, 2.5, 5, B),
+    "home.forest": ground + fill("M13 5L25 37H1Z", D) + fill("M34 11L46 38H22Z", G) + line("M13 37v7M34 38v6", B, 4),
+    "home.grass": dot(36, 11, 7, Y) + fill("M2 34Q24 22 46 34V45H2Z", "#8fce5c") + line("M10 36l-3-9M11 36l2-11M28 34l-2-9M29 34l4-10M39 39l1-9", D, 2),
+    "home.desert": dot(37, 10, 7, O) + fill("M2 35Q14 26 26 35T46 33V45H2Z", "#e8c478") + line("M16 36V13M16 28H9V20M16 24h7v-8", G, 5),
+    "home.ice": fill("M2 36L14 12L22 25L30 8L46 36Z", "#cfe8f8") + fill("M14 12l5 8h-9ZM30 8l6 11H24Z", W) + fill("M2 36h44v9H2Z", S) + line("M38 3v8M34 7h8", "#5b8db8", 2),
+    "home.soil": fill("M2 16h44v30H2Z", B) + line("M2 16h44M10 15l-2-7M11 15l3-9M36 15l-2-8", G) + oval(27, 31, 13, 8, "#3b271a") + dot(24, 31, 5, E) + dot(31, 31, 2, N) + eye(27, 29, 1),
+    "move.walk": paw(14, 30, B) + paw(33, 13, B),
+    "move.run": line("M3 14h13M2 24h10M5 34h11", E) + dot(34, 9, 5, B) + line("M31 17L26 29L34 35L32 45M26 29L20 39H12M31 18L22 17L18 23M31 18L36 26L44 24", B, 4),
+    "move.swim": fish(27, 17, O) + line("M4 34q5-5 10 0t10 0t10 0t10 0M8 43q5-5 10 0t10 0t10 0", "#2f74e0"),
+    "move.fly": fill("M24 26C18 10 8 8 2 12Q6 16 5 20Q9 20 10 25Q14 24 17 30ZM24 26C30 10 40 8 46 12Q42 16 43 20Q39 20 38 25Q34 24 31 30Z", "#5b8db8") + oval(24, 29, 6, 9, K) + dot(24, 20, 4.5, K),
+    "move.hop": ground + line("M5 42Q13 8 22 38Q31 4 42 34", E, 2.5) + oval(36, 29, 9, 7, G) + dot(40, 22, 4, G) + eye(41, 21, 1.5),
+    "move.climb": line("M32 2V46", B, 7) + oval(20, 25, 7, 11, O) + dot(22, 12, 6, O) + line("M23 20L32 15M22 30L32 34M17 34L27 42", O) + line("M15 32Q4 38 9 45", O) + eye(24, 11, 1.5),
+    "move.dig": fill("M2 44Q12 22 24 44Z", B) + line("M29 25L43 9", L, 5) + fill("M20 28l10-9 7 8q-6 10-17 10Z", E) + dot(9, 22, 3, B) + dot(17, 15, 2, B) + ground,
+    "move.slither": line("M4 14q7-10 14 0t14 0t12 0M4 34q7-10 14 0t14 0", G, 6) + dot(36, 33, 6, G) + eye(38, 31, 1.5) + line("M41 35l5 2", R, 2),
+    "move.still": fill("M8 38Q14 28 24 30Q36 26 42 38Z", E) + line("M24 30V14M24 22l-8-8M24 20l9-9", "#e8615a", 4) + ground,
+    "move.drift": fill("M9 24C9-1 39-1 39 24Z", "#c79be8") + line("M13 25q-4 6 0 11t0 10M21 25q4 6 0 11t0 10M29 25q-4 6 0 11t0 10M36 25q4 6 0 11t0 10", P, 2) + eye(19, 16) + eye(29, 16),
+    "food.plants": line("M24 45V24", D) + fill("M24 28C4 30 4 12 5 8C20 8 26 16 24 28ZM24 24C22 8 34 3 45 4C46 16 40 26 24 24Z", G) + line("M22 26L11 14M26 22L39 9", D, 2),
+    "food.meat": line("M22 27L10 39", "#efe6d2", 7) + dot(7, 37, 4, "#efe6d2") + dot(12, 42, 4, "#efe6d2") + oval(29, 19, 16, 13, "#b5532f", -40) + oval(32, 15, 5, 3, "#e08a5f", -40),
+    "food.fish": fish(29, 24, "#5b8db8", 1.35),
+    "food.bugs": bug(24, 28) + line("M15 22L7 18M15 30H6M17 37l-7 6M33 22l8-4M33 30h9M31 37l7 6", K, 2.5),
+    "food.nectar": [0, 72, 144, 216, 288].map(a => `<ellipse cx="24" cy="13" rx="8" ry="11" fill="${N}" transform="rotate(${a} 24 25)"/>`).join("") + dot(24, 25, 8, Y) + fill("M24 19q5 6 0 9q-5-3 0-9Z", O),
+    "food.specks": fill("M3 6h42v36H3Z", "#cfe8f8") + [[11, 14, 3], [24, 11, 2], [36, 16, 3.5], [17, 26, 2], [30, 27, 3], [40, 33, 2], [10, 35, 2.5], [23, 37, 3]].map(([x, y, r]) => dot(x, y, r, "#4f7d68")).join(""),
+    "food.bamboo": line("M17 45V4M31 45V8", "#8cbf3f", 7) + line("M13 17h8M13 31h8M27 22h8M27 35h8", D, 2.5) + oval(41, 13, 7, 3, G, -30) + oval(7, 10, 7, 3, G, 30),
+    "food.scraps": line("M8 24H38", E) + line("M15 14v20M22 13v22M29 15v18", E, 2.5) + fill("M38 24l8-10v20Z", E) + fill("M9 24Q3 24 3 18l10-4v20L3 30q0-6 6-6Z", E) + eye(8, 21, 1.5),
+    "food.blood": fill("M24 3C36 20 40 26 40 31A16 15 0 0 1 8 31C8 26 12 20 24 3Z", R) + oval(17, 29, 3, 7, W, 25),
+    "like.cute": fill("M24 43C-6 24 8 4 24 15C40 4 54 24 24 43Z", N) + eye(17, 22, 2.5) + eye(31, 22, 2.5) + line("M19 29q5 5 10 0", K, 2.5),
+    "like.strong": line("M5 24H43", E, 5) + line("M11 11v26M37 11v26", K, 8) + line("M4 17v14M44 17v14", K, 5),
+    "like.sleepy": fill("M22 8A18 18 0 1 0 40 34A15 15 0 0 1 22 8Z", Y) + line("M26 6h9l-9 10h9M38 20h7l-7 8h7", P),
+    "power.venom": fill("M5 8Q24 2 43 8Q40 16 35 16L32 36L27 17H21L16 36L13 16Q8 16 5 8Z", W) + line("M5 8Q24 2 43 8Q40 16 35 16L32 36L27 17H21L16 36L13 16Q8 16 5 8Z", K, 2) + fill("M32 38q5 6 0 8q-5-2 0-8ZM16 38q5 6 0 8q-5-2 0-8Z", "#6fbf3b"),
+    "power.hide": fill("M2 2h44v44H2Z", "#8fce5c") + oval(10, 10, 7, 5, D) + oval(38, 14, 6, 8, G) + oval(12, 37, 8, 6, G) + oval(36, 39, 9, 5, D) + oval(24, 25, 13, 9, G) + dot(19, 19, 5, W) + dot(30, 19, 5, W) + eye(19, 19) + eye(30, 19),
+    "power.echo": oval(13, 26, 6, 9, K) + fill("M8 20L6 9L15 17ZM15 17L22 10L18 22Z", K) + line("M25 17q7 9 0 18M32 11q12 15 0 30M39 6q15 20 0 40", "#2f74e0"),
+    "power.zap": fill("M28 2L8 27H21L17 46L40 18H26L34 2Z", Y) + line("M28 2L8 27H21L17 46L40 18H26L34 2Z", O, 2),
+    "power.glow": rays(Y) + dot(24, 24, 11, "#ffe45c") + eye(20, 22) + eye(28, 22) + line("M20 28q4 3 8 0", K, 2),
+    "power.regrow": line("M39 17A17 17 0 0 0 9 17M9 31A17 17 0 0 0 39 31", G, 4) + fill("M3 13l5 13 10-8ZM45 35l-5-13-10 8Z", G) + line("M24 17v14M17 24h14", D, 4),
+    "power.trap": line("M24 2V46M2 24H46M8 8L40 40M40 8L8 40", E, 1.5) + line("M24 9L35 13L39 24L35 35L24 39L13 35L9 24L13 13ZM24 16L30 18L32 24L30 30L24 32L18 30L16 24L18 18Z", E, 1.5) + dot(24, 24, 5, K),
+    "power.team": [[12, 15, O], [36, 15, "#2f74e0"], [24, 28, R]].map(([x, y, c]) => dot(x, y, 7, c) + oval(x, y + 14, 10, 7, c) + eye(x - 2.5, y - 1, 1.3) + eye(x + 2.5, y - 1, 1.3)).join(""),
+    "power.night": fill("M2 2h44v44H2Z", "#2b2f66") + fill("M22 9A15 15 0 1 0 37 32A13 13 0 0 1 22 9Z", "#ffe45c") + dot(34, 11, 2, W) + dot(40, 22, 1.5, W) + dot(10, 9, 1.5, W),
+    "power.change": oval(11, 37, 9, 5, "#8fce5c") + eye(15, 35, 1.3) + oval(30, 14, 8, 9, O, 25) + oval(42, 17, 6, 8, O, -25) + line("M36 9v17M36 9l-4-6M36 9l4-6", K, 2) + line("M10 27Q10 12 20 11M16 6l5 5-6 4", P),
+    "power.tough": fill("M24 3L43 10Q43 35 24 45Q5 35 5 10Z", "#5b8db8") + fill("M24 9L37 14Q36 32 24 38Z", S) + line("M16 23l6 7 11-13", W, 4),
+    "extra.trunk": oval(12, 19, 10, 14, "#b9c1cc") + oval(36, 19, 10, 14, "#b9c1cc") + dot(24, 19, 13, E) + line("M24 24Q22 46 36 40", E, 8) + eye(19, 17) + eye(29, 17),
+    "extra.neck": line("M16 46L28 16", Y, 9) + oval(33, 13, 9, 7, Y) + line("M30 8l-2-6M36 8l1-6", B, 2.5) + eye(34, 11) + dot(19, 39, 2.5, B) + dot(23, 29, 2.5, B),
+    "extra.mane": dot(24, 25, 21, "#b5652b") + dot(12, 10, 5, L) + dot(36, 10, 5, L) + dot(24, 26, 13, "#f0b954") + eye(19, 23) + eye(29, 23) + fill("M20 29h8l-4 5Z", K),
+    "extra.horns": line("M18 24Q8 20 8 4M10 14L3 10M14 20L5 23M30 24Q40 20 40 4M38 14l7-4M34 20l9 3", B, 3.5) + oval(24, 33, 9, 12, L) + eye(20, 30) + eye(28, 30) + oval(24, 40, 4, 3, K),
+    "extra.pincers": line("M16 46L20 30M34 46L30 30", R, 4) + fill("M20 32C2 30 2 10 14 3L13 17L20 8C28 16 28 28 20 32ZM30 32C48 30 48 10 36 3L37 17L30 8C22 16 22 28 30 32Z", R),
+    "extra.beak": dot(19, 22, 15, "#4aa3d6") + fill("M28 14Q48 16 44 36Q38 26 28 28Z", Y) + dot(22, 18, 4, W) + eye(23, 18),
+    "extra.tongue": dot(22, 19, 16, G) + dot(15, 7, 6, G) + dot(29, 7, 6, G) + eye(15, 7, 2.5) + eye(29, 7, 2.5) + line("M14 25q8 5 16 0", K, 2.5) + line("M24 28Q24 46 36 42Q42 37 36 35", N, 5),
+    "extra.pouch": fill("M15 27L11 5L22 17ZM33 27L37 5L26 17Z", "#c98a4a") + dot(24, 24, 11, "#c98a4a") + eye(20, 22) + eye(28, 22) + oval(24, 28, 3, 2, K) + fill("M5 29Q24 37 43 29Q42 46 24 46T5 29Z", L) + line("M5 29Q24 37 43 29", B),
+    "extra.ink": fill("M25 30q6-7 13-2q9 0 6 8q2 9-8 8q-7 5-11-2q-9-3 0-12Z", "#2b2f66") + oval(15, 15, 9, 12, N, -45) + line("M17 24l4 8M22 21l8 4M13 25l1 8", N) + eye(12, 13) + eye(18, 9),
+    "extra.wings": fill("M4 40C2 14 22 4 45 6Q42 14 34 15Q37 20 28 23Q31 28 21 30Q22 36 4 40Z", "#5b8db8") + line("M8 34Q14 16 38 10", W, 2.5),
+    "extra.bigeyes": dot(13, 24, 12, Y) + dot(35, 24, 12, Y) + dot(14, 25, 7, K) + dot(34, 25, 7, K) + dot(17, 22, 2.5, W) + dot(37, 22, 2.5, W),
+    "extra.tail": line("M13 46Q10 30 22 24", B, 6) + [-70, -35, 0, 35, 70].map(a => `<g transform="rotate(${a} 24 30)">${oval(24, 13, 5, 12, "#1f8a8a")}${dot(24, 8, 3, Y)}</g>`).join("") + dot(24, 30, 6, "#2f74e0")
+  };
+  const drawn = set => Object.fromEntries(Object.entries(set).map(([tag, body]) => [tag, svg(body)]));
+  return [drawn(icons), drawn(animals)];
 })();
