@@ -22,7 +22,7 @@ function chip(tag) {
   const b = Object.assign(document.createElement("button"), { type: "button", className: "btn" });
   b.dataset.tag = tag;
   b.setAttribute("aria-pressed", "false");
-  const colour = SWATCHES[tag], icon = (set === "animals" ? ANIMAL_ICONS : ICONS)[tag];
+  const colour = SWATCHES[tag], icon = set === "animals" ? ANIMAL_ICONS[tag] : ICONS[`${set}:${tag}`] ?? ICONS[tag];
   if (colour) {
     b.classList.add("swatch");
     b.classList.toggle("swatch--none", colour === "none");
