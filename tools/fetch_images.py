@@ -82,7 +82,22 @@ PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
               "antlion": "Myrmeleon bore larva.jpg",
               "glowworm": "(MHNT) Lampyris noctiluca (female).jpg",
               "flea": "Ctenocephalides-canis.jpg",
-              "divingbeetle": "Dytiscus marginalis 01 by-dpckk.jpg"}
+              "divingbeetle": "Dytiscus marginalis 01 by-dpckk.jpg",
+              "sugarglider": "Sugar Glider (Petaurus breviceps) - 29363699442.jpg",
+              "seaspider": "Nymphon sp white sea fac ZI.JPG",
+              "leafinsect": "Pulchriphyllium giganteum, adult femal from dorsal.jpg",
+              "kiwifruit": "Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg",
+              "papaya": "Papaya (Carica papaya) tree with green and ripening yellow fruits, India.jpg",
+              "vanilla": "La Réunion Vanilla Plant.jpg",
+              "blackpepper": "Black Pepper (Piper nigrum) fruits.jpg",
+              "ginger": "Ginger Plant vs.jpg",
+              "cassava": "Manihot esculenta - leaves (Euphorbiaceae) 01.jpg",
+              "rubbertree": "Latex - Hevea - Cameroun.JPG",
+              "jasmine": "(MHNT) Jasminum polyanthum – flowers and buds.jpg",
+              "sesame": "Sesamum indicum 13062014.jpg",
+              "flax": "Linseed (Flax) plantation, Osterley Park, London.jpg",
+              "mustard": "Sinapis alba kz03.jpg",
+              "mango": "Mango fruits on a tree 02.jpg"}
 
 # File pages that name the photographer only in their text, not in the metadata.
 AUTHOR = {"flea": "Luis Fernández García", "silkworm": "Gerd A.T. Müller"}
