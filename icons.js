@@ -1,41 +1,41 @@
 /* Picture clues: a colour palette and drawn symbols, keyed by group.tag.
    A clue with no entry here is shown as a word. */
 /* Animals have their own drawings; plants and insects share one set. */
-const SWATCHES = {
+var SWATCHES = {
   "bloom.white": "#ffffff", "bloom.yellow": "#ffd21f", "bloom.red": "#e0332b", "bloom.pink": "#ff8fc0",
   "bloom.purple": "#8e4ec6", "bloom.blue": "#2f74e0", "bloom.green": "#6fbf3b", "bloom.none": "none",
   "colour.black": "#222222", "colour.brown": "#8a5a33", "colour.red": "#e0332b", "colour.orange": "#f5871f",
   "colour.yellow": "#ffd21f", "colour.green": "#6fbf3b", "colour.blue": "#2f74e0", "colour.white": "#ffffff"
 };
 
-const [ICONS, ANIMAL_ICONS] = (() => {
-  const G = "#4f9d4a", D = "#2f6b33", B = "#96643a", L = "#c99a62", R = "#d63b34", P = "#5a4bb5", Y = "#f2b632";
-  const svg = body => `<svg viewBox="0 0 48 48" aria-hidden="true">${body}</svg>`;
-  const dot = (x, y, r, fill) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`;
-  const oval = (x, y, rx, ry, fill, turn = 0) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}" transform="rotate(${turn} ${x} ${y})"/>`;
-  const fill = (d, colour) => `<path d="${d}" fill="${colour}"/>`;
-  const line = (d, colour, width = 3) => `<path d="${d}" fill="none" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
-  const ground = line("M6 44H42", B);
-  const icons = {
+var BOTH_ICONS = (function () {
+  var G = "#4f9d4a", D = "#2f6b33", B = "#96643a", L = "#c99a62", R = "#d63b34", P = "#5a4bb5", Y = "#f2b632";
+  var svg = function (body) { return `<svg viewBox="0 0 48 48" aria-hidden="true">${body}</svg>`; };
+  var dot = function (x, y, r, fill) { return `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>`; };
+  var oval = function (x, y, rx, ry, fill, turn) { if (turn === undefined) turn = 0; return `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}" transform="rotate(${turn} ${x} ${y})"/>`; };
+  var fill = function (d, colour) { return `<path d="${d}" fill="${colour}"/>`; };
+  var line = function (d, colour, width) { if (width === undefined) width = 3; return `<path d="${d}" fill="none" stroke="${colour}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`; };
+  var ground = line("M6 44H42", B);
+  var icons = {
     "shape.tree": ground + fill("M21 44V26h6v18z", B) + dot(24, 17, 13, G) + dot(14, 23, 8, G) + dot(34, 23, 8, G),
     "shape.bush": ground + dot(15, 33, 10, G) + dot(33, 33, 10, G) + dot(24, 27, 12, G) + fill("M10 33h28v10H10z", G),
     "shape.stem": ground + line("M24 44V14", D) + oval(17, 31, 8, 4, G, 30) + oval(31, 25, 8, 4, G, -30) + dot(24, 11, 7, Y),
     "shape.climb": line("M12 4V44", B, 4) + line("M12 44C30 38 6 28 18 22S30 12 40 8", D) + oval(26, 35, 6, 4, G, -20) + oval(29, 20, 6, 4, G, 25) + oval(36, 13, 5, 3, G, -30),
     "shape.grass": ground + line("M16 44Q15 24 7 14M22 44Q21 20 18 6M27 44Q28 22 33 8M32 44Q34 28 42 20", G),
-    "shape.rosette": [0, 60, 120, 180, 240, 300].map(a => `<ellipse cx="24" cy="12" rx="6" ry="12" fill="${a % 120 ? D : G}" transform="rotate(${a} 24 24)"/>`).join("") + dot(24, 24, 4, Y),
+    "shape.rosette": [0, 60, 120, 180, 240, 300].map(function (a) { return `<ellipse cx="24" cy="12" rx="6" ry="12" fill="${a % 120 ? D : G}" transform="rotate(${a} 24 24)"/>`; }).join("") + dot(24, 24, 4, Y),
     "shape.column": ground + line("M24 42V12", G, 12) + line("M24 30H13V20M24 26H35V15", G, 7) + line("M22 14v1M26 21v1M22 29v1M26 36v1", "#fff", 2),
     "shape.floats": fill("M2 32h44v12H2z", "#9cc9ee") + oval(14, 34, 11, 5, G) + oval(34, 37, 10, 4, D) + oval(27, 27, 4, 8, "#ff8fc0") + oval(21, 28, 4, 7, "#ff8fc0", -35) + oval(33, 28, 4, 7, "#ff8fc0", 35),
     "leaf.broad": fill("M24 4C42 14 42 32 24 40C6 32 6 14 24 4Z", G) + line("M24 12V45", D),
     "leaf.needle": line("M24 46V6", B) + line("M24 14L12 5M24 14L36 5M24 23L10 13M24 23L38 13M24 32L10 22M24 32L38 22M24 41L12 32M24 41L36 32", D, 2.5),
     "leaf.narrow": fill("M38 4C28 16 20 30 16 44C28 34 36 20 38 4Z", G) + line("M36 8L15 46", D, 2),
     "leaf.lobed": fill("M24 4C32 6 27 13 34 13S45 21 36 23C43 27 39 36 30 32C32 39 27 42 24 40C21 42 16 39 18 32C9 36 5 27 12 23C3 21 7 13 14 13S16 6 24 4Z", G) + line("M24 11V46", D),
-    "leaf.split": line("M24 46V8", D) + [12, 22, 32].map(y => oval(15, y + 2, 9, 4, G, 30) + oval(33, y + 2, 9, 4, G, -30)).join("") + oval(24, 8, 4, 7, G),
+    "leaf.split": line("M24 46V8", D) + [12, 22, 32].map(function (y) { return oval(15, y + 2, 9, 4, G, 30) + oval(33, y + 2, 9, 4, G, -30); }).join("") + oval(24, 8, 4, 7, G),
     "leaf.giant": fill("M25 1C51 9 51 40 25 44C-1 40-1 9 25 1Z", G) + line("M25 6V48M25 18L10 12M25 18L40 12M25 28L7 24M25 28L43 24M25 37L12 35M25 37L38 35", D, 2),
     "makes.cone": fill("M24 3C36 10 40 25 36 35S28 46 24 46S16 45 12 35S12 10 24 3Z", B) + line("M18 12q6 6 12 0M14 21q5 6 10 0q5 6 10 0M13 30q6 6 11 0q5 6 11 0M18 38q6 6 12 0", L, 2.5),
     "makes.berry": line("M14 29Q18 14 30 7M33 27Q34 16 30 7M24 37Q23 20 30 7", D, 2) + oval(37, 9, 8, 4, G, 20) + dot(13, 32, 8, R) + dot(34, 31, 8, R) + dot(23, 39, 8, R) + dot(10, 29, 2, "#fff") + dot(31, 28, 2, "#fff") + dot(20, 36, 2, "#fff"),
-    "makes.pod": fill("M4 15C14 40 34 42 45 17C34 27 17 27 4 15Z", G) + [13, 21, 29, 37].map((x, i) => dot(x, i % 3 ? 29 : 25, 4.5, "#a9d65c")).join("") + line("M4 15L2 9", D),
+    "makes.pod": fill("M4 15C14 40 34 42 45 17C34 27 17 27 4 15Z", G) + [13, 21, 29, 37].map(function (x, i) { return dot(x, i % 3 ? 29 : 25, 4.5, "#a9d65c"); }).join("") + line("M4 15L2 9", D),
     "makes.bulb": line("M24 17Q22 8 16 3M24 17Q27 9 33 4", G) + fill("M24 14C27 22 40 24 40 33S31 42 24 42S8 42 8 33S21 22 24 14Z", "#d9a066") + line("M24 18C16 28 16 34 20 41M24 18C32 28 32 34 28 41", B, 2) + line("M18 42l-2 5M24 42v5M30 42l2 5", B, 2),
-    "makes.fluff": line("M24 24Q22 36 18 46", D) + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<g transform="rotate(${a} 24 20)">${line("M24 20V7M24 7l-3-4M24 7l3-4M24 7V2", "#7d8a96", 1.6)}</g>`).join("") + dot(24, 20, 4, B),
+    "makes.fluff": line("M24 24Q22 36 18 46", D) + [0, 45, 90, 135, 180, 225, 270, 315].map(function (a) { return `<g transform="rotate(${a} 24 20)">${line("M24 20V7M24 7l-3-4M24 7l3-4M24 7V2", "#7d8a96", 1.6)}</g>`; }).join("") + dot(24, 20, 4, B),
     "form.dome": fill("M6 36C6 6 42 6 42 36Z", R) + dot(24, 38, 5, "#222") + line("M24 14V36", "#222", 2) + dot(16, 27, 3, "#222") + dot(32, 27, 3, "#222"),
     "form.beetle": oval(24, 29, 12, 16, D) + dot(24, 11, 6, "#222") + line("M24 16V44", "#222", 2) + line("M13 22L5 17M12 30H4M14 38L7 44M35 22L43 17M36 30H44M34 38L41 44", "#222"),
     "form.butterfly": oval(14, 17, 12, 11, "#f5871f", 25) + oval(34, 17, 12, 11, "#f5871f", -25) + oval(15, 33, 9, 8, Y) + oval(33, 33, 9, 8, Y) + line("M24 12V40", "#222", 4) + line("M24 12L18 4M24 12L30 4", "#222", 2),
@@ -44,7 +44,7 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "form.hopper": ground + oval(21, 29, 15, 6, G, -8) + dot(36, 24, 6, G) + line("M22 30L10 12L5 42", D) + line("M29 33L32 42M37 29L42 42", D, 2.5) + line("M38 19L45 8", D, 2),
     "form.long": line("M24 10V46", B, 5) + dot(24, 9, 5, B) + line("M24 18L10 10M24 18L38 10M24 27L8 30M24 27L40 30M24 35L12 45M24 35L36 45", B, 2),
     "form.shield": fill("M10 14H38L42 24L24 45L6 24Z", G) + fill("M16 6h16v8H16z", D) + line("M24 14V44M10 16L24 28L38 16", D, 2),
-    "form.grub": ground + [9, 17, 25, 33].map((x, i) => dot(x, i % 2 ? 31 : 35, 7, "#8fce5c")).join("") + dot(39, 29, 7, G) + dot(41, 27, 1.8, "#222"),
+    "form.grub": ground + [9, 17, 25, 33].map(function (x, i) { return dot(x, i % 2 ? 31 : 35, 7, "#8fce5c"); }).join("") + dot(39, 29, 7, G) + dot(41, 27, 1.8, "#222"),
     "wings.clear": oval(14, 22, 13, 7, "#d6ecfb", 20) + oval(34, 22, 13, 7, "#d6ecfb", -20) + line("M5 19L23 26M43 19L25 26", "#5b8db8", 1.5) + line("M24 16V40", "#222", 4),
     "wings.colour": oval(13, 18, 11, 12, P) + oval(35, 18, 11, 12, P) + oval(16, 35, 8, 8, "#f5871f") + oval(32, 35, 8, 8, "#f5871f") + dot(12, 17, 4, Y) + dot(36, 17, 4, Y) + line("M24 12V42", "#222", 4),
     "wings.cover": fill("M22 10C4 14 4 38 18 45Z", R) + fill("M26 10C44 14 44 38 30 45Z", R) + oval(24, 29, 5, 16, "#c9d6e0") + dot(24, 9, 5, "#222"),
@@ -58,16 +58,16 @@ const [ICONS, ANIMAL_ICONS] = (() => {
   };
 
   /* Animals share some tags with insects (size, home, food), so they keep their own set. */
-  const K = "#222", W = "#fff", S = "#9cc9ee", E = "#8a95a3", O = "#f5871f", N = "#ff8fc0";
-  const eye = (x, y, r = 2) => dot(x, y, r, K);
-  const paw = (x, y, c) => oval(x, y + 5, 7, 6, c) + dot(x - 8, y - 2, 3, c) + dot(x - 3, y - 7, 3, c) + dot(x + 4, y - 7, 3, c) + dot(x + 9, y - 2, 3, c);
-  const fish = (x, y, c, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">${fill("M-12 0Q-2-12 12 0Q-2 12-12 0ZM-10 0L-20-9V9Z", c)}${dot(6, -2, 2, K)}</g>`;
-  const bug = (x, y) => oval(x, y, 8, 11, R) + dot(x, y - 12, 5, K) + line(`M${x} ${y - 9}v19`, K, 2) + dot(x - 4, y - 2, 2, K) + dot(x + 4, y + 3, 2, K);
-  const water = fill("M2 30Q8 25 14 30T26 30T38 30T46 29V46H2Z", S);
-  const cat = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">${fill("M-9-4V-18L-2-11H2L9-18V-4Z", O)}${dot(0, -5, 9, O)}${oval(0, 10, 10, 11, O)}${line("M9 18Q19 16 16 5", O, 4)}${eye(-3, -6, 1.5)}${eye(3, -6, 1.5)}</g>`;
-  const person = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">${dot(0, -14, 6, L)}${line("M0-7V8M0 8L-6 20M0 8L6 20M-9 3L0-4L9 3", P, 4)}</g>`;
-  const rays = c => line("M24 3v7M24 38v7M3 24h7M38 24h7M9 9l5 5M34 34l5 5M39 9l-5 5M14 34l-5 5", c);
-  const animals = {
+  var K = "#222", W = "#fff", S = "#9cc9ee", E = "#8a95a3", O = "#f5871f", N = "#ff8fc0";
+  var eye = function (x, y, r) { if (r === undefined) r = 2; return dot(x, y, r, K); };
+  var paw = function (x, y, c) { return oval(x, y + 5, 7, 6, c) + dot(x - 8, y - 2, 3, c) + dot(x - 3, y - 7, 3, c) + dot(x + 4, y - 7, 3, c) + dot(x + 9, y - 2, 3, c); };
+  var fish = function (x, y, c, k) { if (k === undefined) k = 1; return `<g transform="translate(${x} ${y}) scale(${k})">${fill("M-12 0Q-2-12 12 0Q-2 12-12 0ZM-10 0L-20-9V9Z", c)}${dot(6, -2, 2, K)}</g>`; };
+  var bug = function (x, y) { return oval(x, y, 8, 11, R) + dot(x, y - 12, 5, K) + line(`M${x} ${y - 9}v19`, K, 2) + dot(x - 4, y - 2, 2, K) + dot(x + 4, y + 3, 2, K); };
+  var water = fill("M2 30Q8 25 14 30T26 30T38 30T46 29V46H2Z", S);
+  var cat = function (x, y, k) { return `<g transform="translate(${x} ${y}) scale(${k})">${fill("M-9-4V-18L-2-11H2L9-18V-4Z", O)}${dot(0, -5, 9, O)}${oval(0, 10, 10, 11, O)}${line("M9 18Q19 16 16 5", O, 4)}${eye(-3, -6, 1.5)}${eye(3, -6, 1.5)}</g>`; };
+  var person = function (x, y, k) { return `<g transform="translate(${x} ${y}) scale(${k})">${dot(0, -14, 6, L)}${line("M0-7V8M0 8L-6 20M0 8L6 20M-9 3L0-4L9 3", P, 4)}</g>`; };
+  var rays = function (c) { return line("M24 3v7M24 38v7M3 24h7M38 24h7M9 9l5 5M34 34l5 5M39 9l-5 5M14 34l-5 5", c); };
+  var animals = {
     "body.four": oval(22, 24, 15, 10, L) + dot(37, 16, 8, L) + eye(39, 15) + line("M12 30v13M19 32v11M27 32v11M33 29v14", B, 4) + line("M8 22Q2 18 4 12", B),
     "body.two": oval(23, 23, 11, 14, Y) + dot(31, 11, 8, Y) + eye(33, 9) + fill("M38 10l8 3-8 4Z", O) + line("M19 36v8h-4M28 36v8h4", O),
     "body.many": line("M16 22L6 14L2 22M15 28L5 28L2 38M19 32L10 38L10 45M32 22L42 14L46 22M33 28L43 28L46 38M29 32L38 38L38 45", K, 2.5) + oval(24, 27, 11, 10, B) + eye(20, 23) + eye(28, 23),
@@ -84,7 +84,7 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "size.big": oval(30, 22, 15, 13, E) + dot(17, 18, 9, E) + line("M12 20Q6 26 10 36", E, 4) + line("M24 30v13M38 29v14", E, 6) + eye(15, 16, 1.5) + person(7, 34, 0.48) + ground,
     "skin.fur": fill("M6 30L4 20L12 22L11 10L20 17L24 4L29 17L38 10L36 22L45 20L41 31L45 38L35 37L32 45L24 39L16 45L13 37L3 39Z", "#c98a4a") + line("M16 24l3 8M24 20v10M32 24l-3 8", B, 2.5),
     "skin.feathers": fill("M40 4C18 8 8 24 12 36L22 38C36 32 44 18 40 4Z", "#4aa3d6") + line("M36 8L8 45M20 30l-7-4M26 23l-7-5M24 33l10-2M30 24l9-3", "#1f5f86", 2.5),
-    "skin.scales": [[14, 8], [34, 8], [4, 19], [24, 19], [44, 19], [14, 30], [34, 30], [24, 41]].map(([x, y]) => `<path d="M${x - 10} ${y - 5}a10 12 0 0 0 20 0Z" fill="${G}" stroke="${D}" stroke-width="2"/>`).join(""),
+    "skin.scales": [[14, 8], [34, 8], [4, 19], [24, 19], [44, 19], [14, 30], [34, 30], [24, 41]].map(function (_0) { var x = _0[0], y = _0[1]; return `<path d="M${x - 10} ${y - 5}a10 12 0 0 0 20 0Z" fill="${G}" stroke="${D}" stroke-width="2"/>`; }).join(""),
     "skin.shell": fill("M4 36C4 2 44 2 44 36Z", "#7a9a3a") + line("M17 16h14l6 10-6 10H17l-6-10ZM17 16l-5-4M31 16l5-4M11 26H5M37 26h6", D, 2) + fill("M4 36h40v5H4Z", L),
     "skin.smooth": fill("M24 4C34 18 40 24 40 31A16 14 0 0 1 8 31C8 24 14 18 24 4Z", "#63b7a8") + oval(17, 28, 3, 7, W, 25),
     "skin.spikes": line("M24 24L24 2M24 24L40 7M24 24L46 22M24 24L43 39M24 24L8 7M24 24L2 22M24 24L5 39M24 24L14 4M24 24L34 4", B) + oval(24, 30, 15, 12, L) + eye(19, 28) + eye(29, 28) + dot(24, 34, 2.5, K),
@@ -109,8 +109,8 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "food.meat": line("M22 27L10 39", "#efe6d2", 7) + dot(7, 37, 4, "#efe6d2") + dot(12, 42, 4, "#efe6d2") + oval(29, 19, 16, 13, "#b5532f", -40) + oval(32, 15, 5, 3, "#e08a5f", -40),
     "food.fish": fish(29, 24, "#5b8db8", 1.35),
     "food.bugs": bug(24, 28) + line("M15 22L7 18M15 30H6M17 37l-7 6M33 22l8-4M33 30h9M31 37l7 6", K, 2.5),
-    "food.nectar": [0, 72, 144, 216, 288].map(a => `<ellipse cx="24" cy="13" rx="8" ry="11" fill="${N}" transform="rotate(${a} 24 25)"/>`).join("") + dot(24, 25, 8, Y) + fill("M24 19q5 6 0 9q-5-3 0-9Z", O),
-    "food.specks": fill("M3 6h42v36H3Z", "#cfe8f8") + [[11, 14, 3], [24, 11, 2], [36, 16, 3.5], [17, 26, 2], [30, 27, 3], [40, 33, 2], [10, 35, 2.5], [23, 37, 3]].map(([x, y, r]) => dot(x, y, r, "#4f7d68")).join(""),
+    "food.nectar": [0, 72, 144, 216, 288].map(function (a) { return `<ellipse cx="24" cy="13" rx="8" ry="11" fill="${N}" transform="rotate(${a} 24 25)"/>`; }).join("") + dot(24, 25, 8, Y) + fill("M24 19q5 6 0 9q-5-3 0-9Z", O),
+    "food.specks": fill("M3 6h42v36H3Z", "#cfe8f8") + [[11, 14, 3], [24, 11, 2], [36, 16, 3.5], [17, 26, 2], [30, 27, 3], [40, 33, 2], [10, 35, 2.5], [23, 37, 3]].map(function (_0) { var x = _0[0], y = _0[1], r = _0[2]; return dot(x, y, r, "#4f7d68"); }).join(""),
     "food.bamboo": line("M17 45V4M31 45V8", "#8cbf3f", 7) + line("M13 17h8M13 31h8M27 22h8M27 35h8", D, 2.5) + oval(41, 13, 7, 3, G, -30) + oval(7, 10, 7, 3, G, 30),
     "food.scraps": line("M8 24H38", E) + line("M15 14v20M22 13v22M29 15v18", E, 2.5) + fill("M38 24l8-10v20Z", E) + fill("M9 24Q3 24 3 18l10-4v20L3 30q0-6 6-6Z", E) + eye(8, 21, 1.5),
     "food.blood": fill("M24 3C36 20 40 26 40 31A16 15 0 0 1 8 31C8 26 12 20 24 3Z", R) + oval(17, 29, 3, 7, W, 25),
@@ -124,7 +124,7 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "power.glow": rays(Y) + dot(24, 24, 11, "#ffe45c") + eye(20, 22) + eye(28, 22) + line("M20 28q4 3 8 0", K, 2),
     "power.regrow": line("M39 17A17 17 0 0 0 9 17M9 31A17 17 0 0 0 39 31", G, 4) + fill("M3 13l5 13 10-8ZM45 35l-5-13-10 8Z", G) + line("M24 17v14M17 24h14", D, 4),
     "power.trap": line("M24 2V46M2 24H46M8 8L40 40M40 8L8 40", E, 1.5) + line("M24 9L35 13L39 24L35 35L24 39L13 35L9 24L13 13ZM24 16L30 18L32 24L30 30L24 32L18 30L16 24L18 18Z", E, 1.5) + dot(24, 24, 5, K),
-    "power.team": [[12, 15, O], [36, 15, "#2f74e0"], [24, 28, R]].map(([x, y, c]) => dot(x, y, 7, c) + oval(x, y + 14, 10, 7, c) + eye(x - 2.5, y - 1, 1.3) + eye(x + 2.5, y - 1, 1.3)).join(""),
+    "power.team": [[12, 15, O], [36, 15, "#2f74e0"], [24, 28, R]].map(function (_0) { var x = _0[0], y = _0[1], c = _0[2]; return dot(x, y, 7, c) + oval(x, y + 14, 10, 7, c) + eye(x - 2.5, y - 1, 1.3) + eye(x + 2.5, y - 1, 1.3); }).join(""),
     "power.night": fill("M2 2h44v44H2Z", "#2b2f66") + fill("M22 9A15 15 0 1 0 37 32A13 13 0 0 1 22 9Z", "#ffe45c") + dot(34, 11, 2, W) + dot(40, 22, 1.5, W) + dot(10, 9, 1.5, W),
     "power.change": oval(11, 37, 9, 5, "#8fce5c") + eye(15, 35, 1.3) + oval(30, 14, 8, 9, O, 25) + oval(42, 17, 6, 8, O, -25) + line("M36 9v17M36 9l-4-6M36 9l4-6", K, 2) + line("M10 27Q10 12 20 11M16 6l5 5-6 4", P),
     "power.tough": fill("M24 3L43 10Q43 35 24 45Q5 35 5 10Z", "#5b8db8") + fill("M24 9L37 14Q36 32 24 38Z", S) + line("M16 23l6 7 11-13", W, 4),
@@ -138,13 +138,13 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "extra.pouch": fill("M15 27L11 5L22 17ZM33 27L37 5L26 17Z", "#c98a4a") + dot(24, 24, 11, "#c98a4a") + eye(20, 22) + eye(28, 22) + oval(24, 28, 3, 2, K) + fill("M5 29Q24 37 43 29Q42 46 24 46T5 29Z", L) + line("M5 29Q24 37 43 29", B),
     "extra.ink": fill("M25 30q6-7 13-2q9 0 6 8q2 9-8 8q-7 5-11-2q-9-3 0-12Z", "#2b2f66") + oval(15, 15, 9, 12, N, -45) + line("M17 24l4 8M22 21l8 4M13 25l1 8", N) + eye(12, 13) + eye(18, 9),
     "extra.bigeyes": dot(13, 24, 12, Y) + dot(35, 24, 12, Y) + dot(14, 25, 7, K) + dot(34, 25, 7, K) + dot(17, 22, 2.5, W) + dot(37, 22, 2.5, W),
-    "extra.tail": line("M13 46Q10 30 22 24", B, 6) + [-70, -35, 0, 35, 70].map(a => `<g transform="rotate(${a} 24 30)">${oval(24, 13, 5, 12, "#1f8a8a")}${dot(24, 8, 3, Y)}</g>`).join("") + dot(24, 30, 6, "#2f74e0")
+    "extra.tail": line("M13 46Q10 30 22 24", B, 6) + [-70, -35, 0, 35, 70].map(function (a) { return `<g transform="rotate(${a} 24 30)">${oval(24, 13, 5, 12, "#1f8a8a")}${dot(24, 8, 3, Y)}</g>`; }).join("") + dot(24, 30, 6, "#2f74e0")
   };
   /* The rest of the plant and insect clues. A key with a set in front wins over the plain one. */
-  const sprout = (x, h, c = G) => line(`M${x} 43V${43 - h}`, D) + oval(x - 5, 45 - h, 6, 3, c, 30) + oval(x + 5, 45 - h, 6, 3, c, -30);
-  const bloom = (x, y, k, c = N) => `<g transform="translate(${x} ${y}) scale(${k})">${[0, 72, 144, 216, 288].map(a => `<ellipse cy="-9" rx="6" ry="9" fill="${c}" transform="rotate(${a})"/>`).join("")}${dot(0, 0, 5, Y)}</g>`;
-  const leaf = fill("M24 4C42 14 42 32 24 40C6 32 6 14 24 4Z", G) + line("M24 12V45", D);
-  const rest = {
+  var sprout = function (x, h, c) { if (c === undefined) c = G; return line(`M${x} 43V${43 - h}`, D) + oval(x - 5, 45 - h, 6, 3, c, 30) + oval(x + 5, 45 - h, 6, 3, c, -30); };
+  var bloom = function (x, y, k, c) { if (c === undefined) c = N; return `<g transform="translate(${x} ${y}) scale(${k})">${[0, 72, 144, 216, 288].map(function (a) { return `<ellipse cy="-9" rx="6" ry="9" fill="${c}" transform="rotate(${a})"/>`; }).join("")}${dot(0, 0, 5, Y)}</g>`; };
+  var leaf = fill("M24 4C42 14 42 32 24 40C6 32 6 14 24 4Z", G) + line("M24 12V45", D);
+  var rest = {
     "size.tiny": ground + line("M17 4V34Q17 40 28 40", L, 9) + sprout(37, 9),
     "size.knee": ground + person(14, 23, 1.05) + sprout(34, 15),
     "size.person": ground + person(13, 23, 1.05) + sprout(34, 34),
@@ -160,7 +160,7 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "home.house": fill("M8 22h32v22H8Z", "#f0d9a8") + fill("M3 24L24 5L45 24Z", R) + fill("M20 44V30h8v14Z", B) + fill("M11 28h6v6h-6ZM31 28h6v6h-6Z", S),
     "home.animals": animals["body.four"] + dot(21, 20, 3.5, K) + line("M18 17l-3-3M24 17l3-3M17 21h-4M25 21h4", K, 1.5),
     "eat.fruit": fill("M24 14C14 8 5 15 7 27S18 45 24 41C30 45 39 41 41 27S34 8 24 14Z", R) + line("M24 14Q23 8 27 3", B) + oval(33, 8, 7, 4, G, -20) + oval(14, 23, 3, 6, W, 25),
-    "eat.seed": [[15, 16, -30], [33, 14, 25], [24, 33, 80]].map(([x, y, a]) => oval(x, y, 7, 11, L, a) + oval(x, y, 1.5, 7, B, a)).join(""),
+    "eat.seed": [[15, 16, -30], [33, 14, 25], [24, 33, 80]].map(function (_0) { var x = _0[0], y = _0[1], a = _0[2]; return oval(x, y, 7, 11, L, a) + oval(x, y, 1.5, 7, B, a); }).join(""),
     "eat.root": line("M24 19Q22 8 13 4M24 19V3M24 19Q26 8 35 4", G, 4) + fill("M14 20Q24 14 34 20Q30 38 24 46Q18 38 14 20Z", O) + line("M18 26h7M24 33h6M21 39h4", "#b5570f", 2) + line("M3 22H12M36 22h9", B),
     "eat.leaves": line("M24 46Q20 30 8 26M24 46Q28 30 40 26M24 46V30", D) + oval(13, 19, 10, 14, G, -30) + oval(35, 19, 10, 14, G, 30) + oval(24, 16, 10, 14, "#8fce5c") + line("M24 30V8", D, 2),
     "eat.flower": bloom(24, 22, 1.25) + line("M24 36V46", D),
@@ -170,25 +170,25 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "power.sting": fill("M24 4C40 16 40 32 24 42C8 32 8 16 24 4Z", G) + line("M24 14V45", D) + line("M11 20l-8-4M11 30l-8 3M37 20l8-4M37 30l8 3M17 11l-5-7M31 11l5-7", K, 2) + fill("M38 36l7 4-7 5Z", Y),
     "power.trap": line("M24 46V34", D, 4) + fill("M22 36C2 34 2 14 8 8Q18 20 22 36ZM26 36C46 34 46 14 40 8Q30 20 26 36Z", G) + line("M9 9l8 1M12 17l8 1M15 25l7 1M39 9l-8 1M36 17l-8 1M33 25l-7 1", R, 2) + dot(24, 12, 3.5, K) + oval(19, 8, 4, 2.5, S, 30) + oval(29, 8, 4, 2.5, S, -30),
     "power.smell": bloom(16, 32, 0.95) + line("M27 22q-5-5 0-10t0-9M35 26q-5-5 0-10t0-9M42 32q-5-5 0-10t0-9", P, 2.5),
-    "power.water": animals["food.blood"].replaceAll(R, "#3f8fdc"),
+    "power.water": animals["food.blood"].split(R).join("#3f8fdc"),
     "power.old": fill("M4 24a20 19 0 1 0 40 0a20 19 0 1 0-40 0", B) + `<g fill="none" stroke="${L}" stroke-width="2.5"><circle cx="24" cy="24" r="14"/><circle cx="23" cy="24" r="8.5"/><circle cx="23" cy="24" r="3"/></g>`,
     "power.follow": dot(38, 10, 7, O) + line("M38 1v3M29 10h-3M32 4l-2-2M45 16l2 2", O, 2) + line("M18 46Q14 32 22 24", D, 4) + bloom(23, 22, 0.95, Y),
-    "power.shy": line("M24 46V8", D) + [14, 24, 34].map(y => oval(19, y, 3, 8, G, 20) + oval(29, y, 3, 8, G, -20)).join("") + line("M3 16l7 5-7 5M45 16l-7 5 7 5", R),
+    "power.shy": line("M24 46V8", D) + [14, 24, 34].map(function (y) { return oval(19, y, 3, 8, G, 20) + oval(29, y, 3, 8, G, -20); }).join("") + line("M3 16l7 5-7 5M45 16l-7 5 7 5", R),
     "power.toxic": fill("M24 3L46 43H2Z", Y) + line("M24 3L46 43H2Z", K) + line("M24 16V30", K, 5) + dot(24, 37, 3, K),
     "power.evergreen": fill("M24 3L36 20H30L42 38H6L18 20H12Z", D) + line("M24 38v8", B, 5) + line("M24 14v8M20 18h8M14 30v6M11 33h6M34 28v6M31 31h6", W, 2),
     "mark.stripes": oval(24, 24, 20, 15, Y) + line("M15 12V36M24 10V38M33 12V36", K, 4.5),
-    "mark.spots": dot(24, 24, 20, R) + [[15, 14], [33, 15], [24, 26], [12, 31], [35, 32]].map(([x, y]) => dot(x, y, 4.5, K)).join(""),
+    "mark.spots": dot(24, 24, 20, R) + [[15, 14], [33, 15], [24, 26], [12, 31], [35, 32]].map(function (_0) { var x = _0[0], y = _0[1]; return dot(x, y, 4.5, K); }).join(""),
     "mark.shiny": oval(24, 27, 14, 17, "#1f8a8a") + oval(18, 21, 4, 8, W, 30) + fill("M36 3l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z", Y),
-    "mark.fuzzy": Array.from({ length: 16 }, (_, i) => `<g transform="rotate(${i * 22.5} 24 24)">${line("M24 11V3", B, 2.5)}</g>`).join("") + dot(24, 24, 14, L) + eye(19, 22) + eye(29, 22),
+    "mark.fuzzy": Array.from({ length: 16 }, function (_, i) { return `<g transform="rotate(${i * 22.5} 24 24)">${line("M24 11V3", B, 2.5)}</g>`; }).join("") + dot(24, 24, 14, L) + eye(19, 22) + eye(29, 22),
     "size.speck": oval(24, 27, 14, 19, L, 40) + line("M15 33L31 18", B, 2) + dot(27, 27, 2.5, K),
     "size.small": line("M24 47V16", L, 19) + oval(24, 17, 6, 9, "#f6d5c8") + dot(24, 17, 3.5, R) + dot(24, 13, 1.8, K),
     "size.medium": fill("M8 46V30Q8 24 14 24H18V8Q18 2 24 2T30 8V24H34Q40 24 40 30V46Z", L) + oval(24, 8, 3.5, 5, "#f6d5c8") + oval(36, 14, 4, 6, G) + dot(36, 7, 2.5, K),
     "insects:size.big": fill("M10 46Q6 30 8 24L13 26V9q3-4 6 0v13V5q3-4 6 0v17V7q3-4 6 0v17l1-10q4-3 6 1l-2 22q-1 8-6 9Z", L) + oval(23, 33, 7, 9, D) + dot(23, 23, 3.5, K) + line("M16 29l-4-2M16 36h-5M30 29l4-2M30 36h5", K, 1.8),
     "food.nectar": animals["food.nectar"],
-    "food.leaves": leaf + [[37, 17], [39, 24], [13, 31]].map(([x, y]) => dot(x, y, 5, W)).join(""),
+    "food.leaves": leaf + [[37, 17], [39, 24], [13, 31]].map(function (_0) { var x = _0[0], y = _0[1]; return dot(x, y, 5, W); }).join(""),
     "food.sap": line("M10 46V2", D, 8) + oval(20, 12, 9, 5, G, -30) + fill("M28 17C36 28 40 32 40 37A12 10 0 0 1 16 37C16 32 20 28 28 17Z", "#a9d65c") + oval(22, 36, 2.5, 5, W, 25),
     "food.wood": fill("M10 14H38V36H10Z", B) + oval(10, 25, 6, 11, L) + oval(10, 25, 2.5, 5, B) + oval(38, 25, 6, 11, B) + dot(22, 22, 3, K) + dot(31, 30, 2.5, K) + line("M18 31h7M27 18h6", L, 2),
-    "food.seeds": line("M24 46V14", B) + [14, 23, 32].map(y => oval(17, y, 4, 7, Y, -35) + oval(31, y, 4, 7, Y, 35)).join("") + oval(24, 7, 4, 7, Y),
+    "food.seeds": line("M24 46V14", B) + [14, 23, 32].map(function (y) { return oval(17, y, 4, 7, Y, -35) + oval(31, y, 4, 7, Y, 35); }).join("") + oval(24, 7, 4, 7, Y),
     "food.bugs": animals["food.bugs"],
     "food.blood": animals["food.blood"],
     "food.scraps": fill("M16 8q8-4 16 0-7 6-6 16t6 16q-8 4-16 0 7-6 6-16T16 8Z", "#f6e2b0") + line("M16 8q8-4 16 0M16 40q8 4 16 0", R, 5) + line("M24 8V3", B) + oval(23, 22, 1.5, 3, K, 20) + oval(26, 29, 1.5, 3, K, -20),
@@ -197,7 +197,7 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "move.fly": line("M2 39q9 6 14-3", E, 2) + oval(21, 17, 6, 13, S, -30) + oval(33, 16, 6, 13, S, 30) + oval(27, 31, 8, 10, Y, 35) + line("M21 29l10 8M26 24l9 8", K, 2.5) + dot(34, 24, 5.5, K),
     "move.hop": ground + line("M3 40Q12 2 26 22", E, 2.5) + oval(31, 31, 11, 4.5, G, -15) + dot(41, 26, 4.5, G) + eye(42, 25, 1.3) + line("M31 32L23 19L18 41M37 33L41 42", D, 2.5),
     "move.run": line("M2 17h9M1 26h8M3 35h9", E) + oval(29, 24, 12, 7, B) + dot(42, 21, 4.5, K) + line("M23 29L15 41M30 31L28 43M36 29L44 39M23 19L17 9M30 17L31 6M36 19L44 11", K, 2.5),
-    "move.walk": line("M3 42h6M13 42h6M23 42h6", E, 2) + [13, 22, 31].map(x => dot(x, 30, 7, "#8fce5c")).join("") + dot(39, 25, 8, G) + eye(41, 23) + line("M38 18l-2-7M43 19l3-6", K, 2),
+    "move.walk": line("M3 42h6M13 42h6M23 42h6", E, 2) + [13, 22, 31].map(function (x) { return dot(x, 30, 7, "#8fce5c"); }).join("") + dot(39, 25, 8, G) + eye(41, 23) + line("M38 18l-2-7M43 19l3-6", K, 2),
     "move.swim": water + oval(25, 22, 11, 7, D) + dot(38, 22, 4.5, K) + line("M22 17L12 7M22 27L12 34M30 17l5-9M30 27l5 7", K, 2.5),
     "move.dig": animals["move.dig"],
     "power.glow": animals["power.glow"],
@@ -210,6 +210,7 @@ const [ICONS, ANIMAL_ICONS] = (() => {
     "power.strong": animals["like.strong"],
     "power.silk": line("M2 4Q22 8 26 18", E, 1.5) + oval(27, 30, 13, 16, "#f4ecd8", -25) + line("M18 23q12 2 22 8M16 31q10 2 20 10M22 17q10 1 18 7", E, 1.8)
   };
-  const drawn = set => Object.fromEntries(Object.entries(set).map(([tag, body]) => [tag, svg(body)]));
-  return [drawn({ ...rest, ...icons }), drawn(animals)];
+  var drawn = function (set) { return Object.keys(set).reduce(function (done, tag) { done[tag] = svg(set[tag]); return done; }, {}); };
+  return [drawn(Object.assign({}, rest, icons)), drawn(animals)];
 })();
+var ICONS = BOTH_ICONS[0], ANIMAL_ICONS = BOTH_ICONS[1];

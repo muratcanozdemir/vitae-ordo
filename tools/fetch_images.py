@@ -144,7 +144,7 @@ for ident, _, title, _ in animals:
     except Exception as e:
         print("MISSING", ident, title, e)
     time.sleep(1)
-    credits_path.write_text("const CREDITS = " + json.dumps(credits, indent=1, ensure_ascii=False) + ";\n")
+    credits_path.write_text("var CREDITS = " + json.dumps(credits, indent=1, ensure_ascii=False) + ";\n")
 print(len(credits), "of", len(animals))
 
 # Keep the credits page in step with credits.js.

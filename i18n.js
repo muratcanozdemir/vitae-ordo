@@ -1,7 +1,7 @@
 /* Words in each language. English clue labels and animal names live in data.js;
    the other languages list them here. `node tools/check.js` finds gaps.
    {n}, {name}, {question} and {clues} are filled in by app.js. */
-const LANGS = {
+var LANGS = {
 en: {
   self: "English",
   lookalikes: "Look-alikes: {names}!", careful: "Do not touch or taste!",
@@ -113,8 +113,10 @@ tr: {
 /* Plants and insects replace some of the animal words. A creature that is also
    an animal keeps its animal name unless its set names it again. */
 function wordsFor(all, extra) {
-  const own = all[extra];
+  var own = all[extra];
   if (!own) return all;
-  return { ...all, ...own, ...((all.names || own.names) && { names: { ...all.names, ...own.names } }) };
+  var words = Object.assign({}, all, own);
+  if (all.names || own.names) words.names = Object.assign({}, all.names, own.names);
+  return words;
 }
 if (typeof module !== "undefined") module.exports = { LANGS, wordsFor };
