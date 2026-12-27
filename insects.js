@@ -1,7 +1,7 @@
 /* Insect vocabulary and insects, in the same shape as data.js.
    Edit here; run `node tools/check.js insects` afterwards.
    An id also used in data.js is the same creature: it shares the photo. */
-const INSECT_GROUPS = [
+var INSECT_GROUPS = [
   ["form", "What shape is it?", {dome:"Round dome", beetle:"Hard oval", butterfly:"Big flat wings", waist:"Tiny waist", fly:"Big-eyed flyer", hopper:"Jumping legs", long:"Long and thin", shield:"Flat shield", grub:"Soft and wormy"}],
   ["colour", "What colour is it?", {black:"Black", brown:"Brown", red:"Red", orange:"Orange", yellow:"Yellow", green:"Green", blue:"Blue", white:"White"}],
   ["mark", "What pattern does it have?", {stripes:"Stripes", spots:"Spots", shiny:"Shiny", fuzzy:"Fuzzy"}],
@@ -15,7 +15,7 @@ const INSECT_GROUPS = [
 ];
 
 /* [id, name, Wikipedia title, "tags"] — tags are group.tag */
-const INSECTS = [
+var INSECTS = [
 ["bee","Honey bee","Western honey bee","form.waist colour.yellow colour.brown mark.stripes mark.fuzzy wings.clear size.small home.garden home.meadow food.nectar move.fly power.toxic power.team power.change extra.tongue"],
 ["bumblebee","Bumblebee","Bombus terrestris","form.waist colour.black colour.yellow mark.stripes mark.fuzzy wings.clear size.small size.medium home.garden home.meadow food.nectar move.fly power.toxic power.team power.change"],
 ["wasp","Wasp","Vespula germanica","form.waist colour.yellow colour.black mark.stripes wings.clear size.small home.garden home.meadow food.bugs food.nectar move.fly power.toxic power.team power.change"],

@@ -1,4 +1,4 @@
-const CREDITS = {
+var CREDITS = {
  "wolf": {
   "author": "User:Mas3cf",
   "license": "CC BY-SA 4.0",

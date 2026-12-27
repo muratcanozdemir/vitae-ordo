@@ -1,6 +1,6 @@
 /* Plant vocabulary and plants, in the same shape as data.js.
    Edit here; run `node tools/check.js` afterwards. */
-const PLANT_GROUPS = [
+var PLANT_GROUPS = [
   ["shape", "What shape is it?", {tree:"Tree", bush:"Bush", stem:"One soft stem", climb:"Climber or creeper", grass:"Grassy blades", rosette:"Leaves in a circle", column:"Fat and prickly", floats:"Floating pads"}],
   ["size", "How big?", {tiny:"Ankle high", knee:"Knee high", person:"Person sized", big:"Bigger than a person"}],
   ["leaf", "What are the leaves like?", {broad:"Wide", needle:"Needles", narrow:"Long and thin", lobed:"Wavy or lobed", split:"Many little leaflets", giant:"Huge"}],
@@ -12,7 +12,7 @@ const PLANT_GROUPS = [
 ];
 
 /* [id, name, Wikipedia title, "tags"] — tags are group.tag */
-const PLANTS = [
+var PLANTS = [
 ["oak","Oak","Quercus robur","shape.tree size.big leaf.lobed bloom.green home.forest eat.nothing power.old"],
 ["pine","Pine","Pinus sylvestris","shape.tree size.big leaf.needle bloom.none home.forest home.mountain eat.nothing makes.cone power.evergreen power.smell"],
 ["yew","Yew","Taxus baccata","shape.tree shape.bush size.big leaf.needle bloom.none home.forest home.garden eat.nothing makes.berry power.evergreen power.old power.toxic"],

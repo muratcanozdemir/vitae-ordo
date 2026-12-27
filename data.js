@@ -1,6 +1,6 @@
 /* Vocabulary and animals. Edit here; run `node tools/check.js` afterwards.
    Each group: [id, question, {tag: label}] */
-const GROUPS = [
+var GROUPS = [
   ["body", "What shape is it?", {four:"Four legs", two:"Two legs", many:"Lots of legs", arms:"Wiggly arms", fish:"Fish shaped", long:"Long and thin", round:"Round", flat:"Flat", tree:"Branchy", star:"Star shaped"}],
   ["size", "How big?", {tiny:"Tiny", small:"Cat sized", medium:"Person sized", big:"Bigger than a person"}],
   ["skin", "What covers it?", {fur:"Fur", feathers:"Feathers", scales:"Scales", shell:"Hard shell", smooth:"Smooth skin", spikes:"Spikes"}],
@@ -13,7 +13,7 @@ const GROUPS = [
 ];
 
 /* [id, name, Wikipedia title, "tags"] — tags are group.tag */
-const ANIMALS = [
+var ANIMALS = [
 ["wolf","Wolf","Wolf","body.four size.medium skin.fur home.forest home.grass home.ice move.run food.meat power.team"],
 ["fox","Fox","Red fox","body.four size.small skin.fur home.forest home.grass move.run move.dig food.meat food.bugs power.night extra.tail"],
 ["bear","Bear","Brown bear","body.four size.big skin.fur home.forest move.walk move.climb food.plants food.fish food.meat like.strong"],
