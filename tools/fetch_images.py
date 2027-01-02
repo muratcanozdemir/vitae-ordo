@@ -1,4 +1,4 @@
-"""Download one freely licensed photo per animal, plant and insect from Wikimedia and record its credit.
+"""Download one freely licensed photo per animal, plant, bug and dinosaur from Wikimedia and record its credit.
 Run from the project root: python3 -I tools/fetch_images.py
 Writes images/<id>.jpg and credits.js. Existing images are kept."""
 import html, io, json, pathlib, re, subprocess, time, urllib.parse, urllib.request
@@ -25,7 +25,7 @@ def clean(s):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s or "")).split())
 
 animals = json.loads(subprocess.check_output(
-    ["node", "-e", "console.log(JSON.stringify([...require('./data.js').ANIMALS, ...require('./plants.js').PLANTS, ...require('./insects.js').INSECTS]))"], cwd=ROOT))
+    ["node", "-e", "console.log(JSON.stringify([...require('./data.js').ANIMALS, ...require('./plants.js').PLANTS, ...require('./insects.js').INSECTS, ...require('./dinosaurs.js').DINOSAURS]))"], cwd=ROOT))
 # An insect that is also an animal shares its photo: keep the first entry of each id.
 animals = list({a[0]: a for a in reversed(animals)}.values())[::-1]
 credits_path = ROOT / "credits.js"
@@ -106,7 +106,57 @@ PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
               "seapen": "Virgularia sp. (Purple sea pen).jpg",
               "tortoisebeetle": "Chrysomelidae - Cassida viridis.JPG",
               "bagworm": "Family Psychidae444.jpg",
-              "booklouse": "Liposcelis mendax.jpg"}
+              "booklouse": "Liposcelis mendax.jpg",
+              # Dinosaurs: articles often lead with a skeleton, so each has a chosen life restoration.
+              "allosaurus": "Allosaurus Juvenile Reconstruction.jpg",
+              "giganotosaurus": "Giganotosaurus BW.jpg",
+              "spinosaurus": "Spinosaurus life restoration with Onchopristis.jpg",
+              "baryonyx": "Baryonyx Andrey Atuchin.jpg",
+              "carnotaurus": "Carnotaurus sastrei Andrey Atuchin.jpg",
+              "dilophosaurus": "Life reconstruction of Dilophosaurus wetherilli.png",
+              "cryolophosaurus": "Cryolophosaurus ellioti, feathered..jpg",
+              "coelophysis": "Coelophysis Jeff Martz (flipped).jpg",
+              "compsognathus": "Compsognathus BW.jpg",
+              "velociraptor": "Velociraptor Restoration.png",
+              "microraptor": "Microraptor by durbed.jpg",
+              "archaeopteryx": "Archaeopteryx lithographica - Pedro José Salas Fontelles (flipped).jpg",
+              "yutyrannus": "Yutyrannus TD.png",
+              "gallimimus": "Gallimimus Restoration.png",
+              "oviraptor": "Oviraptor Restoration.png",
+              "therizinosaurus": "Therizinosaurus Restoration.png",
+              "deinocheirus": "Deinocheirus Restoration.png",
+              "mononykus": "Mononykus Restoration.png",
+              "brachiosaurus": "Brachiosaurus NT new.jpg",
+              "argentinosaurus": "Argentinosaurus BW.jpg",
+              "amargasaurus": "Amargasaurus NT small.jpg",
+              "styracosaurus": "Styracosaurus albertensis.png",
+              "protoceratops": "Protoceratops andrewsi Restoration.png",
+              "psittacosaurus": "Psittacosaurus (Vinther et al. 2016, cropped).png",
+              "pachycephalosaurus": "Pachycephalosaurus Reconstruction.jpg",
+              "stegosaurus": "Stegosaurus stenops Life Reconstruction.png",
+              "kentrosaurus": "Kentrosaurus aethiopicus.png",
+              "ankylosaurus": "Ankylosaurus magniventris reconstruction.png",
+              "borealopelta": "Borealopelta markmitchelli.png",
+              "ouranosaurus": "Ouranosaurus nigeriensis.png",
+              "parasaurolophus": "Life reconstruction of Parasaurolophus walkeri.png",
+              "maiasaura": "Maiasaura BW.jpg",
+              "leaellynasaura": "Leaellynasaura BW.jpg",
+              "muttaburrasaurus": "Muttaburrasaurus langdoni.png",
+              "quetzalcoatlus": "Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png",
+              "rhamphorhynchus": "Rhamphorhynchus DB.jpg",
+              "plesiosaurus": "Plesiosaurus 3DB.jpg",
+              "mosasaurus": "Mosasaurus missouriensis NT.png",
+              "ichthyosaurus": "Ichthyosaurus anningae trio NT small.jpg",
+              "liopleurodon": "Liopleurodon after Tarlo.jpg",
+              "dimetrodon": "Dimetrodon NT2 small.jpg",
+              "tyrannosaurus": "Tyrannosaurus TD.png",
+              "triceratops": "Triceratops TD.png",
+              "iguanodon": "Iguanodon NT.jpg",
+              "plateosaurus": "202010 Plateosaurus engelhardti.png",
+              "diplodocus": "Diplodocus longus(2).jpg",
+              "heterodontosaurus": "Heterodontosaurus restoration flipped.jpg",
+              "archelon": "Archelon BW.jpg",
+              "pteranodon": "202009 Pteranodon longiceps.png"}
 
 # File pages that name the photographer only in their text, not in the metadata.
 AUTHOR = {"flea": "Luis Fernández García", "silkworm": "Gerd A.T. Müller"}
@@ -130,6 +180,14 @@ def crop(data, box):
     img.save(out, "JPEG", quality=85)
     return out.getvalue()
 
+def flatten(data):
+    """Put a transparent PNG on white and save it as JPEG."""
+    from PIL import Image
+    img = Image.open(io.BytesIO(data)).convert("RGBA")
+    out = io.BytesIO()
+    Image.alpha_composite(Image.new("RGBA", img.size, "white"), img).convert("RGB").save(out, "JPEG", quality=85)
+    return out.getvalue()
+
 for ident, _, title, _ in animals:
     title = PHOTO_FROM.get(ident, title)
     out = ROOT / "images" / f"{ident}.jpg"
@@ -145,7 +203,11 @@ for ident, _, title, _ in animals:
         data = get(info["thumburl"])
         if not data.startswith((b"\xff\xd8", b"\x89PNG", b"GIF8")):
             raise ValueError("not an image")
-        out.write_bytes(crop(data, CROP[ident]) if ident in CROP else data)
+        if ident in CROP:
+            data = crop(data, CROP[ident])
+        elif data.startswith(b"\x89PNG"):
+            data = flatten(data)
+        out.write_bytes(data)
         credits[ident] = {"author": AUTHOR.get(ident) or meta.get("Artist", "Unknown")[:80],
                           "license": meta.get("LicenseShortName", ""),
                           "source": info["descriptionurl"], "file": name}

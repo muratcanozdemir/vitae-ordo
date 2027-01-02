@@ -23,7 +23,7 @@ legend { font-size: var(--text-lg); font-weight: 600; padding: 0 0 var(--space-x
 .btn.far { background: transparent; border-style: dashed; color: var(--color-muted); box-shadow: none; }
 .btn--primary { background: var(--color-accent); border-color: var(--color-accent-deep); box-shadow: 0 4px 0 var(--color-accent-deep); }
 
-.sets { display: flex; gap: var(--space-xs); }
+.sets { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .twins { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
 .twins:empty { display: none; }
 .careful { font-weight: 800; color: var(--color-error); }

@@ -1,6 +1,6 @@
 /* Picture clues: a colour palette and drawn symbols, keyed by group.tag.
    A clue with no entry here is shown as a word. */
-/* Animals have their own drawings; plants and insects share one set. */
+/* Animals have their own drawings; plants and insects share one set; dinosaur keys start with "dinosaurs:". */
 var SWATCHES = {
   "bloom.white": "#ffffff", "bloom.yellow": "#ffd21f", "bloom.red": "#e0332b", "bloom.pink": "#ff8fc0",
   "bloom.purple": "#8e4ec6", "bloom.blue": "#2f74e0", "bloom.green": "#6fbf3b", "bloom.none": "none",
@@ -213,6 +213,56 @@ var BOTH_ICONS = (function () {
     "power.strong": animals["like.strong"],
     "power.silk": line("M2 4Q22 8 26 18", E, 1.5) + oval(27, 30, 13, 16, "#f4ecd8", -25) + line("M18 23q12 2 22 8M16 31q10 2 20 10M22 17q10 1 18 7", E, 1.8)
   };
+  /* Dinosaurs: their own drawings, and animal drawings where the clue means the same. */
+  var head = function (x, y, colour) { return oval(x, y, 7, 5, colour) + dot(x + 2, y - 2, 1.5, "#222"); };
+  var biped = function (colour) { return line("M20 31L17 44h6M27 30L29 44h6", colour, 4) + fill("M2 20Q14 30 22 22Q30 16 34 24Q32 34 22 33Q10 32 2 20Z", colour) + line("M30 22L36 12", colour, 7) + head(39, 11, colour); };
+  var quad = function (colour) { return line("M13 30V43M19 32V43M29 32V43M35 30V43", colour, 4) + oval(23, 27, 14, 10, colour) + line("M11 26Q4 28 2 38", colour, 4) + head(39, 24, colour); };
+  var teeth = function (x) { return fill("M" + x + " 14l4 14 4-14Z", "#fff"); };
+  var land = function (d) { return dot(24, 24, 22, "#9cc9ee") + fill(d, G); };
+  var era = function (n) { return line("M6 30H42", B, 3) + [6, 18, 30, 42].map(function (x, i) { return dot(x, 30, i === n ? 7 : 3, i === n ? R : B); }).join(""); };
+  var dinos = {
+    "shape.two": biped(G),
+    "shape.four": quad(G),
+    "shape.wings": fill("M24 22Q14 6 1 12Q9 16 9 24Q17 20 22 30ZM24 22Q34 6 47 12Q39 16 39 24Q31 20 26 30Z", "#d98a4a") + oval(24, 27, 4, 9, B) + fill("M22 20l2-13 12 6-10 2z", B),
+    "shape.flippers": fill("M2 2h44v44H2Z", "#cfe8f8") + oval(22, 28, 13, 8, "#3f7fa6") + line("M32 25Q38 18 38 12", "#3f7fa6", 5) + head(39, 11, "#3f7fa6") + fill("M17 33l-9 9 14-6zM28 33l4 11 5-12zM10 28L2 22v12z", "#3f7fa6"),
+    "size.small": ground + oval(22, 30, 11, 9, "#fff") + line("M22 39v5M27 38v6", Y, 2.5) + dot(32, 21, 7, "#fff") + fill("M38 20l7 3-7 3z", Y) + fill("M29 15l3-6 3 6z", R) + dot(33, 20, 1.5, "#222") + oval(20, 30, 10, 9, "#eee8d8"),
+    "size.person": animals["size.medium"],
+    "size.car": ground + fill("M4 36V28l7-2 6-10h15l6 10 7 2v8z", R) + fill("M19 19h5v7h-9zM27 19h4l5 7h-9z", "#cfe8f8") + dot(13, 37, 5, "#222") + dot(35, 37, 5, "#222"),
+    "size.huge": ground + fill("M2 10h44v28H2z", Y) + [6, 16, 26, 36].map(function (x) { return fill("M" + x + " 15h7v9h-7z", "#cfe8f8"); }).join("") + dot(12, 39, 5, "#222") + dot(36, 39, 5, "#222"),
+    "head.horns": animals["extra.horns"],
+    "head.neck": line("M12 44Q30 40 30 14", G, 9) + head(34, 11, G),
+    "head.beak": animals["extra.beak"],
+    "head.frill": dot(24, 18, 17, "#d98a4a") + [8, 16, 24, 32, 40].map(function (x, i) { return dot(x, [9, 3, 1.5, 3, 9][i] + 2, 2.5, "#f4ecd8"); }).join("") + oval(24, 30, 10, 14, G) + dot(19, 25, 2.5, "#222") + dot(29, 25, 2.5, "#222"),
+    "head.crest": line("M20 30Q14 10 3 8", "#d98a4a", 7) + oval(27, 30, 13, 10, G) + fill("M36 26l11 10-13 2z", G) + dot(29, 26, 2.5, "#222"),
+    "head.dome": oval(23, 31, 16, 11, G) + fill("M9 28Q8 6 24 6T39 28Z", "#d98a4a") + dot(9, 27, 3, B) + dot(39, 27, 3, B) + dot(30, 31, 2.5, "#222") + fill("M37 30l9 7-11 3z", G),
+    "body.feathers": animals["skin.feathers"],
+    "body.plates": [9, 19, 29, 39].map(function (x, i) { var h = [10, 16, 16, 10][i]; return fill("M" + (x - 6) + " 30L" + x + " " + (30 - h) + "L" + (x + 6) + " 30Z", "#d98a4a"); }).join("") + fill("M1 42Q10 26 24 27T47 42Z", G),
+    "body.sail": fill("M8 34Q8 4 26 4T42 34Z", "#d98a4a") + line("M16 34V12M24 34V6M32 34V9", R, 2) + fill("M1 44Q12 30 26 31T47 40l-2 4Z", G),
+    "body.spikes": animals["skin.spikes"],
+    "body.armour": fill("M3 38Q3 10 24 10T45 38Z", B) + [[14, 24], [24, 19], [34, 24], [10, 33], [19, 31], [29, 31], [38, 33]].map(function (c) { return dot(c[0], c[1], 4, L); }).join(""),
+    "body.club": line("M4 10Q14 36 30 34", G, 7) + dot(35, 33, 11, B) + dot(31, 29, 3, L) + dot(41, 36, 3, L),
+    "weapon.teeth": fill("M4 12Q24 4 44 12L40 36Q24 46 8 36Z", "#7a1f1f") + [7, 15, 23, 31].map(teeth).join("") + fill("M11 38l4-10 4 11zM20 40l4-10 4 10zM29 39l4-11 4 10z", "#fff"),
+    "weapon.claws": oval(14, 14, 11, 9, G) + line("M16 18Q36 16 36 40M10 21Q24 28 22 44M22 12Q44 8 45 28", "#222", 4),
+    "weapon.none": fill("M6 14Q26 6 44 24Q26 22 22 28Q30 30 40 30Q26 44 6 34Z", Y) + dot(15, 18, 3, "#222"),
+    "time.before": era(0),
+    "time.triassic": era(1),
+    "time.jurassic": era(2),
+    "time.cretaceous": era(3),
+    "place.namerica": land("M5 14L16 7L34 8L38 15L31 19L30 27L24 30L27 37L20 32L15 24L11 16Z"),
+    "place.samerica": land("M16 9L27 10L38 19L33 26L31 34L24 44L23 34L17 27L13 17Z"),
+    "place.europe": land("M9 34L12 27L19 26L15 21L24 17L25 8L33 6L31 14L40 16L39 30L31 29L32 37L25 30L19 34Z"),
+    "place.africa": land("M13 9L28 7L34 12L41 18L34 24L34 33L27 43L22 34L22 27L11 25L7 18Z"),
+    "place.asia": land("M5 18L14 8L32 5L45 13L39 19L40 27L33 31L31 39L26 28L21 36L16 27L7 27Z"),
+    "place.australia": land("M7 27L10 19L18 16L22 11L27 15L31 9L35 18L42 26L37 37L30 36L26 32L18 33L10 35Z"),
+    "place.antarctica": land("M9 22L16 12L30 10L40 18L41 31L31 39L17 38L8 31Z").replace(G, "#fff"),
+    "power.fast": animals["move.run"],
+    "power.herd": animals["power.team"],
+    "power.nest": oval(24, 37, 21, 8, B) + oval(15, 28, 6, 9, "#f4ecd8", -15) + oval(33, 28, 6, 9, "#f4ecd8", 15) + oval(24, 26, 7, 10, "#fff") + line("M5 37q19 10 38 0M9 33q15 7 30 0", L, 2),
+    "power.swim": animals["move.swim"],
+    "power.eyes": animals["extra.bigeyes"]
+  };
+  ["food.plants", "food.meat", "food.fish", "food.bugs"].forEach(function (tag) { dinos[tag] = animals[tag]; });
+  Object.keys(dinos).forEach(function (tag) { icons["dinosaurs:" + tag] = dinos[tag]; });
   var drawn = function (set) { return Object.keys(set).reduce(function (done, tag) { done[tag] = svg(set[tag]); return done; }, {}); };
   return [drawn(Object.assign({}, rest, icons)), drawn(animals)];
 })();

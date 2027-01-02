@@ -1,8 +1,8 @@
-// Run once for animals, then with "plants" and "insects" as the argument.
+// Run once for animals, then with "plants", "insects" and "dinosaurs" as the argument.
 // Can every animal be reached? Which clues belong to only one animal?
-const SET = ["plants", "insects"].includes(process.argv[2]) ? process.argv[2] : "animals";
-const data = require("../data.js"), plants = require("../plants.js"), insects = require("../insects.js");
-const [GROUPS, ANIMALS] = { animals: [data.GROUPS, data.ANIMALS], plants: [plants.PLANT_GROUPS, plants.PLANTS], insects: [insects.INSECT_GROUPS, insects.INSECTS] }[SET];
+const SET = ["plants", "insects", "dinosaurs"].includes(process.argv[2]) ? process.argv[2] : "animals";
+const data = require("../data.js"), plants = require("../plants.js"), insects = require("../insects.js"), dinos = require("../dinosaurs.js");
+const [GROUPS, ANIMALS] = { animals: [data.GROUPS, data.ANIMALS], plants: [plants.PLANT_GROUPS, plants.PLANTS], insects: [insects.INSECT_GROUPS, insects.INSECTS], dinosaurs: [dinos.DINO_GROUPS, dinos.DINOSAURS] }[SET];
 const { matchAnimals } = require("../match.js");
 const known = new Set(GROUPS.flatMap(([g, , t]) => Object.keys(t).map(k => `${g}.${k}`)));
 const bad = [], unreachable = [], lengths = [], uses = {};
@@ -25,7 +25,7 @@ for (const a of ANIMALS) {
 const { LANGS, wordsFor } = require("../i18n.js");
 const gaps = [];
 for (const [code, all] of Object.entries(LANGS)) {
-  const words = wordsFor(all, { plants: "plant", insects: "insect" }[SET]);
+  const words = wordsFor(all, { plants: "plant", insects: "insect", dinosaurs: "dino" }[SET]);
   for (const key of Object.keys(LANGS.en)) if (!words[key]) gaps.push(`${code}: ${key}`);
   if (code === "en") continue;
   for (const [g, , tags] of GROUPS) {
@@ -37,7 +37,7 @@ for (const [code, all] of Object.entries(LANGS)) {
 console.log("languages", Object.keys(LANGS).join(" "), "missing words:", gaps.length ? gaps : "none");
 // Animals and insects share creatures on purpose; a plant may not share an id with either.
 const repeated = list => list.map(a => a[0]).filter((id, i, ids) => ids.indexOf(id) !== i);
-console.log("ids used twice (they share images/):", [data.ANIMALS, insects.INSECTS].flatMap(list => repeated([...list, ...plants.PLANTS])).concat(repeated(insects.INSECTS)));
+console.log("ids used twice (they share images/):", [data.ANIMALS, insects.INSECTS].flatMap(list => repeated([...list, ...plants.PLANTS, ...dinos.DINOSAURS])).concat(repeated(insects.INSECTS)));
 console.log(SET, ANIMALS.length, "clues", known.size);
 console.log("unknown tags:", bad.length ? bad : "none");
 console.log("unreachable:", unreachable.length ? unreachable : "none");
