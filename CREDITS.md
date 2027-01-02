@@ -8,6 +8,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | acacia | Robur.q | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Vachellia_(ex_Acacia)_tortilis.jpg) |
 | agave | Alvesgaspar | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Agave_July_2011-1.jpg) |
 | airplant | Hans Hillewaert | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Tillandsia_fasciculata.jpg) |
+| albertosaurus | Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://pale | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Albertosaurus_NT_small.jpg) |
 | allosaurus | Fred Wierum | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Allosaurus_Juvenile_Reconstruction.jpg) |
 | almond | Frank Schulenburg | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Almonds_growing_on_a_tree_near_Corning-4329.jpg) |
 | aloe | Collage by en:User:MidgleyDJ , original images from Wikimedia commons ( Image:Al | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Aloe_vera_flower_inset.png) |
@@ -80,6 +81,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | breadfruit | Hans Hillewaert | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Artocarpus_altilis_(fruit).jpg) |
 | bristleworm | Nhobgood ( talk ) Nick Hobgood | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Hermodice_carunculata_(Bearded_Fireworm).jpg) |
 | broccoli | Fir0002 | GFDL 1.2 | [file page](https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg) |
+| brontosaurus | Tom Parker | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Brontosaurus_by_Tom_Parker.png) |
 | buckwheat | STRONGlk7 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Japanese_Buckwheat_Flower.JPG) |
 | bumblebee | Marco Almbauer | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Bombus_terrestris.jpg) |
 | buttercup | Dominicus Johannes Bergsma | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Scherpe_boterbloem_(Ranunculus_acris)_01.JPG) |
@@ -90,6 +92,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | caecilian | Brian Gratwicke from DC, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Oscaecilia_ochrocephala_(16983972190).jpg) |
 | camel | Florian Prischl | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg) |
 | capybara | Giles Laurent | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg) |
+| carcharodontosaurus | Fred Wierum | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Carcharodontosaurus.png) |
 | cardamom | Silar | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:02017_0119_Kardamom,_Winter_in_den_Beskiden.jpg) |
 | carnation | 草花写真館 | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:W_carnation4051.jpg) |
 | carnotaurus | Andrey Atuchin | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Carnotaurus_sastrei_Andrey_Atuchin.jpg) |
@@ -103,6 +106,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | cauliflower | Coyau | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg) |
 | celery | Lombroso | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Celery_1.jpg) |
 | centipede | ערן פינקל | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Scolopendra_cingulata_-_D7-08-2291.JPG) |
+| ceratosaurus | DiBgd at English Wikipedia , Bogdanov dmitrchel@mail.ru | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Ceratosaurus_nasicornis_DB.jpg) |
 | chameleon | Kupos | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Yemen_Chameleon.jpg) |
 | chamomile | Alvesgaspar | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg) |
 | cheetah | AfricanConservation | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg) |
@@ -151,9 +155,11 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | deathwatchbeetle | Sarefo | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Xestobium.rufovillosum.jpg) |
 | deer | Lviatour | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg) |
 | deinocheirus | PaleoNeolitic | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png) |
+| deinonychus | Emily Willoughby , (e.deinonychus@gmail.com, emilywilloughby.com) | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Deinonychus_ewilloughby.png) |
 | dill | Bff | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Anethum_graveolens20090812_475.jpg) |
 | dilophosaurus | Connor Ashbridge | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Dilophosaurus_wetherilli.png) |
 | dimetrodon | Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://pale | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Dimetrodon_NT2_small.jpg) |
+| dimorphodon | By John.Conway http://jconway.co.uk . FIrst uploaded by author on En Wiki. | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Dimorphodon-macronyx_jconway.jpg) |
 | diplodocus | Creator:Dmitry Bogdanov | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Diplodocus_longus(2).jpg) |
 | dipper | Mark Medcalf | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Cinclus_cinclus_-Kirkcudbright,_Scotland-8.jpg) |
 | divingbeetle | Dytiscus_marginalis_01_by-dpc.jpg : David Perez derivative work: B kimmel ( talk | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Dytiscus_marginalis_01_by-dpckk.jpg) |
@@ -175,12 +181,15 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | earwig | Rhododendrites | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:European_earwig_(81241).jpg) |
 | echidna | User:Fir0002 | GFDL 1.2 | [file page](https://commons.wikimedia.org/wiki/File:Wild_shortbeak_echidna.jpg) |
 | edelweiss | Böhringer Friedrich | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Alpen_Edelwei%C3%9F,_Leontopodium_alpinum_2.JPG) |
+| edmontosaurus | Connor Ashbridge | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png) |
 | eel | Steven G. Johnson | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Electric-eel.jpg) |
 | eggplant | Joydeep | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG) |
+| elasmosaurus | Nobu Tamura | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Elasmosaurus_NT.jpg) |
 | elder | Willow | CC BY 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg) |
 | elephant | Giles Laurent | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg) |
 | elephantshrew | Joey Makalintal from Pennsylvania, USA | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Rhynchocyon_petersi_from_side.jpg) |
 | eucalyptus | Ian Brooker and David Kleinig | CC BY 3.0 au | [file page](https://commons.wikimedia.org/wiki/File:Eucalyptus_globulus_subsp._maidenii.jpg) |
+| euoplocephalus | Nobu Tamura ( http://spinops.blogspot.com ) | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Euoplocephalus_BW.jpg) |
 | fern | IketaniDaisei | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Fern_on_hiking_trail_of_Enkaizan_hills.jpg) |
 | ferret | Alfredo Gutiérrez | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Ferret_2008.png) |
 | fig | Stefan Thiesen | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Ripe_fig_fruit_on_tree_(Ficus_Carica)_in_Southern_France.JPG) |
@@ -233,6 +242,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | heather | Aqwis ( Aqwis ) | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:CallunaVulgaris.jpg) |
 | hedgehog | Jörg Hempel | CC BY-SA 2.0 de | [file page](https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg) |
 | hermitcrab | Hans Hillewaert | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pagurus_bernhardus.jpg) |
+| herrerasaurus | Fred Wierum | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg) |
 | heterodontosaurus | FunkMonk | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Heterodontosaurus_restoration_flipped.jpg) |
 | hibiscus | Andy / Andrew Fogg from near Cambridge, UK | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Hibiscus_Brilliant.jpg) |
 | hippo | Muhammad Mahdi Karim | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg) |
@@ -275,6 +285,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | koala | Diliff | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg) |
 | komodo | James Jolokia ( james1203 ) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg) |
 | kookaburra | Photo by: Paulweberphoto - paulweberphoto.com | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg) |
+| kronosaurus | Slate Weasel | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Kronosaurus_queenslandicus_SW.png) |
 | lacewing | Didier Descouens | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:(MHNT)_Chrysoperla_carnea_-_dorsal_view.jpg) |
 | ladybug | Photographer: Dominik Stodulski Graphic Processing: User:MathKnight | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg) |
 | lamprey | Tiit Hunt | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:J%C3%B5esilmud2.jpg) |
@@ -312,6 +323,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | magpie | Alexis Lours | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg) |
 | maiasaura | Nobu Tamura ( http://spinops.blogspot.com ) | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Maiasaura_BW.jpg) |
 | maize | Reinhold Möller Ermell | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Maiskolben-20170916-RM-170343.jpg) |
+| mamenchisaurus | Steveoc 86 | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Mamenchisaurus_youngi_steveoc_86.jpg) |
 | manatee | Galen Rathbun | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg) |
 | mango | daSupremo | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Mango_fruits_on_a_tree_02.jpg) |
 | mangrove | Turner Brockman | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Rhizophora_mangle_-_Turner_Brockman_-_612943737.jpeg) |
@@ -321,6 +333,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | marigold | Betty Cai | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Calendula_officinalis,_pot_marigold.JPG) |
 | mayfly | Richard Bartz , Munich aka Makro Freak Image:MFB.jpg | CC BY-SA 2.5 | [file page](https://commons.wikimedia.org/wiki/File:Rhithrogena_germanica_subimago_on_Equisetum_hyemale.jpg) |
 | meerkat | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg) |
+| megalosaurus | TotalDino | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Megalosaurus_TD.png) |
 | melon | Sakurai Midori | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Cucumis_melo_Blewah.JPG) |
 | microraptor | Durbed | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Microraptor_by_durbed.jpg) |
 | milkweed | Amos Oliver Doyle | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Asclepias_syriacus.tif) |
@@ -372,6 +385,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | owl | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:American_Barn_Owl_(Tyto_furcata_guatemalae),_Orange_Walk.jpg) |
 | oyster | David Monniaux | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg) |
 | pachycephalosaurus | Fred Wierum | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg) |
+| pachyrhinosaurus | Connor Ashbridge | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_canadensis.png) |
 | panda | J. Patrick Fischer | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG) |
 | pangolin | U.S. Fish and Wildlife Service Headquarters | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Manis_temminckii_(29645803646).jpg) |
 | papaya | Gkm563 | CC0 | [file page](https://commons.wikimedia.org/wiki/File:Papaya_(Carica_papaya)_tree_with_green_and_ripening_yellow_fruits,_India.jpg) |
@@ -415,6 +429,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | pseudoscorpion | BKoe | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Neobisium_sylvaticum_03.jpg) |
 | psittacosaurus | Vinther et al. | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Psittacosaurus_(Vinther_et_al._2016,_cropped).png) |
 | pteranodon | DataBase Center for Life Science (DBCLS) | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:202009_Pteranodon_longiceps.png) |
+| pterodactylus | Matthew Martyniuk | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Pterodactylus_BMMS7_life.png) |
 | pufferfish | National Oceanic and Atmospheric Administration | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Tetraodon-hispidus.jpg) |
 | puffin | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg) |
 | pumpkin | Infrogmation of New Orleans | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg) |
@@ -449,6 +464,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | salamander | Didier Descouens | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Salamandra_salamandra_MHNT_1.jpg) |
 | salmon | User:Wolfgang Striewski | Public domain | [file page](https://commons.wikimedia.org/wiki/File:Wst_atlantischer_lachs_stoer_001.jpg) |
 | sanddollar | Frédéric Ducarme | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Clypeaster_reticulatus.jpg) |
+| sarcosuchus | Rhunevild | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sarcosuchus_Illustration.jpg) |
 | sardine | This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3. | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_2011.jpg) |
 | sawfish | Flavia Brandi from Roma, Italy | CC BY-SA 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sawfish_Pristis_zijsron_Genova_Aquarium.jpg) |
 | scaleinsect | Dick Culbert | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:014_cochineal.jpg) |
@@ -506,6 +522,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | strawberry | Ivar Leidus | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg) |
 | sturgeon | Jiaqian AirplaneFan | CC BY 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Huge_sturgeon_in_the_Gulf_of_St._Lawrence_ecosystem_-_panoramio.jpg) |
 | styracosaurus | Connor Ashbridge | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Styracosaurus_albertensis.png) |
+| suchomimus | Connor Ashbridge | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Suchomimus_tenerensis.png) |
 | sugarcane | This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but p | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Sugarcane_Field_Srirangapatna_Karnataka_Jul22_R16_06192.jpg) |
 | sugarglider | patrickkavanagh | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Sugar_Glider_(Petaurus_breviceps)_-_29363699442.jpg) |
 | sundew | Alan Rockefeller | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Drosera_rotundifolia_Ohio.jpg) |
@@ -539,6 +556,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | treehopper | Marshal Hedin from San Diego | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Umbonia_crassicornis_(F._Membracidae)_(2532975946).jpg) |
 | treeworm | Nhobgood Nick Hobgood | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Spirobranchus_giganteus_(Red_and_white_christmas_tree_worm).jpg) |
 | triceratops | TotalDino | CC BY 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Triceratops_TD.png) |
+| troodon | Conty | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Troodon_or_Stenonychosaurus_(update).png) |
 | tsetse | Alan R Walker | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Glossina-morsitans.jpg) |
 | tuatara | Sid Mosdell from New Zealand | CC BY 2.0 | [file page](https://commons.wikimedia.org/wiki/File:Tuatara_(5205719005).jpg) |
 | tulip | Dina L | CC0 | [file page](https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG) |
@@ -548,6 +566,7 @@ All photos are from Wikimedia Commons and keep their own licences. Some were cro
 | turtle | Charles J. Sharp | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg) |
 | tyrannosaurus | TotalDino | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Tyrannosaurus_TD.png) |
 | urchin | Nhobgood ( talk ) Nick Hobgood | CC BY-SA 3.0 | [file page](https://commons.wikimedia.org/wiki/File:Tripneustes_ventricosus_(West_Indian_Sea_Egg-top)_and_Echinometra_viridis_(Reef_Urchin_-_bottom).jpg) |
+| utahraptor | Fred Wierum | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png) |
 | vampirebat | Uwe Schmidt | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Desmo-Flug-01.jpg) |
 | vanilla | BBCLCD | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:La_R%C3%A9union_Vanilla_Plant.jpg) |
 | velociraptor | Fred Wierum | CC BY-SA 4.0 | [file page](https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png) |

@@ -156,7 +156,26 @@ PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
               "diplodocus": "Diplodocus longus(2).jpg",
               "heterodontosaurus": "Heterodontosaurus restoration flipped.jpg",
               "archelon": "Archelon BW.jpg",
-              "pteranodon": "202009 Pteranodon longiceps.png"}
+              "pteranodon": "202009 Pteranodon longiceps.png",
+              "brontosaurus": "Brontosaurus by Tom Parker.png",
+              "mamenchisaurus": "Mamenchisaurus youngi steveoc 86.jpg",
+              "deinonychus": "Deinonychus ewilloughby.png",
+              "utahraptor": "Utahraptor Restoration.png",
+              "troodon": "Troodon or Stenonychosaurus (update).png",
+              "herrerasaurus": "Herrerasaurus ischigualastensis Illustration.jpg",
+              "ceratosaurus": "Ceratosaurus nasicornis DB.jpg",
+              "megalosaurus": "Megalosaurus TD.png",
+              "carcharodontosaurus": "Carcharodontosaurus.png",
+              "albertosaurus": "Albertosaurus NT small.jpg",
+              "suchomimus": "Life reconstruction of Suchomimus tenerensis.png",
+              "edmontosaurus": "Life reconstruction of Edmontosaurus regalis.png",
+              "pachyrhinosaurus": "Pachyrhinosaurus canadensis.png",
+              "euoplocephalus": "Euoplocephalus BW.jpg",
+              "pterodactylus": "Pterodactylus BMMS7 life.png",
+              "dimorphodon": "Dimorphodon-macronyx jconway.jpg",
+              "elasmosaurus": "Elasmosaurus NT.jpg",
+              "kronosaurus": "Kronosaurus queenslandicus SW.png",
+              "sarcosuchus": "Sarcosuchus Illustration.jpg"}
 
 # File pages that name the photographer only in their text, not in the metadata.
 AUTHOR = {"flea": "Luis Fernández García", "silkworm": "Gerd A.T. Müller"}

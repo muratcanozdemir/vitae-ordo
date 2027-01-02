@@ -3478,5 +3478,119 @@ var CREDITS = {
   "license": "CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Dimetrodon_NT2_small.jpg",
   "file": "Dimetrodon NT2 small.jpg"
+ },
+ "brontosaurus": {
+  "author": "Tom Parker",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brontosaurus_by_Tom_Parker.png",
+  "file": "Brontosaurus by Tom Parker.png"
+ },
+ "mamenchisaurus": {
+  "author": "Steveoc 86",
+  "license": "CC BY-SA 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Mamenchisaurus_youngi_steveoc_86.jpg",
+  "file": "Mamenchisaurus youngi steveoc 86.jpg"
+ },
+ "deinonychus": {
+  "author": "Emily Willoughby , (e.deinonychus@gmail.com, emilywilloughby.com)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Deinonychus_ewilloughby.png",
+  "file": "Deinonychus ewilloughby.png"
+ },
+ "utahraptor": {
+  "author": "Fred Wierum",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Utahraptor_Restoration.png",
+  "file": "Utahraptor Restoration.png"
+ },
+ "troodon": {
+  "author": "Conty",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Troodon_or_Stenonychosaurus_(update).png",
+  "file": "Troodon or Stenonychosaurus (update).png"
+ },
+ "herrerasaurus": {
+  "author": "Fred Wierum",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Herrerasaurus_ischigualastensis_Illustration.jpg",
+  "file": "Herrerasaurus ischigualastensis Illustration.jpg"
+ },
+ "ceratosaurus": {
+  "author": "DiBgd at English Wikipedia , Bogdanov dmitrchel@mail.ru",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Ceratosaurus_nasicornis_DB.jpg",
+  "file": "Ceratosaurus nasicornis DB.jpg"
+ },
+ "megalosaurus": {
+  "author": "TotalDino",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Megalosaurus_TD.png",
+  "file": "Megalosaurus TD.png"
+ },
+ "carcharodontosaurus": {
+  "author": "Fred Wierum",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus.png",
+  "file": "Carcharodontosaurus.png"
+ },
+ "albertosaurus": {
+  "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://pale",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Albertosaurus_NT_small.jpg",
+  "file": "Albertosaurus NT small.jpg"
+ },
+ "suchomimus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Suchomimus_tenerensis.png",
+  "file": "Life reconstruction of Suchomimus tenerensis.png"
+ },
+ "edmontosaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Edmontosaurus_regalis.png",
+  "file": "Life reconstruction of Edmontosaurus regalis.png"
+ },
+ "pachyrhinosaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_canadensis.png",
+  "file": "Pachyrhinosaurus canadensis.png"
+ },
+ "euoplocephalus": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Euoplocephalus_BW.jpg",
+  "file": "Euoplocephalus BW.jpg"
+ },
+ "pterodactylus": {
+  "author": "Matthew Martyniuk",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pterodactylus_BMMS7_life.png",
+  "file": "Pterodactylus BMMS7 life.png"
+ },
+ "dimorphodon": {
+  "author": "By John.Conway http://jconway.co.uk . FIrst uploaded by author on En Wiki.",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dimorphodon-macronyx_jconway.jpg",
+  "file": "Dimorphodon-macronyx jconway.jpg"
+ },
+ "elasmosaurus": {
+  "author": "Nobu Tamura",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Elasmosaurus_NT.jpg",
+  "file": "Elasmosaurus NT.jpg"
+ },
+ "kronosaurus": {
+  "author": "Slate Weasel",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kronosaurus_queenslandicus_SW.png",
+  "file": "Kronosaurus queenslandicus SW.png"
+ },
+ "sarcosuchus": {
+  "author": "Rhunevild",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sarcosuchus_Illustration.jpg",
+  "file": "Sarcosuchus Illustration.jpg"
  }
 };
