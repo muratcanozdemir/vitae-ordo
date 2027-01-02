@@ -14,7 +14,7 @@ var DINO_GROUPS = [
 
 /* [id, name, Wikipedia title, "tags"] — tags are group.tag */
 var DINOSAURS = [
-["tyrannosaurus","Tyrannosaurus rex","Tyrannosaurus","shape.two size.huge weapon.teeth food.meat time.cretaceous place.namerica"],
+["tyrannosaurus","Tyrannosaurus rex","Tyrannosaurus","shape.two size.huge weapon.teeth food.meat time.cretaceous place.namerica power.eyes"],
 ["allosaurus","Allosaurus","Allosaurus","shape.two size.huge head.crest weapon.teeth weapon.claws food.meat time.jurassic place.namerica place.europe"],
 ["giganotosaurus","Giganotosaurus","Giganotosaurus","shape.two size.huge weapon.teeth food.meat time.cretaceous place.samerica"],
 ["spinosaurus","Spinosaurus","Spinosaurus","shape.two size.huge body.sail weapon.teeth weapon.claws food.fish time.cretaceous place.africa power.swim"],
@@ -62,6 +62,25 @@ var DINOSAURS = [
 ["ichthyosaurus","Ichthyosaurus","Ichthyosaurus","shape.flippers size.person weapon.teeth food.fish time.jurassic place.europe power.swim power.eyes power.fast"],
 ["liopleurodon","Liopleurodon","Liopleurodon","shape.flippers size.huge weapon.teeth food.meat time.jurassic place.europe power.swim"],
 ["archelon","Archelon","Archelon","shape.flippers size.car size.huge head.beak body.armour weapon.none food.meat time.cretaceous place.namerica power.swim"],
-["dimetrodon","Dimetrodon","Dimetrodon","shape.four size.car body.sail weapon.teeth food.meat time.before place.namerica place.europe"]
+["dimetrodon","Dimetrodon","Dimetrodon","shape.four size.car body.sail weapon.teeth food.meat time.before place.namerica place.europe"],
+["brontosaurus","Brontosaurus","Brontosaurus","shape.four size.huge head.neck weapon.claws food.plants time.jurassic place.namerica"],
+["mamenchisaurus","Mamenchisaurus","Mamenchisaurus","shape.four size.huge head.neck food.plants time.jurassic place.asia"],
+["deinonychus","Deinonychus","Deinonychus","shape.two size.person body.feathers weapon.teeth weapon.claws food.meat time.cretaceous place.namerica power.fast power.herd"],
+["utahraptor","Utahraptor","Utahraptor","shape.two size.car body.feathers weapon.teeth weapon.claws food.meat time.cretaceous place.namerica"],
+["troodon","Troodon","Troodon","shape.two size.person body.feathers weapon.teeth weapon.claws food.meat time.cretaceous place.namerica power.eyes power.nest"],
+["herrerasaurus","Herrerasaurus","Herrerasaurus","shape.two size.car weapon.teeth weapon.claws food.meat time.triassic place.samerica power.fast"],
+["ceratosaurus","Ceratosaurus","Ceratosaurus","shape.two size.car size.huge head.horns weapon.teeth food.meat time.jurassic place.namerica"],
+["megalosaurus","Megalosaurus","Megalosaurus","shape.two size.huge weapon.teeth food.meat time.jurassic place.europe"],
+["carcharodontosaurus","Carcharodontosaurus","Carcharodontosaurus","shape.two size.huge weapon.teeth food.meat time.cretaceous place.africa"],
+["albertosaurus","Albertosaurus","Albertosaurus","shape.two size.huge weapon.teeth food.meat time.cretaceous place.namerica power.fast power.herd"],
+["suchomimus","Suchomimus","Suchomimus","shape.two size.huge head.crest body.sail weapon.teeth weapon.claws food.fish time.cretaceous place.africa"],
+["edmontosaurus","Edmontosaurus","Edmontosaurus","shape.two shape.four size.huge head.beak food.plants time.cretaceous place.namerica power.herd power.fast"],
+["pachyrhinosaurus","Pachyrhinosaurus","Pachyrhinosaurus","shape.four size.huge head.frill head.beak food.plants time.cretaceous place.namerica power.herd"],
+["euoplocephalus","Euoplocephalus","Euoplocephalus","shape.four size.huge head.beak body.armour body.club body.spikes food.plants time.cretaceous place.namerica"],
+["pterodactylus","Pterodactylus","Pterodactylus","shape.wings size.small head.beak head.crest weapon.teeth food.fish food.bugs time.jurassic place.europe"],
+["dimorphodon","Dimorphodon","Dimorphodon","shape.wings size.person head.beak weapon.teeth food.fish food.bugs time.jurassic place.europe"],
+["elasmosaurus","Elasmosaurus","Elasmosaurus","shape.flippers size.huge head.neck weapon.teeth food.fish time.cretaceous place.namerica power.swim"],
+["kronosaurus","Kronosaurus","Kronosaurus","shape.flippers size.huge weapon.teeth food.meat food.fish time.cretaceous place.australia power.swim"],
+["sarcosuchus","Sarcosuchus","Sarcosuchus","shape.four size.huge body.armour weapon.teeth food.meat food.fish time.cretaceous place.africa power.swim"]
 ];
 if (typeof module !== "undefined") module.exports = { DINO_GROUPS, DINOSAURS };
