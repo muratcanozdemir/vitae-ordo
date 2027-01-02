@@ -3184,5 +3184,299 @@ var CREDITS = {
   "license": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Uk_pond_bladderwort.jpg",
   "file": "Uk_pond_bladderwort.jpg"
+ },
+ "tyrannosaurus": {
+  "author": "TotalDino",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_TD.png",
+  "file": "Tyrannosaurus TD.png"
+ },
+ "allosaurus": {
+  "author": "Fred Wierum",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Allosaurus_Juvenile_Reconstruction.jpg",
+  "file": "Allosaurus Juvenile Reconstruction.jpg"
+ },
+ "giganotosaurus": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Giganotosaurus_BW.jpg",
+  "file": "Giganotosaurus BW.jpg"
+ },
+ "spinosaurus": {
+  "author": "Nobu Tamura",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinosaurus_life_restoration_with_Onchopristis.jpg",
+  "file": "Spinosaurus life restoration with Onchopristis.jpg"
+ },
+ "baryonyx": {
+  "author": "Andrey Atuchin",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Baryonyx_Andrey_Atuchin.jpg",
+  "file": "Baryonyx Andrey Atuchin.jpg"
+ },
+ "carnotaurus": {
+  "author": "Andrey Atuchin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Carnotaurus_sastrei_Andrey_Atuchin.jpg",
+  "file": "Carnotaurus sastrei Andrey Atuchin.jpg"
+ },
+ "dilophosaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Dilophosaurus_wetherilli.png",
+  "file": "Life reconstruction of Dilophosaurus wetherilli.png"
+ },
+ "cryolophosaurus": {
+  "author": "McBlackneck",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cryolophosaurus_ellioti,_feathered..jpg",
+  "file": "Cryolophosaurus ellioti, feathered..jpg"
+ },
+ "coelophysis": {
+  "author": "Park Ranger , artist Jeff Martz [1]",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Coelophysis_Jeff_Martz_(flipped).jpg",
+  "file": "Coelophysis Jeff Martz (flipped).jpg"
+ },
+ "compsognathus": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Compsognathus_BW.jpg",
+  "file": "Compsognathus BW.jpg"
+ },
+ "velociraptor": {
+  "author": "Fred Wierum",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png",
+  "file": "Velociraptor Restoration.png"
+ },
+ "microraptor": {
+  "author": "Durbed",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Microraptor_by_durbed.jpg",
+  "file": "Microraptor by durbed.jpg"
+ },
+ "archaeopteryx": {
+  "author": "Pedro José Salas Fontelles",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Archaeopteryx_lithographica_-_Pedro_Jos%C3%A9_Salas_Fontelles_(flipped).jpg",
+  "file": "Archaeopteryx lithographica - Pedro José Salas Fontelles (flipped).jpg"
+ },
+ "yutyrannus": {
+  "author": "TotalDino",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yutyrannus_TD.png",
+  "file": "Yutyrannus TD.png"
+ },
+ "gallimimus": {
+  "author": "PaleoNeolitic",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gallimimus_Restoration.png",
+  "file": "Gallimimus Restoration.png"
+ },
+ "oviraptor": {
+  "author": "PaleoNeolitic",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oviraptor_Restoration.png",
+  "file": "Oviraptor Restoration.png"
+ },
+ "therizinosaurus": {
+  "author": "PaleoNeolitic",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Therizinosaurus_Restoration.png",
+  "file": "Therizinosaurus Restoration.png"
+ },
+ "deinocheirus": {
+  "author": "PaleoNeolitic",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Deinocheirus_Restoration.png",
+  "file": "Deinocheirus Restoration.png"
+ },
+ "mononykus": {
+  "author": "PaleoNeolitic",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mononykus_Restoration.png",
+  "file": "Mononykus Restoration.png"
+ },
+ "plateosaurus": {
+  "author": "DataBase Center for Life Science (DBCLS)",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:202010_Plateosaurus_engelhardti.png",
+  "file": "202010 Plateosaurus engelhardti.png"
+ },
+ "brachiosaurus": {
+  "author": "Nobu Tamura",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Brachiosaurus_NT_new.jpg",
+  "file": "Brachiosaurus NT new.jpg"
+ },
+ "diplodocus": {
+  "author": "Creator:Dmitry Bogdanov",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Diplodocus_longus(2).jpg",
+  "file": "Diplodocus longus(2).jpg"
+ },
+ "argentinosaurus": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Argentinosaurus_BW.jpg",
+  "file": "Argentinosaurus BW.jpg"
+ },
+ "amargasaurus": {
+  "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://pale",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amargasaurus_NT_small.jpg",
+  "file": "Amargasaurus NT small.jpg"
+ },
+ "triceratops": {
+  "author": "TotalDino",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Triceratops_TD.png",
+  "file": "Triceratops TD.png"
+ },
+ "styracosaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Styracosaurus_albertensis.png",
+  "file": "Styracosaurus albertensis.png"
+ },
+ "protoceratops": {
+  "author": "PaleoNeolitic",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_Restoration.png",
+  "file": "Protoceratops andrewsi Restoration.png"
+ },
+ "psittacosaurus": {
+  "author": "Vinther et al.",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_(Vinther_et_al._2016,_cropped).png",
+  "file": "Psittacosaurus (Vinther et al. 2016, cropped).png"
+ },
+ "pachycephalosaurus": {
+  "author": "Fred Wierum",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_Reconstruction.jpg",
+  "file": "Pachycephalosaurus Reconstruction.jpg"
+ },
+ "stegosaurus": {
+  "author": "Fred Wierum",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stegosaurus_stenops_Life_Reconstruction.png",
+  "file": "Stegosaurus stenops Life Reconstruction.png"
+ },
+ "kentrosaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kentrosaurus_aethiopicus.png",
+  "file": "Kentrosaurus aethiopicus.png"
+ },
+ "ankylosaurus": {
+  "author": "Emily Willoughby (e.deinonychus@gmail.com, http://emilywilloughby.com )",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_magniventris_reconstruction.png",
+  "file": "Ankylosaurus magniventris reconstruction.png"
+ },
+ "borealopelta": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Borealopelta_markmitchelli.png",
+  "file": "Borealopelta markmitchelli.png"
+ },
+ "iguanodon": {
+  "author": "Nobu Tamura http://paleoexhibit.blogspot.com/ http://spinops.blogspot.com/",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Iguanodon_NT.jpg",
+  "file": "Iguanodon NT.jpg"
+ },
+ "ouranosaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ouranosaurus_nigeriensis.png",
+  "file": "Ouranosaurus nigeriensis.png"
+ },
+ "parasaurolophus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Life_reconstruction_of_Parasaurolophus_walkeri.png",
+  "file": "Life reconstruction of Parasaurolophus walkeri.png"
+ },
+ "maiasaura": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Maiasaura_BW.jpg",
+  "file": "Maiasaura BW.jpg"
+ },
+ "heterodontosaurus": {
+  "author": "FunkMonk",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_restoration_flipped.jpg",
+  "file": "Heterodontosaurus restoration flipped.jpg"
+ },
+ "leaellynasaura": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leaellynasaura_BW.jpg",
+  "file": "Leaellynasaura BW.jpg"
+ },
+ "muttaburrasaurus": {
+  "author": "Connor Ashbridge",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Muttaburrasaurus_langdoni.png",
+  "file": "Muttaburrasaurus langdoni.png"
+ },
+ "pteranodon": {
+  "author": "DataBase Center for Life Science (DBCLS)",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:202009_Pteranodon_longiceps.png",
+  "file": "202009 Pteranodon longiceps.png"
+ },
+ "quetzalcoatlus": {
+  "author": "Mark Witton and Darren Naish",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Life_restoration_of_a_group_of_giant_azhdarchids,_Quetzalcoatlus_northropi,_foraging_on_a_Cretaceous_fern_prairie.png",
+  "file": "Life restoration of a group of giant azhdarchids, Quetzalcoatlus northropi, foraging on a Cretaceous fern prairie.png"
+ },
+ "rhamphorhynchus": {
+  "author": "ДиБгд at Russian Wikipedia",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhamphorhynchus_DB.jpg",
+  "file": "Rhamphorhynchus DB.jpg"
+ },
+ "plesiosaurus": {
+  "author": "Creator:Dmitry Bogdanov",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_3DB.jpg",
+  "file": "Plesiosaurus 3DB.jpg"
+ },
+ "mosasaurus": {
+  "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mosasaurus_missouriensis_NT.png",
+  "file": "Mosasaurus missouriensis NT.png"
+ },
+ "ichthyosaurus": {
+  "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_anningae_trio_NT_small.jpg",
+  "file": "Ichthyosaurus anningae trio NT small.jpg"
+ },
+ "liopleurodon": {
+  "author": "DiBgd",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Liopleurodon_after_Tarlo.jpg",
+  "file": "Liopleurodon after Tarlo.jpg"
+ },
+ "archelon": {
+  "author": "Nobu Tamura ( http://spinops.blogspot.com )",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Archelon_BW.jpg",
+  "file": "Archelon BW.jpg"
+ },
+ "dimetrodon": {
+  "author": "Nobu Tamura email:nobu.tamura@yahoo.com http://spinops.blogspot.com/ http://pale",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dimetrodon_NT2_small.jpg",
+  "file": "Dimetrodon NT2 small.jpg"
  }
 };

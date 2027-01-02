@@ -10,7 +10,7 @@ function fill(el) {
 var picks = new Set();
 var buttons = {}, legends = {};
 var lang = "en";
-var SETS = { animals: { groups: GROUPS, list: ANIMALS }, plants: { groups: PLANT_GROUPS, list: PLANTS, words: "plant" }, insects: { groups: INSECT_GROUPS, list: INSECTS, words: "insect" } };
+var SETS = { animals: { groups: GROUPS, list: ANIMALS }, plants: { groups: PLANT_GROUPS, list: PLANTS, words: "plant" }, insects: { groups: INSECT_GROUPS, list: INSECTS, words: "insect" }, dinosaurs: { groups: DINO_GROUPS, list: DINOSAURS, words: "dino" } };
 var set = "animals";
 var groups = function () { return SETS[set].groups; };
 /* Words in the chosen language. */
