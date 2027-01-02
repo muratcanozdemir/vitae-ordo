@@ -97,7 +97,16 @@ PHOTO_FILE = {"oak": "Moscow. A 500-year-old oak tree in Kolomenskoe1.jpg",
               "sesame": "Sesamum indicum 13062014.jpg",
               "flax": "Linseed (Flax) plantation, Osterley Park, London.jpg",
               "mustard": "Sinapis alba kz03.jpg",
-              "mango": "Mango fruits on a tree 02.jpg"}
+              "mango": "Mango fruits on a tree 02.jpg",
+              "olm": "Proteus anguinus Postojnska Jama Slovenija.jpg",
+              "velvetant": "Mutilla europaea 01.jpg",
+              "scaleinsect": "014 cochineal.jpg",
+              "clove": "Syzygium aromaticum-2-anna park-yercaud-salem-India.jpg",
+              "nutmeg": "Myris fragr Fr 080112-3290 ltn.jpg",
+              "seapen": "Virgularia sp. (Purple sea pen).jpg",
+              "tortoisebeetle": "Chrysomelidae - Cassida viridis.JPG",
+              "bagworm": "Family Psychidae444.jpg",
+              "booklouse": "Liposcelis mendax.jpg"}
 
 # File pages that name the photographer only in their text, not in the metadata.
 AUTHOR = {"flea": "Luis Fernández García", "silkworm": "Gerd A.T. Müller"}
